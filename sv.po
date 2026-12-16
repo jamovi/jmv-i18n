@@ -2,8 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
 "PO-Revision-Date: 2026-12-16 06:51+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"Last-Translator: Elias Markstedt <elimarx@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jamovi/jmv-i18n/"
 "sv/>\n"
 "Language: sv\n"
@@ -39,12 +38,12 @@ msgstr ""
 
 #: R/pca.b.R
 msgid "'{rotation}' rotation was used"
-msgstr "“{rotation}”-rotation blev använd"
+msgstr "“{rotation}”-rotation användes"
 
 #: R/descriptives.b.R
 #: R/linreg.b.R
 msgid "'{var}' contains negative values. Negative weights are not permitted."
-msgstr "“{var}” innehåller negativa värden. Negativa vikter är inte tillåtna."
+msgstr "\"{var}\" innehåller negativa värden. Negativa vikter är inte tillåtna."
 
 #: R/corrpart.b.R
 msgid "{} - Kendall's Tau B"
@@ -60,15 +59,15 @@ msgstr "{} - Spearmans rho"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Lower"
-msgstr "{ciWidth}% KI Nedre gräns"
+msgstr "{ciWidth}% KI nedre gräns"
 
 #: R/descriptives.b.R
 msgid "{ciWidth}% CI mean {title}"
-msgstr "{ciWidth}% KI Gjennomsnitt {title}"
+msgstr "{ciWidth}% KI för medelvärdet {title}"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Upper"
-msgstr "{ciWidth}% KI Øvre gräns"
+msgstr "{ciWidth}% KI övre gräns"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -84,11 +83,11 @@ msgstr "{ciWidth}% KI Øvre gräns"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "{ciWidth}% Confidence Interval"
-msgstr "{ciWidth}% Konfidensintervall"
+msgstr "{ciWidth}% konfidensintervall"
 
 #: R/conttables.b.R
 msgid "{ciWidth}% Confidence Intervals"
-msgstr "{ciWidth}% Konfidensintervaller"
+msgstr "{ciWidth}% konfidensintervall"
 
 #: R/utils.R
 msgid "{item1} and {item2}"
@@ -167,11 +166,11 @@ msgstr "% korrekt"
 
 #: R/descriptives.b.R
 msgid "% of Total"
-msgstr "% av totalt"
+msgstr "% av totalen"
 
 #: R/conttables.b.R
 msgid "% of total"
-msgstr "% av totalt"
+msgstr "% av totalen"
 
 #: pca/results/factorStats/factorSummary.columns.title
 #: pca/results/eigen/initEigen.columns.title
@@ -181,12 +180,12 @@ msgstr "% av varians"
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within column"
-msgstr "% i kolonn"
+msgstr "% inom kolumn"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within row"
-msgstr "% i räcka"
+msgstr "% inom rad"
 
 #: ancova/results/main.title
 msgid "`ANCOVA - ${dep}`"
@@ -239,14 +238,14 @@ msgstr "⁻ genomsnitt - 1SD, <sup>μ</sup> genomsnitt, ⁺ genomsnitt + 1SD"
 
 #: R/logregbin.b.R
 msgid "1 - Specificity"
-msgstr "1 - Spesificitet"
+msgstr "1 - Specificitet"
 
 #: package/analyses/logRegBin.menuTitle
 #: package/analyses/propTest2.menuTitle
 #: logRegBin/options.menuTitle
 #: propTest2/options.menuTitle
 msgid "2 Outcomes"
-msgstr "2 Utfall"
+msgstr "2 utfall"
 
 #: descriptives/options/pcValues.default
 msgid "25,50,75"
@@ -266,18 +265,20 @@ msgstr "en korrelationstabell"
 
 #: anovaRMNP/results/plot.description
 msgid "a descriptives plot"
-msgstr "ett diagram med deskriptivstatistiske värden"
+msgstr "ett diagram med deskriptiv statistik"
 
 #: ttestIS/results/assum/eqv.notes.p
 msgid "A low p-value suggests a violation of the assumption of equal variances"
-msgstr "En låg p-värde antyder en brytning på antagandet om lika varianser"
+msgstr ""
+"Ett lågt p-värde tyder på att antagandet om lika varianser inte är uppfyllt"
 
 #: anovaOneW/results/assump/norm.notes.p
 #: ttestIS/results/assum/norm.notes.p
 #: ttestOneS/results/normality.notes.p
 #: ttestPS/results/norm.notes.p
 msgid "A low p-value suggests a violation of the assumption of normality"
-msgstr "En låg p-värde antyder en brytning på antagandet om normalfördelning"
+msgstr ""
+"En låg p-värde tyder på att antagandet om normalfördelning inte är uppfyllt"
 
 #: package/datasets/Big5(Dolan,Oort,Stoel&Wicherts,2009).description
 msgid "A nice correlation data set"
@@ -307,7 +308,7 @@ msgstr "Ett dataset för ANOVA med upprepade mätningar"
 
 #: anovaRM/results/groupSummary.description
 msgid "a summary of the groups"
-msgstr "ett sammandrag av grupperna"
+msgstr "ett sammanfattning av grupperna"
 
 #: ancova/results/emm.template/emmTable.description
 #: anova/results/emm.template/emmTable.description
@@ -317,51 +318,52 @@ msgstr "ett sammandrag av grupperna"
 #: logRegBin/results/models.template/emm.template/emmTable.description
 #: logRegMulti/results/models.template/emm.template/emmTable.description
 msgid "a table containing estimated marginal means"
-msgstr "en tabell med de estimerade genomsnitten"
+msgstr "en tabell med skattade marginalmedelvärden"
 
 #: cfa/results/factorEst/factorCov.description
 msgid "a table containing factor covariances estimates"
-msgstr "en tabell med estimater för kovariansene av faktorerna"
+msgstr "en tabell med skattade kovarianser mellan faktorerna"
 
 #: cfa/results/factorEst/factorIntercept.description
 msgid "a table containing factor intercept estimates"
-msgstr "en tabell med estimater för skärningspunkterna av faktorerna"
+msgstr "en tabell med skattade intercept för faktorerna"
 
 #: cfa/results/modelFit/fitMeasures.description
 msgid "a table containing fit measures"
-msgstr "en tabelle med mål för modellanpassning"
+msgstr "en tabell med mått på modellanpassning"
 
 #: cfa/results/modelPerformance/modIndices/factorLoadingsMod.description
 msgid ""
 "a table containing modification indices for the factor loadings not included "
 "in the model"
 msgstr ""
-"en tabell med modifikationsindex för faktorladingene som inte är inkluderat "
-"i modellen"
+"en tabell med modifikationsindex för faktorladdningar som inte ingår i "
+"modellen"
 
 #: cfa/results/modelPerformance/modIndices/resCovMod.description
 msgid ""
 "a table containing modification indices for the residual covariances not "
 "included in the model"
 msgstr ""
-"en tabell med modifikationsindex för de residuale kovariansene som inte är "
-"inkluderat i modellen"
+"en tabell med modifikationsindex för residualkovarianser som inte ingår i "
+"modellen"
 
 #: cfa/results/resEst/resCov.description
 msgid "a table containing residual covariances estimates"
-msgstr "en tabell med estimater för kovariansene av residuene"
+msgstr "en tabell med med skattade residualkovarianser"
 
 #: cfa/results/resEst/resIntercept.description
 msgid "a table containing residual intercept estimates"
-msgstr "en tabell med estimater för skärningspunkterna av residuene"
+msgstr "en tabell med skattade intercept för residualerna"
 
 #: cfa/results/modelPerformance/corRes.description
 msgid "a table containing residuals for the observed correlation matrix"
-msgstr "en tabell med residuene för den observerade korrelationsmatrisen"
+msgstr "en tabell med residualer för den observerade korrelationsmatrisen"
 
 #: cfa/results/modelFit/test.description
 msgid "a table containing the chi-square test for exact fit"
-msgstr "en tabell med chi-kvadrat-testen för exakt anpassning"
+msgstr ""
+"en tabell med resultaten från chi-kvadrat-testet för exakt modellanpassning"
 
 #: logRegBin/results/models.template/assump/collin.description
 msgid "a table containing the collinearity statistics"
@@ -375,16 +377,16 @@ msgstr "en tabell med deskriptiv statistik"
 
 #: cfa/results/factorLoadings.description
 msgid "a table containing the factor loadings"
-msgstr "en tabell med faktorladinger"
+msgstr "en tabell med faktorladdningar"
 
 #: anovaOneW/results/desc.description
 #: ttestIS/results/desc.description
 msgid "a table containing the group descriptives"
-msgstr "en tabell med deskriptiv statistik för grupperna"
+msgstr "en tabell med deskriptiv statistik för varje grupp"
 
 #: ttestIS/results/assum/eqv.description
 msgid "a table containing the homogeneity of variances tests"
-msgstr "en tabell med tester på varianshomogenitet"
+msgstr "en tabell med tester av varianshomogenitet"
 
 #: ttestOneS/results/normality.description
 #: ttestPS/results/norm.description
@@ -404,7 +406,7 @@ msgstr "en tabell med resultat från Box-Tidwell-testen"
 #: ttestOneS/results/ttest.description
 #: ttestPS/results/ttest.description
 msgid "a table containing the t-test results"
-msgstr "en tabell med resultat från t-testene"
+msgstr "en tabell med resultat från t-testerna"
 
 #: ancova/results/main.description
 msgid "a table of ANCOVA results"
@@ -417,7 +419,7 @@ msgstr "en tabell med resultat från ANOVA"
 
 #: contTables/results/odds.description
 msgid "a table of comparative measures"
-msgstr "en tabell med komparative mål"
+msgstr "en tabell med jämförelsemått"
 
 #: anovaOneW/results/assump/eqv.description
 msgid "a table of homogeneity of variances tests"
@@ -437,7 +439,7 @@ msgstr "en tabell med likelihood-ratio-tester"
 
 #: logRegOrd/results/models.template/thres.description
 msgid "a table of model coefficient thresholds"
-msgstr "en tabell med trösklar på modellkoefficienterna"
+msgstr "en tabell med modellens skattade tröskelvärden"
 
 #: linReg/results/models.template/coef.description
 #: logLinear/results/models.template/coef.description
@@ -523,7 +525,7 @@ msgstr "en tabell med χ²-testresultat"
 #: logRegBin/options/acc.title
 #: logRegBin/results/models.template/pred/measures.columns.title
 msgid "Accuracy"
-msgstr "Noggrannhet"
+msgstr "Träffsäkerhet"
 
 #: jamovi/js/proptestn.events.js:68
 msgid "Active filters have excluded one level"
@@ -536,11 +538,11 @@ msgstr[0] ""
 #: logRegMulti/ui[1]/modelSupplier[0]/blocks.addButton
 #: logRegOrd/ui[1]/modelSupplier[0]/blocks.addButton
 msgid "Add New Block"
-msgstr "Tillfoga nytt block"
+msgstr "Lägg till nytt block"
 
 #: cfa/ui[0][0]/factors.addButton
 msgid "Add New Factor"
-msgstr "Tillfoga ny faktor"
+msgstr "Lägg till ny faktor"
 
 #: ancova/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
 #: anova/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
@@ -550,19 +552,19 @@ msgstr "Tillfoga ny faktor"
 #: logRegBin/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
 #: logRegMulti/ui[5][0]/emMeansSupplier[0]/emMeans.addButton
 msgid "Add New Term"
-msgstr "Tillfoga ny term"
+msgstr "Lägg till ny term"
 
 #: corrMatrix/ui[1][1].label
 #: corrPart/ui[1][3].label
 #: reliability/ui[1][0][1].label
 msgid "Additional Options"
-msgstr "Flera alternativ"
+msgstr "Ytterligare alternativ"
 
 #: cfa/ui[5].label
 #: efa/ui[1][1][2].label
 #: pca/ui[1][1][2].label
 msgid "Additional Output"
-msgstr "Ytterligare resultater"
+msgstr "Ytterligare resultat"
 
 #: anovaOneW/ui[1][1][0].label
 #: propTest2/ui[1][1][0].label
@@ -596,7 +598,7 @@ msgstr "AIC"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "All observations are tied"
-msgstr "Alla observationer har förbundna rangeringar"
+msgstr "Alla observationer har samma rang"
 
 #: contTables/options/hypothesis.title
 #: ttestIS/options/hypothesis.title
@@ -678,7 +680,7 @@ msgstr "en bild med ett deskriptivstatistisk diagram"
 
 #: package/datasets/ToothGrowth.description
 msgid "An uninspiring ANOVA data set"
-msgstr "Ett uinspirerende ANOVA-datasett"
+msgstr "Ett oinspirerande ANOVA-dataset"
 
 #: package.title
 msgid "Analyses bundled with jamovi"
@@ -690,7 +692,7 @@ msgstr "Analyser som är del av jamovi"
 #: ancova/ui.title
 #: ancova/results.title
 msgid "ANCOVA"
-msgstr "Kovariansanalyse (ANCOVA)"
+msgstr "ANCOVA"
 
 #: efa/options/factorScoreMethod/Anderson.title
 msgid "Anderson & Rubin"
@@ -732,12 +734,12 @@ msgid ""
 "As there are no between subjects factors specified this assumption is always "
 "met."
 msgstr ""
-"Sedan det inte är några mellansubjektfaktorer specificerade, är "
-"förutsättningen alltid uppfyllt."
+"Eftersom inga mellangruppsfaktorer har angetts är det här antagandet alltid "
+"uppfyllt."
 
 #: anovaOneW/options/fishers.title
 msgid "Assume equal (Fisher's)"
-msgstr "Anta att vara lik (Fishers)"
+msgstr "Anta lika varianser (Fishers)"
 
 #: ancova/ui[3].label
 #: ancova/results/assump.title
@@ -760,12 +762,12 @@ msgstr "Anta att vara lik (Fishers)"
 #: ttestOneS/ui[1][1][1].label
 #: ttestPS/ui[1][1][1].label
 msgid "Assumption Checks"
-msgstr "Check av förutsättningar"
+msgstr "Kontroll av antaganden"
 
 #: anovaRM/results/assump.title
 #: ttestIS/results/assum.title
 msgid "Assumptions"
-msgstr "Förutsättningar"
+msgstr "Antaganden"
 
 #: R/conttables.b.R
 msgid "At least one variable must have two levels"
@@ -802,7 +804,7 @@ msgstr "Stapeldiagram"
 
 #: descriptives/ui[4][0][2].label
 msgid "Bar Plots"
-msgstr "Stapeldiagrammer"
+msgstr "Stapeldiagram"
 
 #: contTables/options/bartype.title
 #: contTables/ui[1][3][0][0][1].label
@@ -855,23 +857,23 @@ msgstr "Bayesiansk statistik"
 
 #: propTest2/options/priorA.title
 msgid "beta 'a' parameter"
-msgstr "beta-“a”-parameter"
+msgstr "beta-\"a\"-parameter"
 
 #: propTest2/options/priorB.title
 msgid "beta 'b' parameter"
-msgstr "beta-“b”-Parameter"
+msgstr "beta-\"b\"-Parameter"
 
 #: anovaRM/options/bs.title
 msgid "Between Subject Factors"
-msgstr "Mellansubjektfaktorer"
+msgstr "Mellangruppsfaktorer"
 
 #: anovaRM/ui[2]/bscModelSupplier.label
 msgid "Between Subjects Components"
-msgstr "Mellansubjektkomponenter"
+msgstr "Mellangruppskomponenter"
 
 #: anovaRM/results/bsTable.title
 msgid "Between Subjects Effects"
-msgstr "Mellansubjekteffekter"
+msgstr "Mellangruppseffekter"
 
 #: cfa/options/fitMeasures/bic.title
 #: cfa/results/modelFit/fitMeasures.columns.title
@@ -967,15 +969,15 @@ msgstr "Box-Tidwell-test för linearitet av Logit"
 
 #: mancova/results/assump/boxM.title
 msgid "Box's Homogeneity of Covariance Matrices Test"
-msgstr "M-test av Box för homogenitet av kovariansmatriser"
+msgstr "Box M-test för lika kovariansmatriser"
 
 #: mancova/ui[1][1][0]/boxM.label
 msgid "Box's M test"
-msgstr "M-Test av Box"
+msgstr "Box M-test"
 
 #: mancova/options/boxM.title
 msgid "Box's M test for homogeneity of covariance matrices"
-msgstr "M-test av Box för homogenitet av kovariansmatriser"
+msgstr "Box M-test för lika kovariansmatriser"
 
 #: package/datasets/Bugs(Ryan,Wilde&Crist,2013).name
 msgid "Bugs (Ryan, Wilde & Crist, 2013)"
@@ -1000,11 +1002,11 @@ msgstr "Kvantiler för chi-kvadrat"
 
 #: corrMatrix/results/matrix.columns.content
 msgid "CI Lower"
-msgstr "CI nedre"
+msgstr "KI nedre"
 
 #: corrMatrix/results/matrix.columns.content
 msgid "CI Upper"
-msgstr "CI övre"
+msgstr "KI övre"
 
 #: logRegBin/results/models.template/pred/class.title
 msgid "Classification Table"
@@ -1040,35 +1042,35 @@ msgstr "Kolinearitetsstatistik"
 #: contTables/options/pcCol.title
 #: contTablesPaired/options/pcCol.title
 msgid "Column"
-msgstr "Kolonn"
+msgstr "Kolumn"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "Column variable '{var}' contains fewer than 2 levels"
-msgstr "Kolonnvariabeln “{var}” innehåller färre än 2 nivåer"
+msgstr "Kolumnvariabeln “{var}” har färre än 2 nivåer"
 
 #: contTables/options/cols.title
 #: contTables/options/xaxis/xcols.title
 #: contTablesPaired/options/cols.title
 #: descriptives/ui[3][0][0].label
 msgid "Columns"
-msgstr "Kolonner"
+msgstr "Kolumner"
 
 #: contTables/options/compare/columns.title
 msgid "columns"
-msgstr "kolonner"
+msgstr "kolumner"
 
 #: R/conttables.b.R
 msgid "Columns compared"
-msgstr "Jämförda kolonner"
+msgstr "Jämförda kolumner"
 
 #: contTables/results/odds.title
 msgid "Comparative Measures"
-msgstr "Jämförande mål"
+msgstr "Jämförelsemått"
 
 #: contTables/ui[1][0][0][1][0].label
 msgid "Comparative Measures (2x2 only)"
-msgstr "Jämförande mål (endast 2x2)"
+msgstr "Jämförelsemått (endast 2x2)"
 
 #: contTables/options/compare.title
 msgid "Compare"
@@ -1086,7 +1088,7 @@ msgstr "Jämförelse"
 
 #: R/ancova.b.R
 msgid "Comparisons are based on estimated marginal means"
-msgstr "Jämförelser är baserat på estimerade gjennomsnitter"
+msgstr "Jämförelserna bygger på skattade marginalmedelvärden"
 
 #: R/pca.b.R
 #: pca/results/loadings.columns.superTitle
@@ -1101,7 +1103,7 @@ msgstr "Komponentkorrelationer"
 
 #: pca/results/loadings.title
 msgid "Component Loadings"
-msgstr "Komponentladinger"
+msgstr "Komponentladdningar"
 
 #: pca/options/factorScoresOV.title
 msgid "Component scores"
@@ -1185,14 +1187,14 @@ msgstr "Bredd på konfidensintervall"
 #: contTables/results/odds.columns.superTitle
 #: contTables/results/gamma.columns.superTitle
 msgid "Confidence Intervals"
-msgstr "Konfidensintervaller"
+msgstr "Konfidensintervall"
 
 #: contTables/options/ci.title
 #: corrMatrix/options/ci.title
 #: corrMatrix/ui[1][1]/ci.label
 #: propTest2/options/ci.title
 msgid "Confidence intervals"
-msgstr "Konfidensintervaller"
+msgstr "Konfidensintervall"
 
 #: ancova/options/postHocEsCiWidth.title
 #: ancova/options/ciWidthEmm.title
@@ -1241,7 +1243,7 @@ msgstr "Begränsningar (constraints)"
 #: contTables/options/contCoef.title
 #: contTables/results/nom.columns.content
 msgid "Contingency coefficient"
-msgstr "Kontingenskoeffizient"
+msgstr "Kontingenskoefficient"
 
 #: package/analyses/contTables.title
 #: package/analyses/contTables.menuSubgroup
@@ -1276,15 +1278,15 @@ msgstr "Kontraster - $key"
 
 #: corrPart/ui/variablesupplier[1].label
 msgid "Control Variables"
-msgstr "Variabler som blir kontrollerade"
+msgstr "Kontrollvariabler"
 
 #: corrPart/options/controls.title
 msgid "Control variables"
-msgstr "Variabler som blir kontrollerade"
+msgstr "Kontrollvariabler"
 
 #: R/corrpart.b.R
 msgid "controlling for {items}"
-msgstr "Kontrollerer för {items}"
+msgstr "Kontrollerar för {items}"
 
 #: linReg/results/models.template/dataSummary/cooks.title
 #: linReg/results/cooksOV.title
@@ -1353,7 +1355,7 @@ msgid ""
 "Correlation matrices are a way to examine linear relationships between\n"
 "two or more continuous variables."
 msgstr ""
-"Korrelationsmatriser tillåter att undersöka linjära sammanhang mellan\n"
+"Med en korrelationsmatris kan man undersöka linjära sammanhang mellan\n"
 "två eller flera kontinuerliga variabler."
 
 #: corrMatrix/options.description.main
@@ -1376,23 +1378,22 @@ msgid ""
 "suggests the correlation co-efficient is not zero, and there is a linear\n"
 "(or more complex) relationship between the two variables."
 msgstr ""
-"Korrelationsmatriser tillåter att undersöka linjära sammanhang mellan\n"
+"Med korrelationsmatriser kan man undersöka linjära sammanhang mellan\n"
 "två eller flera kontinuerliga variabler.\n"
 "\n"
-"För varje par av variabler anger en Pearsons r-värde styrkan\n"
-"och riktningen för förhållandet mellan dessa två variablerna. Ett\n"
-"positivt värde indikerar en positiv relation (högre värden av den första\n"
-"variabeln samsvarer med högre värden för den andra variabeln). Ett\n"
+"För varje variabelpar visar Pearsons r styrkan\n"
+"och riktningen för förhållandet mellan dessa två variabler. Ett\n"
+"positivt värde indikerar en positiv relation (högre värden för den första\n"
+"variabeln predicerar högre värden hos den andra variabeln). Ett\n"
 "negativt Pearsons r anger en negativ relation (högre värden av den första\n"
-"variabeln samsvarer med lägre värden för den andra variabeln, och\n"
-"motsatt). Om värdet av r är nära noll, så består ingen relation (om den\n"
-"första variabeln är hög eller låg, berättar oss inte något om värdet av den\n"
-"andra variabeln).\n"
+"variabeln predicerar lägre värden hos den andra variabeln och\n"
+"vice versa). Ett r nära noll innebär att inget samband finns (om den\n"
+"första variabeln är hög eller låg säger inget den andra variabelns värde).\n"
 "\n"
 "Mer formellt är det möjligt att testa nollhypotesen om att\n"
-"korrelationen är noll och beräknar en p-värde. Om p-vårdet är låg,\n"
-"antyder det att korrelationkoefficienten är olik från noll, och att det är "
-"en\n"
+"korrelationen är noll och beräkna en p-värde. Om p-vårdet är lågt\n"
+"antyder det att korrelationkoefficienten är skiljer sig från noll, och att "
+"det finns en\n"
 "linjär (eller mer komplex) relation mellan de två variablerna."
 
 #: package/analyses/corrMatrix.title
@@ -1444,22 +1445,22 @@ msgstr "Antal (valfritt)"
 #: R/conttablespaired.b.R
 #: R/proptestn.b.R
 msgid "Counts may not be infinite"
-msgstr "Antal kan inte vara oändliga"
+msgstr "Antalen får inte vara oändliga"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 #: R/proptestn.b.R
 msgid "Counts may not be negative"
-msgstr "Antal kan inte vara negativa"
+msgstr "Antalen får inte vara negativa"
 
 #: R/conttables.b.R
 #: R/proptestn.b.R
 msgid "Counts may not contain missing values"
-msgstr ""
+msgstr "Inga antal får saknas"
 
 #: R/conttablespaired.b.R
 msgid "Counts must be non-negative and finite"
-msgstr "Antalen måste vara ikke-negativt och ändligt"
+msgstr "Antalen måste vara icke-negativa och ändliga"
 
 #: ancova/options/covs.title
 #: anovaRM/options/cov.title
@@ -1480,7 +1481,7 @@ msgstr "Kovariater"
 #: logRegMulti/options/pseudoR2/r2cs.title
 #: logRegOrd/options/pseudoR2/r2cs.title
 msgid "Cox & Snell's R²"
-msgstr "R² efter Cox & Snell"
+msgstr "Cox & Snell R²"
 
 #: contTables/results/nom.columns.content
 msgid "Cramer's V"
@@ -1488,11 +1489,11 @@ msgstr "Cramers V"
 
 #: propTest2/results/table.columns.superTitle
 msgid "Credible Interval"
-msgstr "Trovärdigt intervall"
+msgstr "Trovärdighetsintervall"
 
 #: propTest2/options/ciBayes.title
 msgid "Credible intervals"
-msgstr "Trovärdiga intervall"
+msgstr "Trovärdighetsintervall"
 
 #: reliability/options/alphaScale.title
 #: reliability/results/scale.columns.title
@@ -1512,11 +1513,11 @@ msgstr "kubiskt"
 #: pca/results/factorStats/factorSummary.columns.title
 #: pca/results/eigen/initEigen.columns.title
 msgid "Cumulative %"
-msgstr "Kumulerat %"
+msgstr "Kumulativt %"
 
 #: descriptives/options/freqCumPc.title
 msgid "Cumulative percentage"
-msgstr ""
+msgstr "Kumulativ procent"
 
 #: descriptives/options/pcNEqGr.title
 msgid "Cut point values"
@@ -1557,13 +1558,13 @@ msgstr "Datareduktion"
 
 #: weights/results/text.content
 msgid "Data set is currently unweighted"
-msgstr "Datasetet är för ögonblicket ovägd"
+msgstr "Datasetet är för ögonblicket ovägt"
 
 #: linReg/ui[3][0][1][0].label
 #: linReg/results/models.template/dataSummary.title
 #: logRegBin/results/models.template/dataSummary.title
 msgid "Data Summary"
-msgstr "Sammandrag av data"
+msgstr "Sammanfattning av data"
 
 #: R/utilsanova.R
 msgid "degree"
@@ -1571,7 +1572,7 @@ msgstr "grad"
 
 #: corrMatrix/options/plotDens.title
 msgid "Densities for variables"
-msgstr "Tätheter för variabler"
+msgstr "Täthetskurvor för variablerna"
 
 #: R/proptest2.b.R
 #: descriptives/options/dens.title
@@ -1602,7 +1603,7 @@ msgid ""
 "missing values)"
 msgstr ""
 "Den beroende variabeln “{dep}” innehåller inga data (efter att ha rensat "
-"räckor med saknade värden)"
+"rader med saknade värden)"
 
 #: R/ancova.b.R
 msgid ""
@@ -1610,7 +1611,7 @@ msgid ""
 "rows with missing values)"
 msgstr ""
 "Den beroende variabeln “{dep}” innehåller bara ett unikt värde (efter att ha "
-"rensat räckor med saknade värden)"
+"rensat rader med saknade värden)"
 
 #: R/ancova.b.R
 msgid "Dependent variable '{dep}' must be continuous"
@@ -1618,7 +1619,7 @@ msgstr "Den beroende variabeln “{dep}” måste vara kontinuerlig"
 
 #: anovaRM/ui[1][1][0].label
 msgid "Dependent Variable Label"
-msgstr "Label för beroende variabel"
+msgstr "Etikett för den beroende variabeln"
 
 #: anovaNP/options/deps.title
 #: anovaOneW/options/deps.title
@@ -1631,7 +1632,7 @@ msgstr "Beroende variabler"
 
 #: R/mancova.b.R
 msgid "Dependent variables are very highly correlated"
-msgstr "De beroende variablerna är stort högt korrelerat"
+msgstr "De beroende variablerna är mycket högt korrelerade"
 
 #: ttestOneS/options/mann.description
 msgid "deprecated"
@@ -1671,16 +1672,15 @@ msgid ""
 "practice to explore your data with descriptives before proceeding to more "
 "formal tests."
 msgstr ""
-"Deskriptiv statistik är ett urval av uppsummerande statistiker och "
-"visualiseringar som gör det möjligt att utforska formen och fördelningen av "
-"data. Det är lurat att utforska datana deskriptivstatistisk innan en går "
-"vidare till inferensstatistiske tester."
+"Deskriptiv statistik omfattar sammanfattande mått och diagram som hjälper "
+"dig att se hur värdena är fördelade. Det är bra att undersöka data på det "
+"sättet innan du går vidare till formella statistiska test."
 
 #: anovaOneW/results/plots.template/desc.description
 #: ttestIS/results/plots.template/desc.description
 #: ttestPS/results/plots.template/desc.description
 msgid "descriptives plot"
-msgstr "Deskriptivstatistisk diagram"
+msgstr "deskriptiva diagram"
 
 #: ttestIS/options/plots.title
 #: ttestOneS/options/plots.title
@@ -1699,11 +1699,11 @@ msgstr "Deskriptiva diagram"
 #: ttestOneS/options/desc.title
 #: ttestPS/options/desc.title
 msgid "Descriptives Table"
-msgstr "Tabell med deskriptiv statistik"
+msgstr "Deskriptiv tabell"
 
 #: anovaOneW/options/desc.title
 msgid "Descriptives table"
-msgstr "Tabell med deskriptiv statistik"
+msgstr "Deskriptiv tabell"
 
 #: logLinear/options/dev.title
 #: logLinear/results/modelFit.columns.title
@@ -1714,19 +1714,19 @@ msgstr "Tabell med deskriptiv statistik"
 #: logRegOrd/options/dev.title
 #: logRegOrd/results/modelFit.columns.title
 msgid "Deviance"
-msgstr "Avvikelser"
+msgstr "Avvikelsemått"
 
 #: R/conttables.b.R
 msgid "Deviance residuals"
-msgstr "Avvikelseresiduer"
+msgstr "Deviansresidualer"
 
 #: contTables/options/resA.title
 msgid "Deviance residuals (Poisson GLM)"
-msgstr "Avvikelseresiduer (Poisson-GLM)"
+msgstr "Devisansresidualer (Poisson-GLM)"
 
 #: R/conttables.b.R
 msgid "Deviance residuals are adjusted residuals from a Poisson GLM."
-msgstr "Avvikelseresiduer är justerade restdelar från en Poisson-GLM"
+msgstr "Deviansresidualer är justerade residualer från en Poisson-GLM"
 
 #: ancova/options/contrasts.template/type/deviation.title
 #: anova/options/contrasts.template/type/deviation.title
@@ -1788,15 +1788,15 @@ msgstr "df2"
 #: anova/options/contrasts.template/type/difference.title
 #: anovaRM/options/contrasts.template/type/difference.title
 msgid "Difference"
-msgstr "Differanse"
+msgstr "Differens"
 
 #: contTables/results/odds.columns.content
 msgid "Difference in 2 proportions"
-msgstr "Differanse i 2 proportioner"
+msgstr "Differenser mellan 2 andelar"
 
 #: contTables/options/diffProp.title
 msgid "Difference in proportions"
-msgstr "Differanse i proportioner"
+msgstr "Differenser mellan andelar"
 
 #: descriptives/ui[2][2][0].label
 msgid "Dispersion"
@@ -1808,11 +1808,11 @@ msgstr "Fördelning"
 
 #: R/descriptives.b.R
 msgid "Does not support weighted data yet."
-msgstr "Stöder inte viktade data ännu."
+msgstr "Stöder inte viktade data än."
 
 #: anovaOneW/options/welchs.title
 msgid "Don't assume equal (Welch's)"
-msgstr "Inte anta lik varians (Welch's)"
+msgstr "Anta inte lika varianser (Welch's)"
 
 #: anovaRM/ui/variablesupplier[1]/rmCells.template[0].ghostText
 msgid "drag variable here"
@@ -1900,8 +1900,8 @@ msgid ""
 "Empty cells in between subject design: at least one combination of between "
 "subject factor levels has 0 observations"
 msgstr ""
-"Tomma celler i mellansubjektdesign: åtminstone en kombination av nivåer på "
-"mellansubjektfaktorerna har 0 observationer"
+"Tomma celler i mellangruppsdesign: åtminstone en kombination av nivåer på "
+"mellangruppsfaktorerna har 0 observationer"
 
 #: ancova/options/emmWeights.title
 #: anova/options/emmWeights.title
@@ -1915,7 +1915,7 @@ msgstr "Lika cellvikter"
 
 #: descriptives/ui[2][0][1][0]/pcEqGr/pcNEqGr.suffix
 msgid "equal groups"
-msgstr "grupper med lik storlek"
+msgstr "lika stora grupper"
 
 #: ttestIS/results/ttest.columns.title
 #: ttestOneS/results/ttest.columns.title
@@ -1927,7 +1927,7 @@ msgstr "% fel"
 #: anova/options/emmPlotError.title
 #: anovaRM/options/emmPlotError.title
 msgid "Error bars"
-msgstr "Osäkerhetsstolpar"
+msgstr "Felstaplar"
 
 #: ancova/results/contrasts.template.columns.title
 #: anovaRM/results/contrasts.template.columns.title
@@ -1972,7 +1972,7 @@ msgstr "Estimat (Log-rate-ratio)"
 #: logRegMulti/ui[5].label
 #: logRegMulti/results/models.template/emm.title
 msgid "Estimated Marginal Means"
-msgstr "Estimerat genomsnitt"
+msgstr "Skattade marginalmedelvärden"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -1981,22 +1981,22 @@ msgstr "Estimerat genomsnitt"
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
 msgid "Estimated Marginal Means - {term}"
-msgstr "Estimerat genomsnitt - {term}"
+msgstr "Skattade marginalmedelvärden - {term}"
 
 #: cfa/ui[3].label
 msgid "Estimates"
-msgstr "Estimater"
+msgstr "Skattningar"
 
 #: R/logregbin.b.R
 msgid "Estimates represent the log odds of …"
-msgstr "Estimater representerar log-odds-ratioer för …"
+msgstr "Skattningarna anger logaritmen av oddset för…"
 
 #: R/logregbin.b.R
 msgid ""
 "Estimates represent the log odds of \"{dep} = {level1}\" vs. \"{dep} = "
 "{level2}\""
 msgstr ""
-"Estimater representerar log-odds-ratioer för “{dep} = {level1}” vs. “{dep} = "
+"Skattningarna anger logaritmen av oddset för “{dep} = {level1}” vs. “{dep} = "
 "{level2}”"
 
 #: efa/options/factorScoreMethod.title
@@ -2016,7 +2016,7 @@ msgstr "Exkludera per analys"
 #: ttestOneS/ui[1][0][2]/miss_listwise.label
 #: ttestPS/ui[1][0][2]/miss_listwise.label
 msgid "Exclude cases listwise"
-msgstr "Exkludera listvis"
+msgstr "Exkludera ofullständiga fall"
 
 #: anovaRM/results/groupSummary.columns.title
 msgid "Excluded"
@@ -2035,7 +2035,7 @@ msgstr "Förväntade antal"
 #: propTestN/options/ratio.title
 #: propTestN/ui[2].label
 msgid "Expected Proportions"
-msgstr "Förväntade proportioner"
+msgstr "Förväntade andelar"
 
 #: package/analyses/descriptives.menuGroup
 #: descriptives/options.menuGroup
@@ -2052,7 +2052,7 @@ msgstr "Utforskning"
 #: efa/results.title
 #: efa/results/text.title
 msgid "Exploratory Factor Analysis"
-msgstr "Exploratorisk faktoranalys"
+msgstr "Explorativ faktoranalys"
 
 #: efa/options/extraction.title
 msgid "Extraction"
@@ -2110,13 +2110,17 @@ msgid ""
 "removed due to missing values. To run the analysis, remove these unused "
 "levels from the factor."
 msgstr ""
+"Faktorn ”{factorName}” saknar observationer på nivåerna {levels}. Det kan "
+"hända om alla observationer på en nivå har filtrerats bort eller exkluderats "
+"på grund av saknade värden. Ta bort de oanvända nivåerna från faktorn för "
+"att kunna köra analysen."
 
 #: R/ancova.b.R
 msgid ""
 "Factor '{factorName}' contains no data (after removing rows with missing "
 "values)"
 msgstr ""
-"Faktor “{factorName}” innehåller inga data (efter att ha rensat räckor med "
+"Faktor “{factorName}” innehåller inga data (efter att ha rensat rader med "
 "saknade värden)"
 
 #: R/ancova.b.R
@@ -2125,7 +2129,7 @@ msgid ""
 "missing values)"
 msgstr ""
 "Faktor “{factorName}” innehåller bara en faktornivå (efter att ha rensat "
-"räckor med saknade värden)"
+"rader med saknade värden)"
 
 #: R/utilsreg.R
 msgid ""
@@ -2133,6 +2137,9 @@ msgid ""
 "happen when all observations of a level are excluded by filters or removed "
 "due to missing values."
 msgstr ""
+"Faktorn ”{varName}” har färre än två nivåer med observationer. Det kan hända "
+"om alla observationer på en nivå har filtrerats bort eller exkluderats på "
+"grund av saknade värden."
 
 #: jamovi/js/cfa.events.js:40
 msgid "Factor {0}"
@@ -2156,26 +2163,26 @@ msgstr "Faktorkovarianser"
 
 #: cfa/results/factorEst.title
 msgid "Factor Estimates"
-msgstr "Estimater för faktorerna"
+msgstr "Skattade faktorparametrar"
 
 #: cfa/results/factorEst/factorIntercept.title
 msgid "Factor Intercepts"
-msgstr "Skärningspunkt för faktor"
+msgstr "Faktorintercept"
 
 #: cfa/options/factInterceptEst.title
 msgid "Factor intercepts"
-msgstr "Skärningspunkter för faktorer"
+msgstr "Faktorintercept"
 
 #: R/efa.b.R
 #: cfa/results/factorLoadings.title
 #: efa/ui[1][1][1].label
 #: pca/ui[1][1][1].label
 msgid "Factor Loadings"
-msgstr "Faktorladinger"
+msgstr "Faktorladdningar"
 
 #: cfa/results/modelPerformance/modIndices/factorLoadingsMod.title
 msgid "Factor Loadings – Modification Indices"
-msgstr "Faktorladinger – Modifikationsindex"
+msgstr "Faktorladdningar – Modifikationsindex"
 
 #: efa/options/factorScoresOV.title
 #: pca/results/factorScoresOV.title
@@ -2188,7 +2195,7 @@ msgstr "Statistik för faktorer"
 
 #: efa/options/factorSummary.title
 msgid "Factor summary"
-msgstr "Sammandrag av faktorer"
+msgstr "Sammanfattning av faktorer"
 
 #: cfa/ui[2][1][0]/constrain_facVar.label
 msgid "Factor variances = 1"
@@ -2225,7 +2232,7 @@ msgstr "Fishers"
 #: contTables/options/fisher.title
 #: contTables/results/chiSq.columns.content
 msgid "Fisher's exact test"
-msgstr "Fishers exakt test"
+msgstr "Fishers exakta test"
 
 #: cfa/options/fitMeasures.title
 #: cfa/ui[4][1][0]/fitMeasures.label
@@ -2236,7 +2243,7 @@ msgstr "Fishers exakt test"
 #: logRegMulti/ui[3][0][0][0].label
 #: logRegOrd/ui[3][0][0][0].label
 msgid "Fit Measures"
-msgstr "Mål för modellanpassning"
+msgstr "Mått på modellanpassning"
 
 #: R/linreg.b.R
 msgid "Fitted"
@@ -2258,21 +2265,21 @@ msgstr "fast parameter"
 
 #: anovaOneW/options/phFlag.title
 msgid "Flag significant comparisons"
-msgstr "Marker signifikanta jämförelser"
+msgstr "Markera signifikanta jämförelser"
 
 #: corrMatrix/options/flag.title
 #: corrPart/options/flag.title
 msgid "Flag significant correlations"
-msgstr "Marker signifikanta korrelationer"
+msgstr "Markera signifikanta korrelationer"
 
 #: corrMatrix/options/flag.description.ui
 #: corrPart/options/flag.description.ui
 msgid "flag significant correlations (p < .05) with symbols."
-msgstr "marker signifikanta korrelationer (p < .05) med symboler."
+msgstr "markera signifikanta korrelationer (p < .05) med symboler."
 
 #: anovaOneW/options/phFlag.description.ui
 msgid "flag significant post-hoc comparisons."
-msgstr "marker signifikanta post-hoc-sammenligninger."
+msgstr "markera signifikanta post-hoc-jämförelser."
 
 #: package/analyses/propTest2.menuGroup
 #: package/analyses/propTestN.menuGroup
@@ -2309,7 +2316,7 @@ msgstr "Friedman"
 
 #: cfa/ui[2][0][0]/miss_fiml.label
 msgid "Full information maximum likelihood"
-msgstr "Maximum-likelihood-estimat baserat på fullständig information"
+msgstr "Maximum likelihood med all tillgänglig information"
 
 #: anovaOneW/ui[2][0][0][0]/phMethod_gamesHowell.label
 msgid "Games-Howell (unequal variances)"
@@ -2333,7 +2340,7 @@ msgstr "Gamma"
 #: logRegBin/ui[6][1][0][0].label
 #: logRegMulti/ui[5][1][0][0].label
 msgid "General Options"
-msgstr "Generella optioner"
+msgstr "Allmänna inställningar"
 
 #: anovaRM/options/effectSize/ges.title
 msgid "Generalised η²"
@@ -2341,7 +2348,7 @@ msgstr "Generaliserat η²"
 
 #: linReg/ui[2][1]/intercept_grandMean.label
 msgid "Grand mean (simple coding)"
-msgstr "Totalt genomsnitt (vid enkel koding)"
+msgstr "Övergripande medelvärde (vid enkel koding)"
 
 #: anovaRM/options/spherCorr/GG.title
 #: anovaRM/results/rmTable.columns.content
@@ -2392,7 +2399,7 @@ msgstr "Deskriptiv statistik för grupperna"
 
 #: anovaRM/results/groupSummary.title
 msgid "Group Summary"
-msgstr "Sammandrag per grupp"
+msgstr "Sammanfattning per grupp"
 
 #: anovaRM/options/groupSumm.title
 msgid "Group summary"
@@ -2400,7 +2407,7 @@ msgstr "Sammandrag per grupp"
 
 #: descriptives/options/freqGroupTotals.title
 msgid "Group totals"
-msgstr ""
+msgstr "Grupptotaler"
 
 #: anovaNP/options/group.title
 #: anovaOneW/options/group.title
@@ -2419,11 +2426,11 @@ msgstr ""
 
 #: R/ttestis.b.R
 msgid "Grouping variable '{a}' must have exactly 2 levels"
-msgstr "Grupperingsvariabeln “{a}” måste ha exakt 2 nivåer"
+msgstr "Grupperingsvariabeln \"{a}\" måste ha exakt 2 nivåer"
 
 #: R/ttestis.b.R
 msgid "Grouping variable '{a}' must not also be a dependent variable"
-msgstr "Grupperingsvariabel “{a}” måste inte också vara en beroende variabel"
+msgstr "Grupperingsvariabel \"{a}\" måste inte också vara en beroende variabel"
 
 #: R/corrmatrix.b.R
 #: R/corrpart.b.R
@@ -2437,7 +2444,7 @@ msgstr "Hₐ är en positiv korrelation"
 
 #: R/proptest2.b.R
 msgid "Hₐ is proportion {direction} {testValue}"
-msgstr "Hₐ är att andelen är {direction} {testValue}"
+msgstr "Hₐ: andelen {direction} {testValue}"
 
 #: R/conttables.b.R
 msgid "Haldane-Anscombe correction applied"
@@ -2463,7 +2470,7 @@ msgstr "gömd"
 #: efa/options/hideLoadings.title
 #: pca/options/hideLoadings.title
 msgid "Hide loadings below"
-msgstr "Dölj ladinger under"
+msgstr "Dölj laddingar under"
 
 #: R/descriptives.b.R
 msgid "Highest"
@@ -2475,7 +2482,7 @@ msgstr "Högst"
 #: contTables/options/hlresS.title
 #: contTables/options/hlresA.title
 msgid "Highlight values above"
-msgstr "Accentuera värdena över"
+msgstr "Markera värden ovanför"
 
 #: descriptives/options/hist.title
 msgid "Histogram"
@@ -2483,7 +2490,7 @@ msgstr "Histogram"
 
 #: descriptives/ui[4][0][0][0].label
 msgid "Histograms"
-msgstr "Histogrammer"
+msgstr "Histogram"
 
 #: ancova/options/postHocCorr/holm.title
 #: anova/options/postHocCorr/holm.title
@@ -2497,7 +2504,7 @@ msgstr "Holm"
 #: anovaRM/results/assump/leveneTable.title
 #: ttestIS/results/assum/eqv.title
 msgid "Homogeneity of Variances Test (Levene's)"
-msgstr "Test på varianshomogenitet (Levenes)"
+msgstr "Test för varianshomogenitet (Levenes)"
 
 #: ancova/options/homo.title
 #: anova/options/homo.title
@@ -2540,7 +2547,7 @@ msgstr "Om item (fråga) tas bort"
 
 #: anovaRM/options/groupSumm.description.ui
 msgid "include a summary of the groups"
-msgstr "tillfoga ett sammandrag av grupperna"
+msgstr "inkludera en sammanfattning per grupp"
 
 #: package/analyses/contTables.menuTitle
 #: contTables/options.menuTitle
@@ -2584,7 +2591,7 @@ msgstr "Korrelationer mellan faktorer"
 #: linReg/options/intercept.title
 #: linReg/ui[2][1].label
 msgid "Intercept"
-msgstr "Skärningspunkt"
+msgstr "Intercept"
 
 #: cfa/ui[3][1][0]/ci/ciWidth.label
 #: contTables/options/ciWidth.title
@@ -2632,12 +2639,12 @@ msgstr ""
 
 #: R/anovarm.b.R
 msgid "Item '{item}' consists of one level only"
-msgstr "Item “{item}” har endast en nivå"
+msgstr "Item \"{item}\" har endast en nivå"
 
 #: R/anovarm.b.R
 #: R/reliability.b.R
 msgid "Item '{item}' contains infinite values"
-msgstr "Item “{item}” innehåller oändliga värden"
+msgstr "Item \"{item}\" innehåller oändliga värden"
 
 #: R/anovarm.b.R
 #: R/reliability.b.R
@@ -2646,11 +2653,11 @@ msgstr "Item “{item}” innehåller endast saknade värden"
 
 #: R/reliability.b.R
 msgid "Item '{item}' has no variance"
-msgstr "Item “{item}” har ingen varians"
+msgstr "Item \"{item}\" har ingen varians"
 
 #: R/anovarm.b.R
 msgid "Item '{item}' needs to be numeric"
-msgstr "Item “{item}” måste vara numeriskt"
+msgstr "Item \"{item}\" måste vara numeriskt"
 
 #: R/reliability.b.R
 msgid ""
@@ -2664,7 +2671,7 @@ msgstr "Statistik på item-reliabilitet"
 
 #: reliability/ui[1][1][0].label
 msgid "Item Statistics"
-msgstr "Item-Statistik"
+msgstr "Item-statistik"
 
 #: reliability/options/itemRestCor.title
 #: reliability/results/items.columns.title
@@ -2706,7 +2713,7 @@ msgstr "Kendalls Tau-b"
 
 #: pca/results/assump/kmo.title
 msgid "KMO Measure of Sampling Adequacy"
-msgstr "KMO-mål för adekvat provtagning"
+msgstr "KMO-mått på urvalets lämplighet"
 
 #: efa/options/kmo.title
 #: pca/options/kmo.title
@@ -2726,11 +2733,11 @@ msgstr "Kurtosis"
 
 #: descriptives/options/boxLabelOutliers.title
 msgid "Label outliers"
-msgstr "Marker uteliggare"
+msgstr "Markera uteliggare"
 
 #: contTables/options/layers.title
 msgid "Layers"
-msgstr "Lag"
+msgstr "Lager"
 
 #: propTest2/results/table.columns.title
 #: propTestN/ui[2]/ratio.columns.label
@@ -2751,8 +2758,8 @@ msgid ""
 "Levene's test is significant (p < .05), suggesting a violation of the "
 "assumption of equal variances"
 msgstr ""
-"Levenes test är signifikant (p < .05), något som tyder på en brytning på "
-"antagandet om lika varianser"
+"Levenes test är signifikant (p < .05), något som tyder på att antagandet om "
+"lika varianser inte är uppfyllt"
 
 #: R/proptest2.b.R
 msgid "Likelihood"
@@ -2761,14 +2768,14 @@ msgstr "Sannolikhet"
 #: contTables/options/likeRat.title
 #: contTables/results/chiSq.columns.content
 msgid "Likelihood ratio"
-msgstr "Sannolikhetsförhållande"
+msgstr "Likelihoodkvot"
 
 #: logLinear/options/omni.title
 #: logRegBin/options/omni.title
 #: logRegMulti/options/omni.title
 #: logRegOrd/options/omni.title
 msgid "Likelihood ratio tests"
-msgstr "Tester av sannolikhetsförhållande"
+msgstr "Likelihoodkvottest"
 
 #: R/utilsanova.R
 msgid "linear"
@@ -2793,7 +2800,7 @@ msgstr ""
 "Linjär regression användes till att utforska förhållandet mellan en "
 "kontinuerligt beroende variabel, och en eller flera kontinuerliga och/eller "
 "kategoriska förklarande variabler. Andra statistiska metoder, som ANOVA och "
-"ANCOVA, är i realiteten bara formar för linjär regression."
+"ANCOVA, är i realiteten bara olika former av linjär regression."
 
 #: contTables/options/logOdds.title
 #: contTables/results/odds.columns.content
@@ -2814,7 +2821,7 @@ msgstr "Exakt log-odds-ratio"
 #: logLinear/ui.title
 #: logLinear/results.title
 msgid "Log-Linear Regression"
-msgstr "Log-lineær regression"
+msgstr "Log-linjär regression"
 
 #: package/analyses/logRegBin.menuSubgroup
 #: package/analyses/logRegMulti.menuSubgroup
@@ -2917,7 +2924,7 @@ msgstr "Mantel-Haenszel-trendtest"
 
 #: R/linreg.b.R
 msgid "Marginal Mean"
-msgstr "Genomsnitt"
+msgstr "Marginalmedelvärde"
 
 #: ancova/options/emMeans.title
 #: anova/options/emMeans.title
@@ -2927,7 +2934,7 @@ msgstr "Genomsnitt"
 #: logRegBin/options/emMeans.title
 #: logRegMulti/options/emMeans.title
 msgid "Marginal Means"
-msgstr "Gjennomsnitter"
+msgstr "Marginalmedelvärden"
 
 #: ancova/options/emmPlots.title
 #: anova/options/emmPlots.title
@@ -2947,7 +2954,7 @@ msgstr "Diagram med genomsnitt"
 #: logRegBin/options/emmTables.title
 #: logRegMulti/options/emmTables.title
 msgid "Marginal means tables"
-msgstr "Tabell med genomsnitt"
+msgstr "Tabell med marginalmedelvärden"
 
 #: anovaRM/results/assump/spherTable.columns.title
 msgid "Mauchly's W"
@@ -2988,7 +2995,7 @@ msgstr "McFaddens R²"
 
 #: R/conttablespaired.b.R
 msgid "McNemar requires a 2x2 table"
-msgstr "McNemar kräver en 2x2 tabelle"
+msgstr "McNemar kräver en 2x2 tabell"
 
 #: contTablesPaired/results/test.title
 msgid "McNemar Test"
@@ -3020,13 +3027,13 @@ msgstr "McNemar-test"
 #: ttestOneS/results/descriptives.columns.title
 #: ttestPS/results/desc.columns.title
 msgid "Mean"
-msgstr "Genomsnitt"
+msgstr "Medelvärde"
 
 #: R/anovaonew.b.R
 #: R/ttestis.b.R
 #: R/ttestps.b.R
 msgid "Mean ({ciWidth}% CI)"
-msgstr "Genomsnitt ({ciWidth}% KI)"
+msgstr "Medelvärde ({ciWidth}% KI)"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -3045,7 +3052,7 @@ msgstr "Genomsnittlig skillnad"
 #: ttestPS/ui[1][1][0]/meanDiff.label
 #: ttestPS/results/ttest.columns.title
 msgid "Mean difference"
-msgstr "Genomsnittligt differanse"
+msgstr "Genomsnittlig skillnad"
 
 #: descriptives/ui[2][2][1].label
 msgid "Mean Dispersion"
@@ -3054,7 +3061,7 @@ msgstr "Genomsnittlig spridning"
 #: reliability/options/meanScoreOV.title
 #: reliability/results/meanScoreOV.title
 msgid "Mean score"
-msgstr "Genomsnittlig poängsumma"
+msgstr "Medepoäng"
 
 #: ancova/results/main.columns.title
 #: anovaRM/results/rmTable.columns.title
@@ -3062,11 +3069,11 @@ msgstr "Genomsnittlig poängsumma"
 #: linReg/results/models.template/anova.columns.title
 #: mancova/results/univar.columns.title
 msgid "Mean Square"
-msgstr "Varians"
+msgstr "Medelkvadrat"
 
 #: anovaRMNP/options/plotType/means.title
 msgid "Means"
-msgstr "Genomsnitt"
+msgstr "Medelvärden"
 
 #: R/anovarmnp.b.R
 msgid "Measure"
@@ -3128,16 +3135,16 @@ msgstr "Minimum"
 
 #: R/pca.b.R
 msgid "Minimum residual"
-msgstr "Minst residuum"
+msgstr "Minst residual"
 
 #: efa/options/extraction/minres.title
 msgid "Minimum residuals"
-msgstr "Minsta residuer"
+msgstr "Minsta residualer"
 
 #: efa/options/minEigen.title
 #: pca/options/minEigen.title
 msgid "Minimum value"
-msgstr "Minimumsvärde"
+msgstr "Minimumvärde"
 
 #: R/descriptives.b.R
 #: descriptives/options/missing.title
@@ -3194,7 +3201,7 @@ msgstr "Modell"
 #: logRegMulti/ui[1].label
 #: logRegOrd/ui[1].label
 msgid "Model Builder"
-msgstr "Sette upp modell"
+msgstr "Modellspecifikation"
 
 #: linReg/ui[5].label
 #: logLinear/ui[4].label
@@ -3237,11 +3244,11 @@ msgstr "Problem med modellanpassningen upptäckt!"
 #: logRegOrd/results/modelFit.title
 #: pca/results/modelFit/fit.title
 msgid "Model Fit Measures"
-msgstr "Mål för modellanpassning"
+msgstr "Mått på modellanpassning"
 
 #: efa/options/modelFit.title
 msgid "Model fit measures"
-msgstr "Mål för modellanpassning"
+msgstr "Mått på modellanpassning"
 
 #: linReg/results/models.title
 #: logLinear/results/models.title
@@ -3291,7 +3298,7 @@ msgstr "Monte Carlo-simulering"
 
 #: R/descriptives.b.R
 msgid "More than one mode exists, only the first is reported"
-msgstr "Det finns mer än en modus, bara den första berettes"
+msgstr "Det finns mer än en modus, bara den första rapporteras"
 
 #: descriptives/ui[2][3][2][0]/extreme.label
 msgid "Most extreme"
@@ -3304,7 +3311,7 @@ msgstr "MSA"
 #: package/analyses/logRegMulti.menuSubtitle
 #: logRegMulti/options.menuSubtitle
 msgid "Multinomial"
-msgstr "Multinominell"
+msgstr "Multinomial"
 
 #: package/analyses/logRegMulti.title
 #: package/analyses/logRegMulti.description
@@ -3313,7 +3320,7 @@ msgstr "Multinominell"
 #: logRegMulti/ui.title
 #: logRegMulti/results.title
 msgid "Multinomial Logistic Regression"
-msgstr "Multinomisk logistisk regression"
+msgstr "Multinomial logistisk regression"
 
 #: package/analyses/mancova.description
 #: mancova/options.description.main
@@ -3323,8 +3330,8 @@ msgid ""
 "categorical and/or continuous explanatory variables."
 msgstr ""
 "Den multivariate kovariansanalysen (MANCOVA) användes till att utforska "
-"sammanhang mellan flera beroende variabler, och en eller flera kategoriska "
-"och/eller kontinuerliga förklaringsvariabler."
+"samband mellan flera beroende variabler, och en eller flera kategoriska och/"
+"eller kontinuerliga förklaringsvariabler."
 
 #: mancova/options/multivar.title
 #: mancova/ui[1][0][0].label
@@ -3333,7 +3340,7 @@ msgstr "Multivariat statistik"
 
 #: mancova/results/multivar.title
 msgid "Multivariate Tests"
-msgstr "Multivariate tester"
+msgstr "Multivariata tester"
 
 #: R/descriptives.b.R
 msgid "N"
@@ -3368,7 +3375,7 @@ msgid ""
 "No factors defined. Box's M test is only relevant when model contains "
 "factors."
 msgstr ""
-"Inga faktorer är definierade. M-test av Box är bara relevant när modellen "
+"Inga faktorer är definierade. Box  M-test är bara relevant när modellen "
 "innehåller faktorer."
 
 #: contTables/ui[1][0][1][0][0].label
@@ -3381,7 +3388,7 @@ msgstr "Nominell"
 #: anovaNP/options.menuSubgroup
 #: anovaRMNP/options.menuSubgroup
 msgid "Non-Parametric"
-msgstr "Ikke-parametrisk"
+msgstr "Icke-parametrisk"
 
 #: ancova/options/contrasts.template/type/none.title
 #: ancova/options/emmPlotError/none.title
@@ -3403,11 +3410,11 @@ msgstr "inga"
 
 #: reliability/ui[2]/revItemsSupplier.label
 msgid "Normal Scaled Items"
-msgstr "Normalskalerte items"
+msgstr "Item med oförändrad kodning"
 
 #: descriptives/ui[2][3][1].label
 msgid "Normality"
-msgstr "Antagande av normalfördelning"
+msgstr "Antagande om normalfördelning"
 
 #: ancova/options/norm.title
 #: anova/options/norm.title
@@ -3432,8 +3439,8 @@ msgstr "Test på normalfördelning (Shapiro-Wilk)"
 #: R/logregbin.b.R
 msgid "Not all coefficients could be estimated (likely due to singular fit)"
 msgstr ""
-"Inte alla koefficienter kunde estimeras (troligen eftersom resultatmatrisen "
-"är singulær)"
+"Inte alla koefficienter kunde estimeras (troligen på grund av en singulär "
+"modellanpassning)"
 
 #: R/descriptives.b.R
 msgid "Not all statistics support weighted data yet."
@@ -3445,7 +3452,7 @@ msgstr "Inte tillgängligt på grund av för stort antal mätningar (> 5000)."
 
 #: R/mancova.b.R
 msgid "Not enough degrees of freedom to estimate all the model effects"
-msgstr "Inte nog frihetsgrader till att estimera alla modelleffekterna"
+msgstr "Inte tillräckligt med frihetsgrader för att skatta alla modelleffekter"
 
 #: pca/ui[1][0][1].label
 msgid "Number of Components"
@@ -3471,7 +3478,8 @@ msgstr "Antal faktorer"
 msgid ""
 "Number of requested extreme values is higher than the number of rows in the "
 "data."
-msgstr "Antal för frågade extremvärden är högre än antal räckor i datana."
+msgstr ""
+"Det angivna antalet extremvärden är större än antalet rader i datamaterialet."
 
 #: efa/options/rotation/oblimin.title
 #: pca/options/rotation/oblimin.title
@@ -3490,7 +3498,7 @@ msgstr "Observerat"
 
 #: contTables/options/obs.title
 msgid "Observed counts"
-msgstr "Observerat (antal)"
+msgstr "Observerat antal"
 
 #: ancova/options/emmPlotData.title
 #: anova/options/emmPlotData.title
@@ -3514,11 +3522,11 @@ msgstr "Odds-ratio"
 #: logRegOrd/results/models.template/coef.columns.title
 #: logRegOrd/results/models.template/thres.columns.title
 msgid "Odds ratio"
-msgstr "Odds-ratio"
+msgstr "Oddskvot"
 
 #: contTables/options/yaxisPc/total_pc.title
 msgid "of total"
-msgstr "av totalt"
+msgstr "av totalen"
 
 #: linReg/results/models.template/anova.title
 msgid "Omnibus ANOVA Test"
@@ -3529,7 +3537,7 @@ msgstr "Omnibus ANOVA-test"
 #: logRegMulti/results/models.template/lrt.title
 #: logRegOrd/results/models.template/lrt.title
 msgid "Omnibus Likelihood Ratio Tests"
-msgstr "Omnibus Likelihood-Ratio-tester"
+msgstr "Omnibus-likelihoodkvottest"
 
 #: linReg/ui[5][0][0][0].label
 msgid "Omnibus Test"
@@ -3544,23 +3552,24 @@ msgstr "Omnibus-tester"
 
 #: R/ttestis.b.R
 msgid "One or both groups do not contain enough observations"
-msgstr "En eller båda grupperna innehåller inte nog observationer"
+msgstr ""
+"En eller båda grupperna innehåller inte tillräckligt antal observationer"
 
 #: R/ttestps.b.R
 msgid "One or both variables are not numeric"
-msgstr "En av eller båda variablerna är inte numeriska"
+msgstr "En eller båda variabler är inte numeriska"
 
 #: R/ttestps.b.R
 msgid "One or both variables contain infinite values"
-msgstr "Åtminstone en variable innehåller oändliga värden"
+msgstr "Åtminstone en variabel innehåller oändliga värden"
 
 #: R/ttestps.b.R
 msgid "One or both variables contain no observations"
-msgstr "Åtminstone en variable innehåller inga observationer"
+msgstr "Åtminstone en variabel innehåller inga observationer"
 
 #: R/ttestps.b.R
 msgid "One or both variables do not contain enough observations"
-msgstr "Åtminstone en variable innehåller inte nog observationer"
+msgstr "Åtminstone en variabel innehåller inte nog observationer"
 
 #: R/logregbin.b.R
 msgid ""
@@ -3575,7 +3584,7 @@ msgstr ""
 #: propTest2/options.menuSubgroup
 #: propTestN/options.menuSubgroup
 msgid "One Sample Proportion Tests"
-msgstr "Proportionstests med ett urval"
+msgstr "Test av andelar i ett stickprov"
 
 #: package/analyses/ttestOneS.title
 #: package/analyses/ttestOneS.menuTitle
@@ -3584,7 +3593,7 @@ msgstr "Proportionstests med ett urval"
 #: ttestOneS/results.title
 #: ttestOneS/results/ttest.title
 msgid "One Sample T-Test"
-msgstr "t-test för ett urval"
+msgstr "t-test för ett stickprov"
 
 #: package/analyses/anovaOneW.title
 #: package/analyses/anovaOneW.menuTitle
@@ -3606,7 +3615,7 @@ msgstr "ANOVA med en faktor (Fisher)"
 #: anovaNP/ui.title
 #: anovaNP/results.title
 msgid "One-Way ANOVA (Non-parametric)"
-msgstr "ANOVA med en faktor (ikke-parametrisk)"
+msgstr "ANOVA med en faktor (icke-parametrisk)"
 
 #: R/anovaonew.b.R
 msgid "One-Way ANOVA (Welch's)"
@@ -3615,7 +3624,7 @@ msgstr "ANOVA med en faktor (Welch)"
 #: anovaRM/ui[7].label
 #: cfa/ui[2].label
 msgid "Options"
-msgstr "Optioner"
+msgstr "Inställningar"
 
 #: contTables/ui[1][0][1][1][0].label
 msgid "Ordinal"
@@ -3633,7 +3642,7 @@ msgstr "Ordinal logistisk regression"
 #: package/analyses/logRegOrd.menuTitle
 #: logRegOrd/options.menuTitle
 msgid "Ordinal Outcomes"
-msgstr "Ordinale resultat"
+msgstr "Ordinala utfall"
 
 #: descriptives/ui[2][3][2].label
 msgid "Outliers"
@@ -3647,15 +3656,15 @@ msgstr "Uteliggare"
 #: logRegBin/ui[6][1][1][0].label
 #: logRegMulti/ui[5][1][1][0].label
 msgid "Output"
-msgstr "Utgåva"
+msgstr "Resultat"
 
 #: R/pca.b.R
 msgid "Overall"
-msgstr "Allt i allt"
+msgstr "Övergripande"
 
 #: R/ancova.b.R
 msgid "Overall model"
-msgstr "Hela modell"
+msgstr "Hela modellen"
 
 #: linReg/ui[4][0][1][0].label
 #: linReg/results/modelFit.columns.superTitle
@@ -3664,7 +3673,7 @@ msgstr "Hela modell"
 #: logRegMulti/results/modelFit.columns.superTitle
 #: logRegOrd/results/modelFit.columns.superTitle
 msgid "Overall Model Test"
-msgstr "Test av den hela modellen"
+msgstr "Test av hela modellen"
 
 #: ancova/options/modelTest.title
 #: anova/options/modelTest.title
@@ -3673,7 +3682,7 @@ msgstr "Test av den hela modellen"
 #: logRegMulti/options/modelTest.title
 #: logRegOrd/options/modelTest.title
 msgid "Overall model test"
-msgstr "Test av den hela modellen"
+msgstr "Test av hela modellen"
 
 #: R/ancova.b.R
 #: R/descriptives.b.R
@@ -3717,7 +3726,7 @@ msgstr "p<sub>Tukey</sub>"
 #: package/analyses/contTablesPaired.menuTitle
 #: contTablesPaired/options.menuTitle
 msgid "Paired Samples"
-msgstr "Parade urval"
+msgstr "Parade stickprov"
 
 #: package/analyses/contTablesPaired.title
 #: contTablesPaired/options.title
@@ -3733,7 +3742,7 @@ msgstr "Korstabeller för parade urval"
 #: ttestPS/results.title
 #: ttestPS/results/ttest.title
 msgid "Paired Samples T-Test"
-msgstr "Paret t-test"
+msgstr "t-test för parade stickprov"
 
 #: ttestPS/options/pairs.title
 msgid "Paired Variables"
@@ -3846,7 +3855,7 @@ msgstr "Pearson"
 
 #: R/corrmatrix.b.R
 msgid "Pearson correlation cannot be calculated for non-numeric values"
-msgstr "Pearson-korrelation kan inte beräknas för ikke-numeriske värden"
+msgstr "Pearson-korrelation kan inte beräknas för icke-numeriska värden"
 
 #: R/conttables.b.R
 #: contTables/options/resP.title
@@ -3860,11 +3869,11 @@ msgstr "Pearsons r"
 
 #: R/reliability.b.R
 msgid "Pearson{}Correlation"
-msgstr "Pearson{}Korrelation"
+msgstr "Pearson{}korrelation"
 
 #: descriptives/options/freqPc.title
 msgid "Percentage of total"
-msgstr ""
+msgstr "Procent av totalen"
 
 #: contTables/options/yaxis/ypc.title
 #: contTables/ui[1][1][0][1][0].label
@@ -3874,7 +3883,7 @@ msgstr "Procentandelar"
 
 #: R/conttables.b.R
 msgid "Percentages of total"
-msgstr "Procentandelar av totalt"
+msgstr "Procentandelar av totalen"
 
 #: R/conttables.b.R
 msgid "Percentages within {var}"
@@ -3882,41 +3891,41 @@ msgstr "Procentandelar inom {var}"
 
 #: descriptives/options/pc.title
 msgid "Percentile"
-msgstr "Persentil"
+msgstr "Percentil"
 
 #: descriptives/ui[2][0][1].label
 msgid "Percentile Values"
-msgstr "Persentilvården"
+msgstr "Percentilvärden"
 
 #: descriptives/options/pcValues.title
 msgid "Percentile values"
-msgstr "Persentilvården"
+msgstr "Percentilvärden"
 
 #: R/descriptives.b.R
 #: descriptives/ui[2][0][1][1]/pc.label
 msgid "Percentiles"
-msgstr "Persentiler"
+msgstr "Percentiler"
 
 #: ttestIS/options/mann.description.ui
 msgid "perform a Mann-Whitney U test."
-msgstr "genomför Mann-Whitney U-test."
+msgstr "genomför ett Mann-Whitney U-test."
 
 #: ttestOneS/options/norm.description.ui
 msgid ""
 "perform a Shapiro-Wilk test of normality. A low p-value suggests the data is "
 "not from a normal distribution."
 msgstr ""
-"genomför Shapiro-Wilk-test på normalfördelning. En låg p-värde antyder att "
-"datana inte kommer från en normalfördelning."
+"genomför ett Shapiro-Wilk-test för normalfördelning. Ett lågt p-värde "
+"antyder att data avviker från en normalfördelning."
 
 #: ancova/options/modelTest.description.ui
 #: anova/options/modelTest.description.ui
 msgid "perform an overall model test."
-msgstr "genomför en test för hela modellen."
+msgstr "genomför ett test för hela modellen."
 
 #: anovaOneW/options/fishers.description.ui
 msgid "perform Fisher's (or what might be call 'normal') ANOVAs."
-msgstr "genomför Fishers (eller vad kan kallas “vanliga”) ANOVAer."
+msgstr "genomför variansanalyser enligt Fisher (vanlig ANOVA)."
 
 #: ttestIS/options/norm.description.ui
 #: ttestPS/options/norm.description.ui
@@ -3924,8 +3933,8 @@ msgid ""
 "perform Shapiro-Wilk tests of normality. A low p-value suggests the data is "
 "not from a normal distribution."
 msgstr ""
-"genomför Shapiro-Wilk-tester på normalfördelning. En låg p-värde antyder att "
-"datana inte kommer från en normalfördelning."
+"genomför ett Shapiro-Wilk-test för normalfördelning. Ett lågt p-värde "
+"antyder att data avviker från en normalfördelning."
 
 #: ancova/options/norm.description.ui
 #: anova/options/norm.description.ui
@@ -3933,8 +3942,8 @@ msgid ""
 "perform Shapiro-Wilk tests of normality. A low p-value suggests the "
 "residuals are not normally distributed."
 msgstr ""
-"genomför Shapiro-Wilk-tester på normalfördelning. En låg p-värde antyder att "
-"residuene inte kommer från en normalfördelning."
+"genomför Shapiro-Wilk-tester för normalfördelning. Ett lågt p-värde antyder "
+"att residualerna avviker från en normalfördelning."
 
 #: ttestIS/options/students.description.ui
 msgid "perform Student's independent samples t-tests."
@@ -3942,7 +3951,7 @@ msgstr "genomför Students oberoende t-tester."
 
 #: ttestOneS/options/students.description.ui
 msgid "perform Student's one-sample t-tests."
-msgstr "genomför Students t-test för ett urval."
+msgstr "genomför Students t-test för ett stickprov."
 
 #: ttestPS/options/students.description.ui
 msgid "perform Student's paired samples t-tests."
@@ -3959,7 +3968,7 @@ msgstr "genomför Welchs tester."
 #: ttestOneS/options/wilcoxon.description.ui
 #: ttestPS/options/wilcoxon.description.ui
 msgid "perform Wilcoxon signed rank tests."
-msgstr "genomför Wilcoxon-test av foderteckenfördelning."
+msgstr "genomför Wilcoxons teckenrangtest."
 
 #: contTables/options/phiCra.title
 msgid "Phi and Cramer's V"
@@ -3967,7 +3976,7 @@ msgstr "Phi och Cramers V"
 
 #: contTables/results/nom.columns.content
 msgid "Phi-coefficient"
-msgstr "Phi-koeffisient"
+msgstr "Phi-koefficient"
 
 #: mancova/options/multivar/pillai.title
 #: mancova/results/multivar.columns.content
@@ -3984,13 +3993,13 @@ msgstr "Diagram"
 
 #: corrMatrix/options/plotDens.description.ui
 msgid "plot densities along the diagonal of the correlation matrix plot."
-msgstr "ge ut täthetsdiagram längs huvuddiagonalen i korrelationsdiagrammet."
+msgstr "visa täthetskurvor längs diagonalen i korrelationsdiagrammet."
 
 #: ancova/options/emmPlotData.description.ui
 #: anova/options/emmPlotData.description.ui
 #: anovaRM/options/emmPlotData.description.ui
 msgid "plot the data along with the marginal means."
-msgstr "sätt rådataene tillsammans med de estimerade genomsnitten."
+msgstr "visa datapunkterna och marginalmedelvärdena i samma diagram."
 
 #: anovaRMNP/options/plotType.title
 msgid "Plot Type"
@@ -4061,7 +4070,7 @@ msgstr "Post-hoc-tester – $key"
 #: cfa/ui[5][0][0].label
 #: cfa/results/modelPerformance.title
 msgid "Post-Hoc Model Performance"
-msgstr "Kvaliteten på post-hoc-modellen"
+msgstr "Modelldiagnostik (post hoc)"
 
 #: anovaOneW/ui[2][0][0][0].label
 msgid "Post-Hoc Test"
@@ -4086,15 +4095,15 @@ msgstr "Posterior-diagram"
 
 #: R/logregbin.b.R
 msgid "Predicted"
-msgstr "Förväntat"
+msgstr "Predicerad"
 
 #: R/logregbin.b.R
 msgid "Predicted probability of … = … (vs … = …)"
-msgstr "Förväntade sannolikhet för … = … (mot … = …)"
+msgstr "Predicerad sannolikhet för … = … (mot … = …)"
 
 #: R/logregbin.b.R
 msgid "Predicted probability of {dep} = {level1} (vs {dep} = {level2})"
-msgstr "Förväntade sannolikhet för {dep} = {level1} (vs {dep} = {level2})"
+msgstr "Predicerad sannolikhet för {dep} = {level1} (vs {dep} = {level2})"
 
 #: R/linreg.b.R
 #: linReg/options/predictOV.title
@@ -4102,7 +4111,7 @@ msgstr "Förväntade sannolikhet för {dep} = {level1} (vs {dep} = {level2})"
 #: logRegBin/options/predictOV.title
 #: logRegBin/results/predictOV.title
 msgid "Predicted values"
-msgstr "Förväntade värden"
+msgstr "Predicerade värden"
 
 #: logRegBin/ui[7].label
 #: logRegBin/results/models.template/pred.title
@@ -4112,7 +4121,7 @@ msgstr "Prediktion"
 #: logRegBin/ui[7][0][1][0].label
 #: logRegBin/results/models.template/pred/measures.title
 msgid "Predictive Measures"
-msgstr "Förväntade mål"
+msgstr "Mått på prediktionsförmåga"
 
 #: linReg/results/models.template/coef.columns.title
 #: logLinear/results/models.template/lrt.columns.title
@@ -4159,13 +4168,13 @@ msgstr "Huvudkomponentanalys"
 #: ttestOneS/ui[1][0][0]/students/bf/bfPrior.label
 #: ttestPS/ui[1][0][0]/students/bf/bfPrior.label
 msgid "Prior"
-msgstr "Antagelse (prior)"
+msgstr "Prior"
 
 #: ttestIS/options/bfPrior.title
 #: ttestOneS/options/bfPrior.title
 #: ttestPS/options/bfPrior.title
 msgid "Prior width"
-msgstr "Bredd på antagelse (prior)"
+msgstr "Priorfördelningens bredd"
 
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
@@ -4186,53 +4195,53 @@ msgstr "Promax"
 #: propTestN/ui[2]/ratio.columns.label
 #: propTestN/results/props.columns.title
 msgid "Proportion"
-msgstr "Proportion"
+msgstr "Andel"
 
 #: package/analyses/propTest2.title
 #: propTest2/options.title
 #: propTest2/ui.title
 #: propTest2/results.title
 msgid "Proportion Test (2 Outcomes)"
-msgstr "Proportionstest (2 resultat)"
+msgstr "Test av andelar (2 utfall)"
 
 #: package/analyses/propTestN.title
 #: propTestN/options.title
 #: propTestN/ui.title
 #: propTestN/results.title
 msgid "Proportion Test (N Outcomes)"
-msgstr "Proportionstest (N resultat)"
+msgstr "Test av andelar (N utfall)"
 
 #: ancova/options/postHocES.description.ui
 #: anova/options/postHocES.description.ui
 msgid "provide a Cohen's d measure of effect size for the post-hoc tests."
-msgstr "ge ut effektstorlekarna (Cohens d) för post-hoc tester."
+msgstr "ge effektstorlekarna (Cohens d) för post-hoc tester."
 
 #: ttestOneS/options/ci.description.ui
 msgid ""
 "provide a confidence interval for the difference between the mean estimate "
 "and the test value."
 msgstr ""
-"ge ut konfidensintervaller för skillnaden mellan de gjennomsnittsestimatene "
-"och testvärdet."
+"ge konfidensintervall för skillnaden mellan genomsnittsskattningarna och "
+"testvärdet."
 
 #: corrMatrix/options/plots.description.ui
 msgid "provide a correlation matrix plot."
-msgstr "ge ut korrelationsdiagram."
+msgstr "redovisa korrelationsdiagram."
 
 #: corrMatrix/options/kendall.description.ui
 #: corrPart/options/kendall.description.ui
 msgid "provide a Kendall's tau-b for each combination of variables."
-msgstr "ge ut Kendalls tau-b för varje kombination av variabler."
+msgstr "redovisa Kendalls tau-b för varje kombination av variabler."
 
 #: corrMatrix/options/sig.description.ui
 #: corrPart/options/sig.description.ui
 msgid "provide a p-value for each correlation co-efficient."
-msgstr "ge ut p-värde för varje korrelationskoefficient."
+msgstr "redovisa ett p-värde för varje korrelationskoefficient."
 
 #: corrMatrix/options/pearson.description.ui
 #: corrPart/options/pearson.description.ui
 msgid "provide a Pearson's r for each combination of variables."
-msgstr "ge ut Pearsons r för varje kombination av variabler."
+msgstr "redovisa Pearsons r för varje kombination av variabler."
 
 #: ttestOneS/options/qq.description.ui
 msgid ""
@@ -4241,88 +4250,88 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the data is not "
 "from a normal distribution."
 msgstr ""
-"ge ut Q-Q-diagram för residuene – diagram visar de faktiska residuene mot "
-"vad kunde förväntas om datana var <i>perfekt</i> normalfördelad. Stora "
-"avvikelser från den diagonale linjen tyder på att datana inte kommer från en "
-"normalfördelning."
+"redovisa Q-Q-diagram för residualerna – diagram visar de faktiska "
+"residualerna mot vad kunde förväntas om data var <i>perfekt</i> "
+"normalfördelad. Stora avvikelser från den diagonala linjen tyder på att data "
+"avviker från en normalfördelning."
 
 #: corrMatrix/options/spearman.description.ui
 #: corrPart/options/spearman.description.ui
 msgid "provide a Spearman's rho for each combination of variables."
-msgstr "ge ut Spearmans rho för varje kombination av variabler."
+msgstr "redovisa Spearmans rho för varje kombination av variabler."
 
 #: ttestOneS/options/desc.description.ui
 msgid "provide a table of descriptives for each variable."
-msgstr "ge ut en tabell med deskriptiv statistik för varje variable."
+msgstr "redovisa en tabell med deskriptiv statistik för varje variabel."
 
 #: ancova/options/emmTables.description.ui
 #: anova/options/emmTables.description.ui
 #: anovaRM/options/emmTables.description.ui
 msgid "provide a table of the estimated marginal means."
-msgstr "ge ut tabell med de estimerade genomsnitten."
+msgstr "redovisa en tabell med de skattade marginalmedelvärdena."
 
 #: ttestIS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's independent samples t-tests."
-msgstr "ge ut Bayes-faktorer för Students oberoende t-tester."
+msgstr "redovisa Bayes-faktorer för Students oberoende t-tester."
 
 #: ttestOneS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's one-sample t-tests."
-msgstr "ge ut Bayes-faktorer för Students t-tester med ett urval."
+msgstr "redovisa Bayes-faktorer för Students t-tester med ett urval."
 
 #: ttestPS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's paired samples t-tests."
-msgstr "ge ut Bayes-faktorer för Students parade t-tester."
+msgstr "redovisa Bayes-faktorer för Students parade t-tester."
 
 #: corrMatrix/options/ci.description.ui
 msgid "provide confidence intervals for Pearson's r."
-msgstr "ge ut konfidensintervaller för Pearsons r."
+msgstr "redovisa konfidensintervall för Pearsons r."
 
 #: ttestIS/options/ciES.description.ui
 #: ttestOneS/options/ciES.description.ui
 #: ttestPS/options/ciES.description.ui
 msgid "provide confidence intervals for the effect-sizes"
-msgstr "ge ut konfidensintervaller för effektstorlekarna"
+msgstr "redovisa konfidensintervall för effektstorlekarna"
 
 #: ttestIS/options/ci.description.ui
 #: ttestPS/options/ci.description.ui
 msgid "provide confidence intervals for the mean differences."
-msgstr "ge ut konfidensintervaller för de genomsnittliga differansene."
+msgstr "redovisa konfidensintervall för medelvärdesskillnaderna."
 
 #: ancova/options/postHocEsCi.description.ui
 #: anova/options/postHocEsCi.description.ui
 msgid "provide confidence intervals for the post-hoc effect sizes."
-msgstr "ge ut konfidensintervaller för post-hoc-effektstørrelsene."
+msgstr "redovisa konfidensintervall för post-hoc-effektstorlekarna."
 
 #: corrMatrix/options/plotStats.description.ui
 msgid "provide correlation co-efficients in the correlation matrix plot."
-msgstr "sätt korrelationskoefficienter i korrelationsdiagrammet."
+msgstr "redovisa korrelationskoefficienter i korrelationsdiagrammet."
 
 #: anovaOneW/options/descPlot.description.ui
 msgid "provide descriptive plots for each group."
-msgstr "ge ut deskriptivstatistiske diagram för varje grupp."
+msgstr "redovisa deskriptiva diagram för varje grupp."
 
 #: ttestOneS/options/plots.description.ui
 msgid "provide descriptive plots for each variable."
-msgstr "ge ut deskriptivstatistiske diagram för varje variable."
+msgstr "redovisa deskriptiva diagram för varje variabel."
 
 #: ttestPS/options/plots.description.ui
 msgid "provide descriptives for each group of measurements."
-msgstr "ge ut deskriptiv statistik för varje grupp av mätningar."
+msgstr "redovisa deskriptiv statistik för varje grupp av mätningar."
 
 #: anovaOneW/options/desc.description.ui
 #: ttestIS/options/desc.description.ui
 msgid "provide descriptives for each group."
-msgstr "ge ut deskriptiv statistik för varje grupp."
+msgstr "redovisa deskriptiv statistik för varje grupp."
 
 #: ttestIS/options/plots.description.ui
 msgid "provide descriptives plots."
-msgstr "ge ut deskriptivstatistiske diagram."
+msgstr "redovisa deskriptiva diagram."
 
 #: ttestIS/options/effectSize.description.ui
 #: ttestOneS/options/effectSize.description.ui
 #: ttestPS/options/effectSize.description.ui
 msgid "provide effect-sizes (Cohen's d)."
-msgstr "ge ut effektstorlekar (Cohens d)."
+msgstr "redovisa effektstorlekar (Cohens d)."
 
 #: ancova/options/homo.description.ui
 #: anova/options/homo.description.ui
@@ -4331,8 +4340,8 @@ msgid ""
 "provide Levene's test for homogeneity of variances. A low p-value suggests "
 "the groups have unequal variances."
 msgstr ""
-"genomför Levenes test för varianshomogenitet. En låg p-värde antyder att "
-"grupperna har olik varians."
+"redovisa Levenes test för varianshomogenitet. Ett lågt p-värde antyder att "
+"gruppernas varianser skiljer sig åt."
 
 #: anovaOneW/options/eqv.description.ui
 #: ttestIS/options/eqv.description.ui
@@ -4340,48 +4349,48 @@ msgid ""
 "provide Levene's tests for the homogeneity of variances. A low p-value "
 "suggests the groups have unequal variances."
 msgstr ""
-"genomför Levenes test för varianshomogenitet. En låg p-värde antyder att "
-"grupperna har olik varians."
+"redovisa Levenes test för varianshomogenitet. Ett lågt p-värde antyder att "
+"gruppernas varianser skiljer sig åt."
 
 #: ttestIS/options/meanDiff.description.ui
 #: ttestPS/options/meanDiff.description.ui
 msgid "provide mean differences and standard errors of the mean differences."
-msgstr "ge ut de genomsnittliga differansene och standardfelet av dessa."
+msgstr "redovisa skillnaderna mellan medelvärdena och deras standardfel."
 
 #: anovaOneW/options/phMeanDif.description.ui
 msgid "provide mean differences with the post-hoc tests."
-msgstr "ge ut de genomsnittliga differansene med post-hoc-testene."
+msgstr "redovisa medelvärdesskillnaderna tillsammans med post hoc-testen."
 
 #: ttestOneS/options/meanDiff.description.ui
 msgid ""
 "provide mean differences, and standard errors of the mean differences, "
 "between the mean estimate, and the test value."
 msgstr ""
-"ge ut de genomsnittliga differansene mellan gjennomsnittsestimatet och "
-"testvärdet och därtill standardfelet för denna differansen."
+"redovisa skillnaden mellan det skattade medelvärdet och testvärdet samt "
+"standardfelet för skillnaden."
 
 #: ancova/options/effectSize.description.ui
 #: anova/options/effectSize.description.ui
 #: anovaRM/options/effectSize.description.ui
 msgid "provide measures of effect size; η², partial η², or ω²."
-msgstr "ge ut effektstorlek; antingen η², partiell η² eller ω²."
+msgstr "redovisa effektstorlek; antingen η², partiell η² eller ω²."
 
 #: anovaRM/options/spherCorr.description.ui
 msgid "provide p-value corrections for sphericity."
-msgstr "ge ut korrektion av sfäricitet för p-vårdena."
+msgstr "redovisa p-värden korrigerade för sfäricitet."
 
 #: ancova/options/emmPlots.description.ui
 #: anova/options/emmPlots.description.ui
 #: anovaRM/options/emmPlots.description.ui
 msgid "provide plots of the estimated marginal means."
-msgstr "ge ut diagram av de estimerade genomsnitten."
+msgstr "redovisa diagram av de skattade marginalmedelvärdena."
 
 #: ancova/options/postHoc.description.ui
 #: anova/options/postHoc.description.ui
 #: anovaOneW/options/phMethod.description.ui
 #: anovaRM/options/postHoc.description.ui
 msgid "provide post-hoc tests."
-msgstr "ge ut post-hoc-tester."
+msgstr "redovisa post-hoc-tester."
 
 #: anovaOneW/options/qq.description.ui
 #: ttestIS/options/qq.description.ui
@@ -4392,10 +4401,10 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the data is not "
 "from a normal distribution."
 msgstr ""
-"ge ut Q-Q-diagram för residuene – diagrammet visar de faktiska residuene mot "
-"vad kunde förväntas om datana hade varit <i>perfekt</i> normalfördelad. "
-"Stora avvikelser från den diagonale linjen tyder på att datana inte kommer "
-"från en normalfördelning."
+"visa Q-Q-diagram för residualerna  -- diagrammen jämför de observerade "
+"residualerna med vad man skulle förvänta sig om data var <i>exakt</i> "
+"normalfördelade. Stora avvikelser från diagonalen tyder på att data inte "
+"följer en normalfördelning."
 
 #: ancova/options/qq.description.ui
 #: anova/options/qq.description.ui
@@ -4406,27 +4415,28 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the residuals "
 "are not normally distributed."
 msgstr ""
-"ge ut Q-Q-diagram för residuene – diagrammet visar de faktiska residuene mot "
-"vad kan förväntas om datana hade varit <i>perfekt</i> normalfördelad. Stora "
-"avvikelser från den diagonale linjen tyder på att datana inte kommer från en "
-"normalfördelning."
+"visa Q-Q-diagram för residualerna -- diagrammen jämför de observerade "
+"residualerna med vad man skulle förvänta sig om residualerna var <i>exakt</"
+"i> normalfördelade. Stora avvikelser från diagonalen tyder på att "
+"residualerna inte följer en normalfördelning."
 
 #: anovaOneW/options/phSig.description.ui
 msgid "provide significance levels for the post-hoc tests."
-msgstr "ge ut signifikansnivåer för de post-hoc-testene."
+msgstr "redovisa signifikansnivåer för post-hoc-testerna."
 
 #: anovaRM/options/spherTests.description.ui
 msgid "provide sphericity tests."
-msgstr "ge ut test av sfäricitet."
+msgstr "redovisa test av sfäricitet."
 
 #: anovaOneW/options/phTest.description.ui
 msgid "provide test results (t-value and degrees of freedom) for post-hoc tests."
-msgstr "ge ut testresultat (t-värde och frihetsgrader) för de post-hoc-testene."
+msgstr ""
+"redovisa testresultat (t-värde och frihetsgrader) för post-hoc-testerna."
 
 #: corrMatrix/options/n.description.ui
 #: corrPart/options/n.description.ui
 msgid "provide the number of cases."
-msgstr "ge ut antal av mätningar."
+msgstr "redovisa antal fall."
 
 #: logLinear/options/pseudoR2.title
 #: logLinear/ui[3][0][1]/pseudoR2.label
@@ -4467,15 +4477,15 @@ msgstr "Q-Q-diagram"
 
 #: mancova/results/assump/qqPlot.title
 msgid "Q-Q Plot Assessing Multivariate Normality"
-msgstr "Q-Q-diagram för att överväga multivariat normalfördelning"
+msgstr "Q-Q-diagram för att bedöma multivariat normalfördelning"
 
 #: mancova/options/qqPlot.title
 msgid "Q-Q plot of multivariate normality"
-msgstr "Q-Q-diagram för att överväga multivariat normalfördelning"
+msgstr "Q-Q-diagram för att bedöma multivariat normalfördelning"
 
 #: linReg/options/qqPlot.title
 msgid "Q-Q plot of residuals"
-msgstr "Q-Q-diagram av residuene"
+msgstr "Q-Q-diagram av residualerna"
 
 #: descriptives/ui[4][0][0][1].label
 msgid "Q-Q Plots"
@@ -4487,7 +4497,7 @@ msgstr "Q-Q-diagram"
 
 #: R/utilsanova.R
 msgid "quadratic"
-msgstr "fyrkantigt"
+msgstr "kvadratisk"
 
 #: R/utilsanova.R
 msgid "quartic"
@@ -4544,20 +4554,20 @@ msgstr "Variationsbredd"
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Rank biserial correlation"
-msgstr "Biserial rangkorrelation"
+msgstr "Rangbiserial korrelation"
 
 #: logLinear/ui[4][0][1][0].label
 msgid "Rate Ratio"
-msgstr "Andelsförhållande"
+msgstr "Frekvenskvot"
 
 #: logLinear/options/RR.title
 #: logLinear/results/models.template/coef.columns.title
 msgid "Rate ratio"
-msgstr "Andelsförhållande"
+msgstr "Frekvenskvot"
 
 #: propTestN/ui[2]/ratio.columns.label
 msgid "Ratio"
-msgstr "Förhållande"
+msgstr "Kvot"
 
 #: linReg/ui[2]/refLevels.columns.label
 #: logLinear/ui[2]/refLevels.columns.label
@@ -4612,7 +4622,7 @@ msgstr "Relativ risk"
 #: reliability/ui.title
 #: reliability/results.title
 msgid "Reliability Analysis"
-msgstr "Reliabilitetsanalyse"
+msgstr "Reliabilitetsanalys"
 
 #: ancova/options/contrasts.template/type/repeated.title
 #: anova/options/contrasts.template/type/repeated.title
@@ -4635,7 +4645,7 @@ msgstr "ANOVA för upprepade mätningar"
 #: anovaRMNP/ui.title
 #: anovaRMNP/results.title
 msgid "Repeated Measures ANOVA (Non-parametric)"
-msgstr "ANOVA för upprepade mätningar (ikke-parametrisk)"
+msgstr "ANOVA för upprepade mätningar (icke-parametrisk)"
 
 #: anovaRM/options/rmCells.title
 msgid "Repeated Measures Cells"
@@ -4666,45 +4676,45 @@ msgstr "Representerar referensnivå"
 
 #: R/anovarm.b.R
 msgid "Residual"
-msgstr "Residuer"
+msgstr "Residualer"
 
 #: cfa/options/resCov.title
 #: cfa/ui[1].label
 #: cfa/ui[1]/resCovSupplier[0].label
 #: cfa/results/resEst/resCov.title
 msgid "Residual Covariances"
-msgstr "Kovarians av residuene"
+msgstr "Kovarians av residualerna"
 
 #: cfa/options/resCovEst.title
 msgid "Residual covariances"
-msgstr "Kovarianser av residuene"
+msgstr "Kovarianser av residualerna"
 
 #: cfa/results/modelPerformance/modIndices/resCovMod.title
 msgid "Residual Covariances – Modification Indices"
-msgstr "Kovarians av residuene – Modifikationsindex"
+msgstr "Kovarians av residualerna – Modifikationsindex"
 
 #: cfa/results/resEst.title
 msgid "Residual Estimates"
-msgstr "Estimater för residuene"
+msgstr "Skattade residualer"
 
 #: cfa/results/resEst/resIntercept.title
 msgid "Residual Intercepts"
-msgstr "Skärningspunkter för residuene"
+msgstr "Residualintercept"
 
 #: cfa/options/resInterceptEst.title
 msgid "Residual intercepts"
-msgstr "Skärningspunkter för residuene"
+msgstr "Residualintercept"
 
 #: linReg/options/resPlots.title
 msgid "Residual plots"
-msgstr "Diagram av residuene"
+msgstr "Residualdiagram"
 
 #: R/ancova.b.R
 msgid ""
 "Residual sum of squares and/or degrees of freedom are zero, indicating a "
 "perfect fit"
 msgstr ""
-"Kvadratsumman på residuene och/eller frihetsgrader är noll, som indikerar "
+"Kvadratsumman på residualerna och/eller frihetsgrader är noll, som indikerar "
 "perfekt modellanpassning"
 
 #: R/ancova.b.R
@@ -4720,23 +4730,23 @@ msgstr ""
 #: logRegBin/options/residsOV.title
 #: logRegBin/results/residsOV.title
 msgid "Residuals"
-msgstr "Residuer"
+msgstr "Residualer"
 
 #: cfa/results/modelPerformance/corRes.title
 msgid "Residuals for Observed Correlation Matrix"
-msgstr "Residuene för observerad korrelationsmatris"
+msgstr "Residualerna för observerad korrelationsmatris"
 
 #: R/anova.b.R
 msgid "Residuals from ANOVA"
-msgstr "Residuene för ANOVA"
+msgstr "Residualer för ANOVA"
 
 #: cfa/options/corRes.title
 msgid "Residuals observed correlation matrix"
-msgstr "Residuene för observerad korrelationsmatris"
+msgstr "Residualer för observerad korrelationsmatris"
 
 #: linReg/results/models.template/assump/resPlots.title
 msgid "Residuals Plots"
-msgstr "Diagram av residuene"
+msgstr "Residualdiagram"
 
 #: package/analyses/empty.title
 #: package/analyses/empty.menuTitle
@@ -4749,13 +4759,13 @@ msgstr "Resultat"
 
 #: R/reliability.b.R
 msgid "reverse scaled item"
-msgstr "inverterat item"
+msgstr "omvänt kodade item"
 
 #: reliability/options/revItems.title
 #: reliability/ui[2].label
 #: reliability/ui[2]/revItemsSupplier[0].label
 msgid "Reverse Scaled Items"
-msgstr "Inverterade items"
+msgstr "Omvänt kodade item"
 
 #: anovaRM/options/rm.default[0].label
 msgid "RM Factor 1"
@@ -4783,11 +4793,11 @@ msgstr "ROC"
 
 #: logRegBin/results/models.template/pred/rocPlot.title
 msgid "ROC Curve"
-msgstr "ROC-kurve"
+msgstr "ROC-kurva"
 
 #: logRegBin/options/rocPlot.title
 msgid "ROC curve"
-msgstr "ROC-kurve"
+msgstr "ROC-kurva"
 
 #: efa/options/rotation.title
 #: pca/options/rotation.title
@@ -4797,7 +4807,7 @@ msgstr "Rotation"
 #: contTables/options/pcRow.title
 #: contTablesPaired/options/pcRow.title
 msgid "Row"
-msgstr "Räcka"
+msgstr "Rad"
 
 #: descriptives/results/extremeValues.template.columns.title
 msgid "Row number"
@@ -4806,7 +4816,7 @@ msgstr "Radnummer"
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "Row variable '{var}' contains fewer than 2 levels"
-msgstr "Radvariabelen “{var}” omfattar färre än 2 nivåer"
+msgstr "Radvariabeln \"{var}\" omfattar färre än 2 nivåer"
 
 #: contTables/options/rows.title
 #: contTables/options/xaxis/xrows.title
@@ -4817,11 +4827,11 @@ msgstr "Rader"
 
 #: contTables/options/compare/rows.title
 msgid "rows"
-msgstr "Räckor"
+msgstr "rader"
 
 #: R/conttables.b.R
 msgid "Rows compared"
-msgstr "Jämförda räckor"
+msgstr "Jämförda rader"
 
 #: mancova/options/multivar/roy.title
 #: mancova/results/multivar.columns.content
@@ -4830,7 +4840,7 @@ msgstr "Roys största rot"
 
 #: descriptives/ui[2][0][0].label
 msgid "Sample Size"
-msgstr "Storlek på urval"
+msgstr "Stickprovsstorlek"
 
 #: ancova/ui[7].label
 #: anova/ui[7].label
@@ -4844,7 +4854,7 @@ msgstr "Spara"
 
 #: reliability/results/scale.columns.content
 msgid "scale"
-msgstr "Skala"
+msgstr "skala"
 
 #: package/analyses/reliability.menuSubgroup
 msgid "Scale Analysis"
@@ -4852,7 +4862,7 @@ msgstr "Skalanalys"
 
 #: cfa/ui[2][1][0]/constrain_facInd.label
 msgid "Scale factor = scale first indicator"
-msgstr "Skalerungsfaktor = först skalerungsindikator"
+msgstr "Faktorns skala = den första indikatorns skala"
 
 #: reliability/results/scale.title
 msgid "Scale Reliability Statistics"
@@ -4870,19 +4880,19 @@ msgstr "Scheffé"
 
 #: R/pca.b.R
 msgid "Score Component"
-msgstr "Score-komponent"
+msgstr "Komponentpoäng"
 
 #: R/pca.b.R
 msgid "Score Factor"
-msgstr "Score-faktor"
+msgstr "Faktorpoäng"
 
 #: R/pca.b.R
 msgid "Score for component"
-msgstr "Score för komponent"
+msgstr "Faktorpoäng för komponent"
 
 #: R/pca.b.R
 msgid "Score for factor {i}. Estimated using the '{fsMethod}' method."
-msgstr "Score för faktor {i}. Estimerat vid att använda “{fsMethod}”-metoden."
+msgstr "Faktorpoäng för faktor {i}. Skattad med \"{fsMethod}\"-metoden."
 
 #: pca/results/eigen/screePlot.title
 msgid "Scree Plot"
@@ -4904,7 +4914,7 @@ msgstr "Scree-diagram"
 #: ttestOneS/results/descriptives.columns.title
 #: ttestPS/results/desc.columns.title
 msgid "SD"
-msgstr "Std.-avvikelse"
+msgstr "SD"
 
 #: R/ancova.b.R
 #: R/descriptives.b.R
@@ -4931,12 +4941,12 @@ msgstr "Std.-avvikelse"
 #: ttestOneS/results/descriptives.columns.title
 #: ttestPS/results/desc.columns.title
 msgid "SE"
-msgstr "Std.-fel"
+msgstr "SE"
 
 #: ttestIS/results/ttest.columns.title
 #: ttestPS/results/ttest.columns.title
 msgid "SE difference"
-msgstr "Standardfel för differanse"
+msgstr "SE för differensen"
 
 #: corrPart/options/type/semi.title
 msgid "Semipartial"
@@ -4981,7 +4991,7 @@ msgstr "Shapiro-Wilk W"
 
 #: contTables/options/bartype/dodge.title
 msgid "Side by side"
-msgstr "Sida-vid-sida"
+msgstr "Sida vid sida"
 
 #: ancova/options/contrasts.template/type/simple.title
 #: anova/options/contrasts.template/type/simple.title
@@ -5002,7 +5012,7 @@ msgstr "Simplimax"
 
 #: R/pca.b.R
 msgid "simplimax"
-msgstr "Simplimax"
+msgstr "simplimax"
 
 #: R/pca.b.R
 msgid "Simulations"
@@ -5013,8 +5023,8 @@ msgid ""
 "Singular fit encountered; one or more predictor variables are a linear "
 "combination of other predictor variables."
 msgstr ""
-"Det uppstod singularitet: En eller flera prediktorvariabler är en linjär "
-"kombination av andra prediktorvariabler."
+"Modellanpassningen är singulär. En eller flera prediktorer kan uttryckas som "
+"en linjärkombination av andra prediktorer i modellen."
 
 #: R/anovarm.b.R
 msgid "Singularity error. Sphericity corrections are not available"
@@ -5032,7 +5042,7 @@ msgstr "Skevhet"
 #: efa/options/sortLoadings.title
 #: pca/options/sortLoadings.title
 msgid "Sort loadings by size"
-msgstr "Sortera faktorladinger efter storlek"
+msgstr "Sortera faktorladdningar efter storlek"
 
 #: corrMatrix/options/spearman.title
 #: corrMatrix/ui[1][0]/spearman.label
@@ -5055,7 +5065,7 @@ msgstr "Faktor"
 #: logRegBin/options/spec.title
 #: logRegBin/results/models.template/pred/measures.columns.title
 msgid "Specificity"
-msgstr "Spesifisitet"
+msgstr "Specificitet"
 
 #: anovaRM/results/rmTable.columns.title
 msgid "Sphericity Correction"
@@ -5073,11 +5083,11 @@ msgstr "Test av sfäricitet"
 #: descriptives/options/splitBy.title
 #: descriptives/ui[0][1].label
 msgid "Split by"
-msgstr "Del efter"
+msgstr "Gruppera efter"
 
 #: R/mancova.b.R
 msgid "Squared Mahalanobis Distance"
-msgstr "Kvadrert Mahalanobis-distanse"
+msgstr "Kvadrerad Mahalanobis-distans"
 
 #: cfa/options/fitMeasures/srmr.title
 #: cfa/results/modelFit/fitMeasures.columns.title
@@ -5086,7 +5096,7 @@ msgstr "SRMR"
 
 #: pca/results/factorStats/factorSummary.columns.title
 msgid "SS Loadings"
-msgstr "Kvadratsumme för ladinger"
+msgstr "SS laddningar"
 
 #: contTables/options/bartype/stack.title
 #: descriptives/options/dotType/stack.title
@@ -5100,7 +5110,7 @@ msgstr "Staplade"
 #: cfa/results/resEst/resIntercept.columns.title
 #: linReg/results/models.template/coef.columns.title
 msgid "Stand. Estimate"
-msgstr "Std. Estimat"
+msgstr "Std. skattning"
 
 #: R/descriptives.b.R
 #: descriptives/options/sd.title
@@ -5122,12 +5132,12 @@ msgstr "Standardfel"
 
 #: linReg/ui[5][0][1][0].label
 msgid "Standardized Estimate"
-msgstr "Standardiserat estimat"
+msgstr "Standardiserad skattning"
 
 #: cfa/options/stdEst.title
 #: linReg/options/stdEst.title
 msgid "Standardized estimate"
-msgstr "Standardiserat estimat"
+msgstr "Standardiserad skattning"
 
 #: R/ancova.b.R
 #: R/anovaonew.b.R
@@ -5138,7 +5148,7 @@ msgstr "Standardiserat estimat"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Standardized Residuals"
-msgstr "Standardiserade residuer"
+msgstr "Standardiserade residualer"
 
 #: R/conttables.b.R
 msgid "Standardized residuals"
@@ -5230,11 +5240,11 @@ msgstr "Kvadratsumma"
 #: reliability/options/sumScoreOV.title
 #: reliability/results/sumScoreOV.title
 msgid "Sum score"
-msgstr "Totalscore"
+msgstr "Totalpoäng"
 
 #: pca/results/factorStats/factorSummary.title
 msgid "Summary"
-msgstr "Sammandrag"
+msgstr "Sammanfattning"
 
 #: R/ancova.b.R
 msgid "t"
@@ -5285,7 +5295,7 @@ msgstr "Term 1"
 #: cfa/ui[4][0][0][0].label
 #: cfa/results/modelFit/test.title
 msgid "Test for Exact Fit"
-msgstr "Test för exakt anpassning"
+msgstr "Test för exakt modellanpassning"
 
 #: anovaOneW/options/phTest.title
 msgid "Test results (t and df)"
@@ -5317,15 +5327,15 @@ msgstr "Test av sfäricitet"
 
 #: R/descriptives.b.R
 msgid "th percentile"
-msgstr ". persentil"
+msgstr "-percentilen"
 
 #: package/datasets/Anderson'sIrisData.description
 msgid "The 'iris' data set from R"
-msgstr "“Iris”-datasetet från R"
+msgstr "\"Iris\"-datasetet från R"
 
 #: R/descriptives.b.R
 msgid "The 'split by' variable '{var}' contains no data."
-msgstr "“Delat efter”-variabeln “{var}” innehåller inga dator."
+msgstr "\"Grupperad efter\"-variabeln “{var}” innehåller ingen data."
 
 #: ttestOneS/options/hypothesis.description.ui
 msgid ""
@@ -5341,9 +5351,9 @@ msgstr ""
 "\n"
 "|             | Alternativhypotes (Hₐ)   | Nollhypotes (H₀)         |\n"
 "|-------------|--------------------------|---------------------------|\n"
-"| ≠ Testvärde | Gjennomsnitt ≠ Testvärde | Gjennomsnitt = Testvärde  |\n"
-"| > Testvärde | Gjennomsnitt > Testvärde | Gjennomsnitt <= Testvärde |\n"
-"| < Testvärde | Gjennomsnitt < Testvärde | Gjennomsnitt >= Testvärde |"
+"| ≠ Testvärde | Genomsnitt ≠ Testvärde | Genomsnitt = Testvärde  |\n"
+"| > Testvärde | Genomsnitt > Testvärde | Genomsnitt <= Testvärde |\n"
+"| < Testvärde | Genomsnitt < Testvärde | Genomsnitt >= Testvärde |"
 
 #: contTables/options/hypothesis.description.ui
 #: ttestIS/options/hypothesis.description.ui
@@ -5365,12 +5375,12 @@ msgid ""
 "(or covariates). It is essentially the same analysis as ANOVA, but\n"
 "with the addition of covariates."
 msgstr ""
-"Kovariansanalyse (ANCOVA) användes till att utforska sammanhangen\n"
+"Kovariansanalys (ANCOVA) används för att utforska sambandet\n"
 "mellan en kontinuerligt beroende variabel, en eller flera kategoriska\n"
 "oberoende variabler och en eller flera kontinuerliga oberoende variabler\n"
-"(också kallat kovariater). Det är egentligen den samma analysen som ANOVA, "
+"(också kallat kovariater). Det är egentligen den samma analys som ANOVA, "
 "men\n"
-"den tillåter kovariater därtill."
+"den tillåter ytterligare kovariater."
 
 #: package/analyses/anova.description
 msgid ""
@@ -5378,7 +5388,7 @@ msgid ""
 "between a continuous dependent variable, and one or more categorical\n"
 "explanatory variables."
 msgstr ""
-"Variansanalysen (ANOVA) användes till att utforska sammanhangen\n"
+"Variansanalys (ANOVA) används för att utforska samband\n"
 "mellan en kontinuerligt beroende variabel, och en eller flera kategoriska\n"
 "oberoende variabler."
 
@@ -5396,16 +5406,16 @@ msgid ""
 "normally distributed, a non-parametric approach (such as Kruskal-Wallis)\n"
 "can be used."
 msgstr ""
-"Variansanalysen (ANOVA) användes till att undersöka relationen mellan\n"
+"Variansanalys (ANOVA) används för att undersöka relationen mellan\n"
 "en kontinuerligt beroende variabel, och en eller flera kategoriska\n"
 "oberoende variabler.\n"
 "\n"
-"ANOVA antar att residuene är normalfördelad, och att varianser för alla\n"
-"grupper är lika. Om man kan inte anta att varianserna är lika, kan en\n"
-"Welch-test användas i platsen (Welch-test stöder emellertid inte mer än\n"
-"en faktor som oberoende variable). Om man dessutom inte kan anta\n"
-"att datana är normalfördelad, kan en ikke-parametrisk närmande (t.ex.\n"
-"Kruskal-Wallis-test) användas."
+"ANOVA antar att residualerna är normalfördelade, och att variansen för alla\n"
+"grupper är lika. Om man kan inte anta att variansen är samma, kan ett\n"
+"Welch-test användas i platsen (Welch-test stöder dock inte mer än\n"
+"en faktor som oberoende variabel). Alternativt, om man är ovillig att anta\n"
+"att data är normalfördelad, kan en icke-parametrisk metod användas (t.ex.\n"
+"Kruskal-Wallis-test)."
 
 #: package/analyses/anovaOneW.description
 msgid ""
@@ -5416,11 +5426,12 @@ msgid ""
 "also providing a Welch's ANOVA. The Welch's ANOVA has the advantage that\n"
 "it need not assume that the variances of all groups are equal."
 msgstr ""
-"Variansanalysen (ANOVA) användes till att undersöka relationen mellan en\n"
+"Variansanalys (ANOVA) används för att undersöka sambandet mellan en\n"
 "kontinuerligt beroende variabel, och en eller flera kategoriska oberoende\n"
-"variabler. Denna “ANOVA med en faktor” är en förenklad version av den\n"
-"“vanliga” ANOVA, som bara tillåter en faktor som oberoende variable. Därtill\n"
-" existerar också en ANOVA efter Welch. Welchs ANOVA har fördelen\n"
+"variabler. Den här \"ANOVA med en faktor\" är en förenklad version av den\n"
+"\"vanliga\" ANOVA, som bara tillåter en faktor som oberoende variabel. "
+"Därtill\n"
+" finns också en Welchs ANOVA. Welchs ANOVA har fördelen\n"
 "att den inte behöver att anta att varianserna för alla grupperna är lika."
 
 #: anovaOneW/options.description.main
@@ -5438,28 +5449,27 @@ msgid ""
 "Note that the Welch's ANOVA is the same procedure as the Welch's\n"
 "independent samples t-test."
 msgstr ""
-"Variansanalysen (ANOVA) användes till att undersöka relationen mellan en\n"
+"Variansanalys (ANOVA) används för att undersöka sambandet mellan en\n"
 "kontinuerligt beroende variabel, och en eller flera kategoriska oberoende\n"
-"variabler. Denna “ANOVA med en faktor” är en foreklet version av den\n"
-"“vanliga” ANOVA, så att tillåter bara en faktor som oberoende variabel.\n"
-"Därtill existerar också en ANOVA efter Welch. Welchs ANOVA har som\n"
-"fördel att det inte behöver att antas att varianserna för alla grupperna är "
-"lika.\n"
+"variabler. Denna \"ANOVA med en faktor\" är en förenklad version av den\n"
+"\"vanliga\" ANOVA och tillåter bara en faktor som oberoende variabel.\n"
+"Därtill finns också en Welchs ANOVA. Welchs ANOVA har \n"
+"fördelen att det inte behöver att antas att varianserna för alla grupperna "
+"är lika.\n"
 "\n"
-"För att göra saker enklare tillåter denna ANOVA med en faktor att "
-"specificera\n"
-"flera beroende variabler. Det resulterar i flera oberoende tester.\n"
+"Du kan ange flera beroende variabler på en gång.\n"
+"Metoden genomför då ett separat test för varje variabel.\n"
 "\n"
-"Vara uppmärksam på att den samma proceduren som underligger oberoende\n"
-"t-test efter Welch också står bak Welchs ANOVA."
+"Notera att Welchs ANOVA är samma procedur som Welchs oberoende\n"
+"t-test."
 
 #: anovaRM/options/bs.description.ui
 msgid "the between subjects factors (optional)."
-msgstr "mellansubjektfaktorerna (valfritt)."
+msgstr "mellangruppsfaktorerna (valfritt)."
 
 #: anovaRM/options/bsTerms.description.ui
 msgid "the between subjects terms of the model."
-msgstr "mellansubjekttermerna för modellen."
+msgstr "mellangruppstermerna för modellen."
 
 #: package/analyses/propTest2.description
 #: propTest2/options.description.main
@@ -5470,7 +5480,7 @@ msgid ""
 "other value."
 msgstr ""
 "Binomialtesten användes till att testa nollhypotesen att andelen av "
-"observationer samsvarer med en bestämt förväntat värde. Om p-vårdet är låg, "
+"observationer matchar med en bestämt förväntat värde. Om p-vårdet är lågt, "
 "tyder detta på att nollhypotesen är falsk, och att den observerade andelen "
 "avviker från den förväntade andelen."
 
@@ -5484,7 +5494,7 @@ msgid ""
 "degrees of freedom"
 msgstr ""
 "Konfidensintervall av genomsnittet antar att genomsnitt i stickprov följer "
-"en t-fordeling med N - 1 frihetsgrader"
+"en t-fördelning med N-1 frihetsgrader"
 
 #: ttestIS/options/ciWidthES.description.ui
 #: ttestOneS/options/ciWidthES.description.ui
@@ -5495,7 +5505,7 @@ msgstr "bredden på konfidensintervall för effektstorlekarna."
 #: ancova/options/postHocEsCiWidth.description.ui
 #: anova/options/postHocEsCiWidth.description.ui
 msgid "the confidence interval width for the post-hoc effect sizes."
-msgstr "bredden på konfidensintervall för post-hoc-effektstørrelsene."
+msgstr "bredden på konfidensintervall för post-hoc-effektstorlekarna."
 
 #: corrMatrix/options/ciWidth.description.ui
 #: ttestIS/options/ciWidth.description.ui
@@ -5520,25 +5530,27 @@ msgstr "kontrasterna som ska användas."
 
 #: corrPart/options/controls.description.ui
 msgid "the control variables of interest."
-msgstr "de intresserande kontrollvariablerna."
+msgstr "kontrollvariablerna av intresse."
 
 #: anovaRM/options/cov.description.ui
 msgid "the covariates (specifying these makes this an ANCOVA)"
-msgstr "kovariatene (om du specificerar dessa, blir analysen en ANCOVA)"
+msgstr "kovariaterna (om du specificerar dessa, blir analysen en ANCOVA)"
 
 #: R/logregbin.b.R
 msgid "The cut-off value is set to {}"
-msgstr "Cut-off-vårdet är satt till {}"
+msgstr "Tröskelvärdet är satt till {}"
 
 #: R/ancova.b.R
 #: R/mancova.b.R
 #: R/utilsreg.R
 msgid "The dataset contains 0 rows (after removing rows with missing values)"
-msgstr "Datasetet innehåller 0 räckor (efter att ha rensat räckor med saknade värden)"
+msgstr ""
+"Datasetet innehåller 0 rader (efter att tagit bort rader med saknade värden)"
 
 #: R/loglinear.b.R
 msgid "The dataset contains 0 rows (or all rows contain missing values)"
-msgstr "Datasetet innehåller 0 räckor (eller alla räckor innehåller saknade värden)"
+msgstr ""
+"Datasetet innehåller 0 rader (eller alla rader innehåller saknade värden)"
 
 #: R/logregbin.b.R
 msgid ""
@@ -5558,6 +5570,9 @@ msgid ""
 "observations. This can happen when all observations of a level are excluded "
 "by filters or removed due to missing values."
 msgstr ""
+"Den beroende variabeln ”{varName}” har färre än två nivåer med "
+"observationer. Det kan hända om alla observationer på en nivå har filtrerats "
+"bort eller exkluderats på grund av saknade värden."
 
 #: R/logregmulti.b.R
 #: R/logregord.b.R
@@ -5581,8 +5596,8 @@ msgid ""
 "the dependent variables -- a separate t-test is performed for each dependent "
 "variable specified."
 msgstr ""
-"de beroende variablerna – för varje beroende variabel som är angivit "
-"genomföres en separat t-test."
+"de beroende variablerna -- ett separat t-test genomförs för varje angiven "
+"variabel."
 
 #: anovaOneW/options/deps.description.ui
 msgid "the dependent variables. For ANOVA, these will be continuous."
@@ -5592,12 +5607,12 @@ msgstr "de beroende variablerna. För en ANOVA måste dessa vara kontinuerliga."
 #: anova/options/emmPlotError.description.ui
 #: anovaRM/options/emmPlotError.description.ui
 msgid "the error bars to plot on the marginal means."
-msgstr "osäkerhetsstolparna som visas med de estimerade genomsnitten."
+msgstr "felstaplarna som ska visas för marginalmedelvärdena."
 
 #: anovaOneW/options/group.description.ui
 msgid "the explanatory or independent variable. For ANOVA this will be categorical."
 msgstr ""
-"den prediktor- eller oberoende variabeln. För en ANOVA måste denna vara "
+"den förklarande eller oberoende variabeln. För en ANOVA måste denna vara "
 "kategorisk."
 
 #: anova/options/factors.description.ui
@@ -5605,7 +5620,7 @@ msgid ""
 "the explanatory or independent variables. For ANOVA these will be "
 "categorical."
 msgstr ""
-"de prediktor- eller oberoende variablerna. För en ANOVA måste dessa vara "
+"de förklarande eller oberoende variablerna. För en ANOVA måste dessa vara "
 "kategoriska."
 
 #: package/analyses/anovaRMNP.description
@@ -5623,10 +5638,10 @@ msgstr ""
 "kontinuerligt beroende variabel och en kategoriskt oberoende variabel, där "
 "den oberoende variabeln är inom deltagare (dvs. flera mätningar är tagna "
 "från samma deltagaren). Det är analog för till ANOVA för upprepade "
-"mätningar, men det är ikke-parametrisk, och därför inte kräver att datana är "
-"normalfördelade eller varianser måste vara homogent. Samtidigt har testen "
-"begränsningen att den bara kan testa en enskild faktor som oberoende "
-"variabel om gången."
+"mätningar, men det är icke-parametrisk, och därför inte kräver att data är "
+"normalfördelade eller att varianser måste vara homogena. Samtidigt har "
+"testen begränsningen att den bara kan testa en enskild faktor som oberoende "
+"variabel åt gången."
 
 #: package/analyses/anovaNP.description
 #: anovaNP/options.description.main
@@ -5639,17 +5654,17 @@ msgid ""
 msgstr ""
 "Kruskal-Wallis-testen användes till att undersöka sammanhanget mellan en "
 "kontinuerligt beroende variabel, och en kategoriskt oberoende variabel. Det "
-"är analogt med ANOVA, men det är ikke-parametrisk och därför ha färre "
-"förutsättningar. Samtidigt har testen begränsningen att den bara kan testa "
-"en faktor som oberoende variabel om gången."
+"är analogt med ANOVA, men det är icke-parametrisk och därför har färre "
+"antaganden. Samtidigt har testen begränsningen att den bara kan testa en "
+"faktor som oberoende variabel åt gången."
 
 #: anovaRM/options/depLabel.description.ui
 msgid "the label to use for the dependent variable."
-msgstr "beteckningen som ska användas för den beroende variabeln."
+msgstr "etiketten som ska användas för den beroende variabeln."
 
 #: cfa/results/modelSyntax.description
 msgid "the lavaan syntax used to fit the model"
-msgstr "lavaan-syntaksen som användes för att anpassa modellen"
+msgstr "lavaan-syntaxen som användes för att anpassa modellen"
 
 #: anovaOneW/options/miss.description.ui
 #: ttestIS/options/miss.description.ui
@@ -5659,9 +5674,9 @@ msgid ""
 "values from each analysis. `Listwise` excludes a row from all analyses if "
 "one of its values is missing."
 msgstr ""
-"metoden för att exkludera saknade värden. `Analysis by analysis` exkluderar "
-"saknade värden per analys. `Listwise` exkluderar hela räckan från alla "
-"analyser om en av värdena saknar."
+"metod för att exkludera saknade värden. Med `Exkludera per analys` hanteras "
+"saknade värden separat för varje analys. Med `Exkludera ofullständiga fall` "
+"exkluderas en rad från alla analyser om något av värdena på raden saknas."
 
 #: ttestOneS/options/miss.description.ui
 msgid ""
@@ -5669,9 +5684,10 @@ msgid ""
 "values from each variable. `Listwise` excludes a row from all analyses if "
 "one of its values is missing."
 msgstr ""
-"metoden för att exkludera saknade värden. `Analysis by analysis` exkluderar "
-"saknade värden per analys. `Listwise` exkluderar hela räckan från alla "
-"analyser om en av värdena saknar."
+"metod för att exkludera saknade värden. Med `Exkludera per analys` "
+"exkluderas saknade värden separat för varje variabel. Med `Exkludera "
+"ofullständiga fall` exkluderas en rad från alla analyser om något av värdena "
+"på raden saknas."
 
 #: ancova/options/modelTerms.description.ui
 msgid "the model terms which make up the model."
@@ -5682,22 +5698,23 @@ msgid ""
 "the model terms which make up the model. By default a full factorial model "
 "is created, but here the exact terms making up the model can be adjusted."
 msgstr ""
-"de modelltermerna som ingår i modellen. Som standard sättes upp en modell "
-"med alla faktorer men de modelltermerna kan bli anpassade."
+"modellens termer. Som standard skapas en fullständig faktoriell modell. Här "
+"kan du själv välja vilka termer som ska ingå."
 
 #: ttestPS/options/pairs.description.ui
 msgid ""
 "the pairs of measurements -- a separate t-test is performed for each pair of "
 "measurements."
-msgstr "mätparen – en separat t-test gjenneomføres för varje par mätningar."
+msgstr ""
+"mätningsparen – ett separat t-test genomförs för varje par av mätningar."
 
 #: ancova/options/postHocCorr.description.ui
 #: anova/options/postHocCorr.description.ui
 #: anovaRM/options/postHocCorr.description.ui
 msgid "the post-hoc multiple comparisons corrections to use."
 msgstr ""
-"korrektionerna som ska användas för de multipla jämförelserna i "
-"post-hoc-testene."
+"korrektionerna som ska användas för de multipla jämförelserna i post-hoc-"
+"testen."
 
 #: ttestIS/options/bfPrior.description.ui
 msgid ""
@@ -5713,7 +5730,7 @@ msgid ""
 "the prior width for the Student's t-test's Bayes factors. Requires a value "
 "between 0.5 and 2.0, default 0.707."
 msgstr ""
-"bredden på prior för de Bayes-faktorene i Students t-testen. Kräver ett "
+"bredden på prior för de Bayes-faktorerna i Students t-testen. Kräver ett "
 "värde mellan 0.5 och 2.0 (standard: 0.707)."
 
 #: package/analyses/anovaRM.description
@@ -5725,11 +5742,11 @@ msgid ""
 "subject). Additionally, this analysis allows the inclusion of\n"
 "covariates, allowing for repeated measures ANCOVAs as well."
 msgstr ""
-"ANOVA för upprepade mätningar användes till att undersöka förhållandet "
-"mellan en\n"
+"ANOVA för upprepade mätningar användes för att undersöka sambandet mellan "
+"en\n"
 "kontinuerligt beroende variabel och en eller flera kategoriska oberoende\n"
-"variabler, där en eller flera av de beroende variablerna är mätta “inom\n"
-"deltagarna” (dvs. det är flera mätningar från samma deltagare). Därtill\n"
+"variabler, där en eller flera av de beroende variablerna är mätta \"inom\n"
+"deltagarna\" (dvs. det är flera mätningar från samma deltagare). Därtill\n"
 "tillåter den här analysen inkludering av kovariater, något som också ger\n"
 "möjlighet för kovariansanalyser (ANCOVA) för upprepade mätningar."
 
@@ -5750,19 +5767,19 @@ msgid ""
 "the Friedman test. However, it has the limitation of only being able to\n"
 "test a single factor."
 msgstr ""
-"ANOVA för upprepade mätningar användes till att utforska förhållandet\n"
+"ANOVA för upprepade mätningar användes för att utforska förhållandet\n"
 "mellan en kontinuerligt beroende variabel och en eller flera kategoriska\n"
 "oberoende variabler, där en eller flera av de oberoende variablerna\n"
-"är “inom deltagare” (där flera mätningar är från samma\n"
+"är \"inom deltagare\" (där flera mätningar är från samma\n"
 "deltagare / mätsubjekt). Därtill tillåter den här analysen inkludering av\n"
 "kovariater, något som också ger möjlighet för ANCOVAer för upprepade "
 "mätningar.\n"
 "\n"
-"Den här analysen kräver att datana är i “brett format”, där varje linje\n"
+"Den här analysen kräver att data är i \"brett format\", där varje linje\n"
 "representerar en deltagare / mätsubjekt (i motsats till långt format, där\n"
-"varje mätning av den beroende variabeln representeras som en räcka).\n"
+"varje mätning av den beroende variabeln representeras som en rad).\n"
 "\n"
-"Det finns också en ikke-parametrisk ekvivalent till ANOVAen för upprepade "
+"Det finns också en icke-parametrisk ekvivalent till ANOVAn för upprepade "
 "mätningar\n"
 "som heter Friedman-testen. Den har emellertid begränsningen av bara att "
 "kunna\n"
@@ -5777,8 +5794,8 @@ msgid ""
 "The repeated measures has only two levels. The assumption of sphericity is "
 "always met when the repeated measures has only two levels."
 msgstr ""
-"Det är bara två upprepade mätningar. Antagandet om sfæriskhet givits alltid "
-"när faktorn för upprepade mätningar har bara två nivåer."
+"De upprepade mätningarna har bara två nivåer. Antagandet om sfäricitet "
+"uppfylls när faktorn för upprepade mätningar bara har två nivåer."
 
 #: anovaRM/options/rmCells.description.ui
 msgid "the repeated measures measurements."
@@ -5786,7 +5803,7 @@ msgstr "de upprepade mätningarna."
 
 #: anovaRM/options/rmTerms.description.ui
 msgid "the repeated measures terms of the model."
-msgstr "de modelltermerna för de upprepade mätningarna."
+msgstr "modelltermerna för de upprepade mätningarna."
 
 #: R/utilsreg.R
 msgid ""
@@ -5805,10 +5822,10 @@ msgid ""
 "same mean. A low p-value suggests that the null hypothesis is not true,\n"
 "and therefore the group means are different."
 msgstr ""
-"Students oberoende t-test (några gångar kallade uparet t-test) användes till "
-"att testa\n"
-"nollhypotesen om att två grupper har samma genomsnitt. En låg p-värde\n"
-"antyder att nollhypotesen inte är sann, och att gruppmedlen därför är olika."
+"Students oberoende t-test (ibland kallad t-test för två stickprov) användes "
+"till att testa\n"
+"nollhypotesen om att två grupper har samma genomsnitt. Ett lågt p-värde\n"
+"antyder att nollhypotesen inte är sann och att gruppmedlen därför är olika."
 
 #: ttestIS/options.description.main
 msgid ""
@@ -5826,23 +5843,20 @@ msgid ""
 "(However, note that the Mann-Whitney U test has a slightly different\n"
 "null hypothesis; that the distributions of each group is equal)."
 msgstr ""
-"Students oberoende t-test (några gångar kallade uparet t-test) användes till "
-"att testa\n"
-"nollhypotesen om att två grupper har samma genomsnitt. En låg p-värde\n"
-"antyder att nollhypotesen inte är sann, och att gruppmedlen därför är olika.\n"
+"Students oberoende t-test (ibland kallat t-test för två stickprov) användes "
+"för att testa\n"
+"nollhypotesen om att två grupper har samma genomsnitt. Ett lågt p-värde\n"
+"antyder att nollhypotesen inte är sann och att gruppmedlen därför är olika.\n"
 "\n"
-"Students oberoende t-test utgår att datana från varje grupp är "
-"normalfördelade,\n"
-"och att varianserna för de här grupperna är lika. Om du inte kan anta att "
-"grupperna har\n"
-"lika varianser, kan Welchs t-test användas istedenfor. Om en därtill inte "
-"kan anta att\n"
-"datana i varje grupp är normalfördelade, kan den ikke-parametriske "
-"Mann-Whitney\n"
-"U-testen användas (men väder uppmärksam på att Mann-Whitney U-testen har en "
-"lite\n"
-"annan nollhypotes, nämligen att delningarna / rangföljd för varje grupp är "
-"lika)."
+"Students oberoende t-test utgår att data för varje grupp är normalfördelad,\n"
+"och att varianserna för grupperna är lika. Om du inte kan anta att grupperna "
+"har\n"
+"lika varianser, kan Welchs t-test användas istället. Om du inte heller kan "
+"anta att\n"
+"data i varje grupp är normalfördelad, kan det icke-parametriska Mann-"
+"Whitney\n"
+"U-testet användas (men notera att Mann-Whitney U-testet har en något\n"
+"annorlunda nollhypotes, nämligen att fördelningen i varje grupp är samma)."
 
 #: package/analyses/ttestOneS.description
 msgid ""
@@ -5851,11 +5865,12 @@ msgid ""
 "p-value suggests that the null hypothesis is not true, and therefore\n"
 "the true mean must be different from the test value."
 msgstr ""
-"Students t-test för ett urval användes till att testa nollhypotesen "
+"Students t-test för ett urval användes för att testa om nollhypotesen att "
 "genomsnittet\n"
-" i populationen är lik ett bestämt värde (vanligen noll).\n"
-"En låg p-värde antyder att nollhypotesen inte är sann, och att genomsnittet\n"
-"är diverse från testvärdet."
+" i populationen är samma som ett visst värde (vanligen noll).\n"
+"Ett lågt p-värde antyder att nollhypotesen inte är sann och att "
+"genomsnittet\n"
+"är måste skilja sig från testvärdet."
 
 #: ttestOneS/options.description.main
 msgid ""
@@ -5870,17 +5885,19 @@ msgid ""
 "note that the Wilcoxon signed-rank has a slightly different null\n"
 "hypothesis; that the <i>median</i> is equal to the test value)."
 msgstr ""
-"Students t-test för ett urval användes till att testa nollhypotesen "
+"Students t-test för ett urval användes för att testa om nollhypotesen att "
 "genomsnittet\n"
-" i populationen är lik ett bestämt värde (vanligen noll).\n"
-"En låg p-värde antyder att nollhypotesen inte är sann, och att genomsnittet\n"
-"är diverse från testvärdet.\n"
+" i populationen är samma som ett visst värde (vanligen noll).\n"
+"Ett lågt p-värde tyder på att nollhypotesen inte är sann och att "
+"genomsnittet\n"
+"är måste skilja sig från testvärdet.\n"
 "\n"
-"Students t-test för ett urval utgår att datana är normalfördelade.\n"
-"Om en inte kan anta detta, kan ikke-parametrisk Wilcoxon-test av\n"
-"foderteckenfördelning användas istedenfor (men väder uppmärksam på att\n"
-"Wilcoxon-test har en lite annan nollhypotes, nämligen att median är\n"
-"likt testvärdet)."
+"Students t-test för ett urval utgår att data är normalfördelad.\n"
+"Om man är ovillig att anta detta, kan ett icke-parametriskt Wilcoxons "
+"teckenrangtest\n"
+"användas istället (men notera att Wilcoxon-test har något annorlunda "
+"nollhypotes, \n"
+"nämligen att medianen är densamma som testvärdet)."
 
 #: package/analyses/ttestPS.description
 msgid ""
@@ -5890,11 +5907,11 @@ msgid ""
 "suggests that the null hypothesis is not true, and that the\n"
 "difference between the measurement pairs is not zero."
 msgstr ""
-"Students paret t-test (några gångar kallade en beroende t-test) användes "
-"till att\n"
+"Students paret t-test (ibland kallat ett beroende t-test) användes för att\n"
 "testa nollhypotesen att skillnaden mellan par av upprepade mätningar är\n"
-"lik noll. En låg p-värde antyder att nollhypotesen inte är sann, och att\n"
-"skillnaden mellan mätparen / upprepade mätningarna är inte noll."
+"lika med noll. Ett lågt p-värde tyder på att nollhypotesen inte är sann och "
+"att\n"
+"skillnaden mellan mätparen är inte noll."
 
 #: ttestPS/options.description.main
 msgid ""
@@ -5911,19 +5928,18 @@ msgid ""
 "null hypothesis; that the two groups of measurements follow the same\n"
 "distribution)."
 msgstr ""
-"Students parade t-test (några gångar kallade en beroende t-test) användes "
-"till att\n"
-"testa nollhypotesen att skillnaden mellan par av upprepade mätningar är\n"
-"lik noll. En låg p-värde antyder att nollhypotesen inte är sann, och att\n"
-"skillnaden mellan mätparen / upprepade mätningarna är inte noll.\n"
+"Students parade t-test (ibland kallat ett beroende t-test) användes för att\n"
+"testa nollhypotesen om skillnaden mellan par av upprepade mätningar är\n"
+"lika med noll. Ett lågt p-värde tyder på att nollhypotesen inte är sann och "
+"att\n"
+"skillnaden mellan mätparen inte är noll.\n"
 "\n"
-"Students parade t-test utgår att parskillnader är normalfördelade. I fall\n"
-"en kan inte anta detta kan den ikke-parametriske Wilcoxon-test av\n"
-"foderteckenfördelning användas (men väder uppmärksam på att Wilcoxon-test "
-"har\n"
-"en lite annan nollhypotes, nämligen att de två mätningsparen har samma "
-"rangföljd\n"
-" / distribution)."
+"Students parade t-test utgår att parskillnader är normalfördelade. Om\n"
+"man är ovillig att anta detta kan det icke-parametriska Wilcoxons "
+"teckenrangtest\n"
+"användas (men notera att Wilcoxon-test har en något annorlunda nollhypotes, "
+"\n"
+"nämligen att de två mätparen har samma fördelning)."
 
 #: ancova/options/emMeans.description.ui
 #: anova/options/emMeans.description.ui
@@ -5932,7 +5948,7 @@ msgid ""
 "the terms to provide estimated marginal means for. Here you can specify "
 "multiple terms."
 msgstr ""
-"termerna för att beräkna de estimerade genomsnitten (det kan angivas flera "
+"termerna för att beräkna de skattade medelvärdena (här kan du ange flera "
 "termer)."
 
 #: ttestOneS/options/testValue.description.ui
@@ -5962,8 +5978,8 @@ msgid ""
 "The variable {var} cannot be treated as numeric. Plots that expect numeric "
 "data will not be created for this variable."
 msgstr ""
-"Variabeln {var} kan inte behandlas som numeriskt. Diagram som behöver "
-"numeriska data, kan inte göras för den här variabeln."
+"Variabeln {var} kan inte behandlas som numerisk. Diagram som behöver "
+"numeriska data kan inte skapas för den här variabeln."
 
 #: ttestIS/options/group.description.ui
 msgid "the variable specifying the groups; must have 2 levels."
@@ -5975,14 +5991,14 @@ msgid ""
 "data will not be created for these variables."
 msgstr ""
 "Variablerna {vars} kan inte behandlas som numeriska. Diagram som behöver "
-"numeriska data kan inte göras för de här variablerna."
+"numerisk data kan inte skapas för dessa variabler."
 
 #: ttestOneS/options/vars.description.ui
 msgid ""
 "the variables of interest -- a separate t-test is performed for each "
 "variable specified."
 msgstr ""
-"variablerna av intresse – en separat t-test genomföres för varje "
+"variablerna av intresse -- ett separat t-test genomförs för varje "
 "specificerad variabel."
 
 #: corrMatrix/options/vars.description.ui
@@ -5994,7 +6010,7 @@ msgstr "variablerna av intresse."
 #: anova/options/ciWidthEmm.description.ui
 #: anovaRM/options/ciWidthEmm.description.ui
 msgid "the width for the Confidence intervals."
-msgstr "bredden på konfidensintervalla."
+msgstr "bredden på konfidensintervallen."
 
 #: package/analyses/propTestN.description
 #: propTestN/options.description.main
@@ -6005,11 +6021,10 @@ msgid ""
 "suggests that the Null hypothesis is false, and that the true proportions "
 "are different to those tested."
 msgstr ""
-"χ²-testen för delning (goodness-of-fit; måste inte misstas med χ²-testen för "
-"oberoende), testar nollhypotesen att proportionerna av observationer "
-"samsvarer med förväntade proportionerna. Om p-vårdet är låg, tyder det på "
-"att nollhypotesen är falsk, och att de observerade proportionerna är olika "
-"från de förväntade."
+"χ²-testen för delning (goodness-of-fit; ska inte blandas ihop med χ²-testen "
+"för oberoende), testar nollhypotesen att andelen av observationer matchar "
+"med en förväntad andel. Om p-värdet är lågt, tyder det på att nollhypotesen "
+"är falsk och att de observerade andelrna skiljer sig från de förväntade."
 
 #: package/analyses/contTables.description
 #: contTables/options.description.main
@@ -6019,10 +6034,10 @@ msgid ""
 "associated. If the p-value is low, it suggests the variables are not "
 "independent, and that there is a relationship between the two variables."
 msgstr ""
-"χ²-testen för oberoende (måste inte misstas med χ²-testen för fördelning) "
-"användes till att testa om två kategoriska variabler är oberoende eller "
-"förknippade. Om p-vårdet är låg, tyder det på att variablerna inte är "
-"oberoende, och att det är ett sammanhang mellan de två variablerna."
+"χ²-testet för samband (som bör skiljas från χ²-anpassningstestet) används "
+"för att testa om två kategoriska variabler är oberoende eller om det finns "
+"ett samband mellan dem. Ett lågt p-värde tyder på att variablerna är "
+"statistiskt beroende och att det finns ett samband mellan dem."
 
 #: R/ancova.b.R
 #: R/anovaonew.b.R
@@ -6046,7 +6061,7 @@ msgid ""
 "proportion tests, contingency tables, factor analysis, etc)."
 msgstr ""
 "Den här modulen innehåller analyserna som är inkluderade i jamovi. Den "
-"omfattar många analyser som användes ofta (till exempel t-test, ANOVA, "
+"omfattar många analyser som används ofta (till exempel t-test, ANOVA, "
 "regression, korrelation, frekvensanalys, faktoranalys, osv.)."
 
 #: logRegOrd/results/models.template/thres.columns.title
@@ -6086,8 +6101,8 @@ msgid ""
 "Too few observations to calculate statistic. Each (sub)group must have at "
 "least as many observations as there are dependent variables."
 msgstr ""
-"För få observationer för att beräkna statistik. Varje (under)grupp måste ha "
-"minst tycka om många observationer som det finns beroende variabler."
+"För få observationer för att beräkna statistik. Varje (under)grupp måste "
+"minst lika många observationer som det finns beroende variabler."
 
 #: R/anovaonew.b.R
 msgid "Too few samples to compute statistic (N < {n})"
@@ -6100,7 +6115,7 @@ msgstr "För litet urval för att beräkna statistik (N < 3)"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Too many observations (N > 5000) to compute statistic"
-msgstr "För många observationer (N > 5000) till att beräkna statistik"
+msgstr "För många observationer (N > 5000) för att beräkna statistik"
 
 #: R/anovaonew.b.R
 msgid "Too many samples to compute statistic (N > {n})"
@@ -6112,7 +6127,7 @@ msgstr "För stort urval för att beräkna statistik (N > 5000)"
 
 #: package/datasets/ToothGrowth.name
 msgid "Tooth Growth"
-msgstr "Tandväxt"
+msgstr "Tandtillväxt"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
@@ -6134,7 +6149,7 @@ msgstr "Tukey"
 
 #: anovaOneW/ui[2][0][0][0]/phMethod_tukey.label
 msgid "Tukey (equal variances)"
-msgstr "Tukey (lika varianser antagit)"
+msgstr "Tukey (lika varianser)"
 
 #: R/anovaonew.b.R
 msgid "Tukey Post-Hoc Test – {dep}"
@@ -6142,7 +6157,7 @@ msgstr "Tukey post-hoc-test – {dep}"
 
 #: R/anovarm.b.R
 msgid "Type {ssType} Sums of Squares"
-msgstr "Typ-{ssType}-kvadratsumme"
+msgstr "Kvadratsummor av typ {ssType}"
 
 #: ancova/options/ss/1.title
 #: anova/options/ss/1.title
@@ -6163,11 +6178,11 @@ msgstr "Type 3"
 
 #: R/linreg.b.R
 msgid "Type 3 sum of squares"
-msgstr "Type-3-kvadratsumme"
+msgstr "Typ-3-kvadratsummor"
 
 #: R/descriptives.b.R
 msgid "Unable to split by a continuous variable"
-msgstr "Kan inte dela efter en kontinuerlig variabel"
+msgstr "Det går inte att gruppera efter en kontinuerlig variabel"
 
 #: pca/results/loadings.columns.title
 msgid "Uniqueness"
@@ -6175,7 +6190,7 @@ msgstr "Unikhet"
 
 #: mancova/results/univar.title
 msgid "Univariate Tests"
-msgstr "Univariate tester"
+msgstr "Univariata tester"
 
 #: R/conttables.b.R
 #: contTables/options/resU.title
@@ -6228,7 +6243,7 @@ msgstr "värde"
 
 #: descriptives/ui[2][3][2][0]/extreme/extremeN.suffix
 msgid "values"
-msgstr "Värden"
+msgstr "värden"
 
 #: propTest2/options/areCounts.title
 msgid "Values are counts"
@@ -6245,7 +6260,7 @@ msgstr "Variabel"
 
 #: R/proptest2.b.R
 msgid "Variable '{var}' contains no data"
-msgstr "Variabeln “{var}” inte innehåller dator"
+msgstr "Variabeln “{var}” innehåller ingen data"
 
 #: R/ttestis.b.R
 #: R/ttestones.b.R
@@ -6254,7 +6269,7 @@ msgstr "Variabeln innehåller oändliga värden"
 
 #: R/ttestones.b.R
 msgid "Variable does not contain enough observations"
-msgstr "Variabeln innehåller inte nog observationer"
+msgstr "Variabeln innehåller inte tillräckligt med observationer"
 
 #: R/ttestis.b.R
 #: R/ttestones.b.R
@@ -6274,15 +6289,15 @@ msgstr "Variabler"
 
 #: descriptives/options/desc/columns.title
 msgid "Variables across columns"
-msgstr "Variabler genom av kolonner"
+msgstr "Variabler som kolumner"
 
 #: descriptives/options/desc/rows.title
 msgid "Variables across rows"
-msgstr "Variabler genom av räckor"
+msgstr "Variabler som rader"
 
 #: R/conttables.b.R
 msgid "Variables must have at least two levels"
-msgstr "Variabler måste ha i åtminstone två nivåer"
+msgstr "Variabler måste ha minst två nivåer"
 
 #: R/descriptives.b.R
 #: descriptives/options/variance.title
@@ -6299,7 +6314,7 @@ msgid ""
 "the columns"
 msgstr ""
 "variation från kontrollvariablerna rensas endast från variablerna i "
-"kolonnerna"
+"kolumnerna"
 
 #: efa/options/rotation/varimax.title
 #: pca/options/rotation/varimax.title
@@ -6308,7 +6323,7 @@ msgstr "Varimax"
 
 #: R/pca.b.R
 msgid "varimax"
-msgstr "Varimax"
+msgstr "varimax"
 
 #: linReg/results/models.template/assump/collin.columns.title
 #: logRegBin/results/models.template/assump/collin.columns.title
@@ -6317,7 +6332,7 @@ msgstr "VIF"
 
 #: descriptives/options/violin.title
 msgid "Violin"
-msgstr "Fiol"
+msgstr "Violindiagram"
 
 #: R/descriptives.b.R
 msgid "W"
@@ -6330,13 +6345,13 @@ msgid ""
 "weigh each cell equally. (Cells are weighed according to the cell frequency "
 "by default.)"
 msgstr ""
-"väga varje cell lika (som standard väges cellerna i henhold till "
+"väg varje cell lika (som standard vägs cellerna i enlighet med "
 "cellfrekvensen)."
 
 #: weights/options/weights.title
 #: weights/ui[0][0].label
 msgid "Weight Variable"
-msgstr "Variabel för viktning"
+msgstr "Viktvariabel"
 
 #: R/linreg.b.R
 msgid "Weighted by '{varName}'"
@@ -6352,7 +6367,7 @@ msgstr "Vikter"
 
 #: linReg/options/weights.title
 msgid "Weights (optional)"
-msgstr "Viktning (valfritt)"
+msgstr "Vikter (valfritt)"
 
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
@@ -6377,7 +6392,7 @@ msgstr "Wilcoxon-rang"
 #: ttestOneS/options/wilcoxon.title
 #: ttestPS/options/wilcoxon.title
 msgid "Wilcoxon signed rank test"
-msgstr "Wilcoxon-test av forteckenfördelning"
+msgstr "Wilcoxons teckenrangtest"
 
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
@@ -6391,15 +6406,15 @@ msgstr "Wilks' lambda"
 
 #: contTables/options/yaxisPc/column_pc.title
 msgid "within column"
-msgstr "inom kolonnerna"
+msgstr "inom kolumn"
 
 #: contTables/options/yaxisPc/row_pc.title
 msgid "within rows"
-msgstr "inom räckorna"
+msgstr "inom rader"
 
 #: anovaRM/results/rmTable.title
 msgid "Within Subjects Effects"
-msgstr "Effekter inom deltagarna"
+msgstr "Inomgruppseffekter"
 
 #: contTables/ui[1][3][0][1][1].label
 msgid "X-Axis"
@@ -6419,15 +6434,15 @@ msgstr "Y-axel"
 
 #: contTables/results/chiSq.columns.content
 msgid "z test difference in 2 proportions"
-msgstr "z-test för skillnad mellan 2 proportioner"
+msgstr "z-test för skillnad mellan 2 andelar"
 
 #: contTables/options/zProp.title
 msgid "z test for difference in 2 proportions"
-msgstr "z-test för skillnad mellan 2 proportioner"
+msgstr "z-test för skillnad mellan 2 andelar"
 
 #: R/conttables.b.R
 msgid "z test only available for 2x2 tables"
-msgstr "z-testen är endast tillgängligt för 2x2-tabeller"
+msgstr "z-test är endast tillgängligt för 2x2-tabeller"
 
 #: linReg/results/modelComp.columns.title
 msgid "ΔR²"
@@ -6470,12 +6485,12 @@ msgstr "χ² med kontinuitetskorrektion"
 
 #: propTestN/results/tests.title
 msgid "χ² Goodness of Fit"
-msgstr "χ²-test för fördelning"
+msgstr "χ²-anpassningstest"
 
 #: package/analyses/propTestN.menuSubtitle
 #: propTestN/options.menuSubtitle
 msgid "χ² Goodness of fit"
-msgstr "χ²-test för fördelning"
+msgstr "χ²-anpassningstest"
 
 #: cfa/options/modelTest.title
 msgid "χ² test"
@@ -6484,7 +6499,7 @@ msgstr "χ²-test"
 #: package/analyses/contTables.menuSubtitle
 #: contTables/options.menuSubtitle
 msgid "χ² test of association"
-msgstr "χ²-test för självständighet"
+msgstr "χ²-test för samband"
 
 #: contTables/results/chiSq.title
 msgid "χ² Tests"
