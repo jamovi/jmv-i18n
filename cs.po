@@ -2,8 +2,7 @@ msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
 "PO-Revision-Date: 2026-12-16 06:51+0000\n"
-"Last-Translator: Jonathon Love <jonathon-"
-"love@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Michal Várady <majkl82@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/jamovi/jmv-i18n/"
 "cs/>\n"
 "Language: cs\n"
@@ -58,15 +57,15 @@ msgstr "{} - Spearmanův rho"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Lower"
-msgstr "{ciWidth} % CI Nižší"
+msgstr "Dolní mez {ciWidth}% CI"
 
 #: R/descriptives.b.R
 msgid "{ciWidth}% CI mean {title}"
-msgstr "{ciŠířka} % CI střední hodnota {titul}"
+msgstr "Průměr {title} ({ciWidth}% CI)"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Upper"
-msgstr "{ciŠířka} % CI horní"
+msgstr "Horní mez {ciWidth}% CI"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -315,7 +314,7 @@ msgstr "přehled skupin"
 #: logRegBin/results/models.template/emm.template/emmTable.description
 #: logRegMulti/results/models.template/emm.template/emmTable.description
 msgid "a table containing estimated marginal means"
-msgstr "tabulka obsahující odhadované mezní hodnoty"
+msgstr "tabulka obsahující odhadované marginální průměry"
 
 #: cfa/results/factorEst/factorCov.description
 msgid "a table containing factor covariances estimates"
@@ -431,7 +430,7 @@ msgstr "tabulka testů homogenity"
 #: logRegMulti/results/models.template/lrt.description
 #: logRegOrd/results/models.template/lrt.description
 msgid "a table of likelihood ratio tests"
-msgstr "tabulka testů poměru pravděpodobnosti"
+msgstr "tabulka testů poměru věrohodnosti"
 
 #: logRegOrd/results/models.template/thres.description
 msgid "a table of model coefficient thresholds"
@@ -453,7 +452,7 @@ msgstr "tabulka testů normality"
 
 #: contTables/results/postHoc.description
 msgid "a table of post-hoc residuals"
-msgstr "tabulka reziduí pro post-hoc testy"
+msgstr "tabulka reziduí pro post-hoc testy."
 
 #: logRegBin/results/models.template/pred/class.description
 msgid "a table of predicted classifications"
@@ -652,7 +651,7 @@ msgstr "soustava Q-Q grafů"
 
 #: ttestPS/results/plots.description
 msgid "an array of the descriptive plots"
-msgstr "tabulka popisných grafů"
+msgstr "řada popisných grafů"
 
 #: ancova/results/emm.description
 #: anova/results/emm.description
@@ -662,11 +661,11 @@ msgstr "tabulka popisných grafů"
 #: logRegBin/results/models.template/emm.description
 #: logRegMulti/results/models.template/emm.description
 msgid "an array of the estimated marginal means plots + tables"
-msgstr "soustava grafů odhadovaných mezních průměrů + tabulky"
+msgstr "soustava grafů odhadovaných marginálních průměrů + tabulky"
 
 #: propTest2/results/postPlots.description
 msgid "an array of the posterior plots"
-msgstr "tabulka posteriorních grafů"
+msgstr "soustava posteriorních grafů"
 
 #: cfa/results/pathDiagram.description
 msgid "an image containing the model path diagram"
@@ -1004,7 +1003,7 @@ msgstr "Dolní mez intervalu spolehlivosti"
 
 #: corrMatrix/results/matrix.columns.content
 msgid "CI Upper"
-msgstr "Horní mez CI"
+msgstr "Horní mez intervalu spolehlivosti"
 
 #: logRegBin/results/models.template/pred/class.title
 msgid "Classification Table"
@@ -1025,7 +1024,7 @@ msgstr "Klasifikační tabulka - {dep}"
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Cohen's d"
-msgstr "Cohenova d"
+msgstr "Cohenovo d"
 
 #: linReg/results/models.template/assump/collin.title
 #: logRegBin/results/models.template/assump/collin.title
@@ -1322,12 +1321,12 @@ msgstr "Korelováno"
 #: corrMatrix/options/hypothesis/neg.title
 #: corrPart/options/hypothesis/neg.title
 msgid "Correlated negatively"
-msgstr "Korelováno záporně"
+msgstr "Negativně korelováno"
 
 #: corrMatrix/options/hypothesis/pos.title
 #: corrPart/options/hypothesis/pos.title
 msgid "Correlated positively"
-msgstr "Korelováno kladně"
+msgstr "Pozitivně korelováno"
 
 #: R/corrpart.b.R
 #: corrPart/results/matrix.title
@@ -1342,19 +1341,19 @@ msgstr "Koeficienty korelace"
 #: reliability/options/corPlot.title
 #: reliability/results/corPlot.title
 msgid "Correlation Heatmap"
-msgstr "Korelační heatmapa"
+msgstr "Korelační teplotní mapa"
 
 #: reliability/ui[1][0][1]/corPlot.label
 msgid "Correlation heatmap"
-msgstr "Korelační heatmapa"
+msgstr "Korelační teplotní mapa"
 
 #: package/analyses/corrMatrix.description
 msgid ""
 "Correlation matrices are a way to examine linear relationships between\n"
 "two or more continuous variables."
 msgstr ""
-"Korelační matice představují způsob, jak zkoumat lineární vztahy mezi dvou "
-"nebo více kontinuálních proměnných."
+"Korelační matice představují způsob, jak zkoumat lineární vztahy mezi dvěma "
+"nebo více kontinuálními proměnnými."
 
 #: corrMatrix/options.description.main
 msgid ""
@@ -1376,20 +1375,21 @@ msgid ""
 "suggests the correlation co-efficient is not zero, and there is a linear\n"
 "(or more complex) relationship between the two variables."
 msgstr ""
-"Matice korelací umožňují zkoumat lineární vztahy mezi dvěma nebo více "
+"Matice korelací slouží ke zkoumání lineárních vztahů mezi dvěma nebo více "
 "spojitými proměnnými.\n"
 "\n"
-"Pro každý pár proměnných udává Pearsonův korelační koeficient r sílu a směr "
-"vztahu mezi těmito dvěma proměnnými. Kladná hodnota značí kladný vztah "
-"(vyšší hodnoty jedné proměnné předpovídají vyšší hodnoty druhé proměnné). "
-"Záporná hodnota Pearsonova korelačního koeficientu r značí záporný vztah "
-"(vyšší hodnoty jedné proměnné předpovídají nižší hodnoty druhé proměnné a "
-"naopak). Hodnota nula značí, že vztah neexistuje (to, zda je proměnná vysoká "
-"či nízká, nevypovídá nic o hodnotě druhé proměnné).\n"
+"Pro každou dvojici proměnných udává Pearsonův korelační koeficient r sílu a "
+"směr vztahu mezi těmito dvěma proměnnými. Kladná hodnota označuje kladný "
+"vztah (vyšší hodnoty jedné proměnné předpovídají vyšší hodnoty druhé "
+"proměnné). Záporná hodnota Pearsonova korelačního koeficientu r označuje "
+"záporný vztah (vyšší hodnoty jedné proměnné předpovídají nižší hodnoty druhé "
+"proměnné a naopak). Hodnota nula označuje, že mezi proměnnými není vztah "
+"(to, zda je proměnná vysoká nebo nízká, nic nevypovídá o hodnotě druhé "
+"proměnné).\n"
 "\n"
-"Formálněji lze testovat nulovou hypotézu, že korelace je nulová, a vypočítat "
-"p-hodnotu. Je-li p-hodnota nízká, naznačuje to, že korelační koeficient není "
-"nulový a mezi oběma proměnnými existuje lineární (nebo složitější) vztah."
+"Přesněji lze testovat nulovou hypotézu, že korelace je nulová, a vypočítat p-"
+"hodnotu. Pokud je p-hodnota nízká, naznačuje to, že korelační koeficient "
+"není nulový a mezi proměnnými existuje lineární (nebo složitější) vztah."
 
 #: package/analyses/corrMatrix.title
 #: package/analyses/corrMatrix.menuTitle
@@ -1803,7 +1803,7 @@ msgstr "Rozdělení"
 
 #: R/descriptives.b.R
 msgid "Does not support weighted data yet."
-msgstr "Dosud nepodporuje vážená data."
+msgstr "Zatím nepodporuje vážená data."
 
 #: anovaOneW/options/welchs.title
 msgid "Don't assume equal (Welch's)"
@@ -2047,7 +2047,7 @@ msgstr "Explorace"
 #: efa/results.title
 #: efa/results/text.title
 msgid "Exploratory Factor Analysis"
-msgstr "Průzkumná faktorová analýza"
+msgstr "Explorační faktorová analýza"
 
 #: efa/options/extraction.title
 msgid "Extraction"
@@ -2091,8 +2091,7 @@ msgid ""
 "Factor '{factor}' has less than two levels. Factors must have at least two "
 "levels"
 msgstr ""
-"Faktor \"{faktor}\" má méně než dvě úrovně. Faktory musí mít alespoň dvě "
-"úrovně"
+"Faktor '{factor}' má méně než dvě úrovně. Faktory musí mít alespoň dvě úrovně"
 
 #: R/linreg.b.R
 msgid "Factor '{factor}' needs to have at least 2 levels"
@@ -2173,7 +2172,7 @@ msgstr "Faktorové intercepty"
 #: efa/ui[1][1][1].label
 #: pca/ui[1][1][1].label
 msgid "Factor Loadings"
-msgstr "Zatížení faktorů"
+msgstr "Faktorové zátěže"
 
 #: cfa/results/modelPerformance/modIndices/factorLoadingsMod.title
 msgid "Factor Loadings – Modification Indices"
@@ -2319,7 +2318,7 @@ msgstr "Games-Howell (nerovné rozptyly)"
 
 #: R/anovaonew.b.R
 msgid "Games-Howell Post-Hoc Test – {dep}"
-msgstr "Games-Howellův post-Hoc test - {dep}"
+msgstr "Games-Howellův post-hoc test – {dep}"
 
 #: contTables/options/gamma.title
 #: contTables/results/gamma.title
@@ -2439,7 +2438,7 @@ msgstr "Hₐ je kladná korelace"
 
 #: R/proptest2.b.R
 msgid "Hₐ is proportion {direction} {testValue}"
-msgstr "Hₐ je poměr {směr} {hodnota testu}"
+msgstr "Hₐ: podíl {direction} {testValue}"
 
 #: R/conttables.b.R
 msgid "Haldane-Anscombe correction applied"
@@ -2761,19 +2760,19 @@ msgstr ""
 
 #: R/proptest2.b.R
 msgid "Likelihood"
-msgstr "Pravděpodobnost"
+msgstr "Věrohodnost"
 
 #: contTables/options/likeRat.title
 #: contTables/results/chiSq.columns.content
 msgid "Likelihood ratio"
-msgstr "Pravděpodobnostní poměr"
+msgstr "Poměr věrohodnosti"
 
 #: logLinear/options/omni.title
 #: logRegBin/options/omni.title
 #: logRegMulti/options/omni.title
 #: logRegOrd/options/omni.title
 msgid "Likelihood ratio tests"
-msgstr "Test poměru pravděpodobnosti"
+msgstr "Testy poměru věrohodnosti"
 
 #: R/utilsanova.R
 msgid "linear"
@@ -2803,7 +2802,7 @@ msgstr ""
 #: contTables/options/logOdds.title
 #: contTables/results/odds.columns.content
 msgid "Log odds ratio"
-msgstr "Logaritmický poměr pravděpodobnosti"
+msgstr "Logaritmický poměr šancí"
 
 #: contTablesPaired/options/exact.title
 #: contTablesPaired/results/test.columns.content
@@ -2910,7 +2909,7 @@ msgstr "MANCOVA"
 #: ttestIS/options/mann.title
 #: ttestIS/results/ttest.columns.content
 msgid "Mann-Whitney U"
-msgstr "Mannovo-Whitneyho U"
+msgstr "Mannův-Whitneyův U"
 
 #: contTables/options/mh.title
 msgid "Mantel-Haenszel"
@@ -2972,7 +2971,7 @@ msgstr "Maximum"
 #: R/pca.b.R
 #: efa/options/extraction/ml.title
 msgid "Maximum likelihood"
-msgstr "Maximální pravděpodobnost"
+msgstr "Maximální věrohodnost"
 
 #: reliability/options/omegaScale.title
 #: reliability/results/scale.columns.title
@@ -3233,7 +3232,7 @@ msgstr "Vhodnost modelu"
 
 #: R/utilsanova.R
 msgid "Model fit issue detected!"
-msgstr "Zjištěn problém s přizpůsobením modelu!"
+msgstr "Byl zjištěn problém s přizpůsobením modelu!"
 
 #: linReg/results/modelFit.title
 #: logLinear/results/modelFit.title
@@ -3261,7 +3260,7 @@ msgstr "Výsledky specifické pro daný model"
 #: anovaRM/options/rmTerms.title
 #: anovaRM/options/bsTerms.title
 msgid "Model Terms"
-msgstr "Podmínky modelu"
+msgstr "Členy modelu"
 
 #: pca/results/modelFit/fit.columns.superTitle
 msgid "Model Test"
@@ -3296,7 +3295,7 @@ msgstr "Monte Carlo simulace"
 
 #: R/descriptives.b.R
 msgid "More than one mode exists, only the first is reported"
-msgstr "Existuje více způsobů, hlásí se pouze první"
+msgstr "Existuje více modů, hlásí se pouze první"
 
 #: descriptives/ui[2][3][2][0]/extreme.label
 msgid "Most extreme"
@@ -3349,7 +3348,7 @@ msgstr "N"
 #: logRegMulti/options.menuTitle
 #: propTestN/options.menuTitle
 msgid "N Outcomes"
-msgstr "N Výsledky"
+msgstr "N výsledků"
 
 #: logLinear/options/pseudoR2/r2n.title
 #: logRegBin/options/pseudoR2/r2n.title
@@ -3360,7 +3359,7 @@ msgstr "Nagelkerkeho R²"
 
 #: R/pca.b.R
 msgid "No components have an eigenvalue greater than {value}"
-msgstr "Žádná složka nemá vlastní číslo větší než {hodnota}"
+msgstr "Žádná komponenta nemá vlastní číslo větší než {value}"
 
 #: ancova/options/postHocCorr/none.title
 #: anova/options/postHocCorr/none.title
@@ -3432,7 +3431,7 @@ msgstr "Test normality"
 #: ttestOneS/results/normality.title
 #: ttestPS/results/norm.title
 msgid "Normality Test (Shapiro-Wilk)"
-msgstr "Test normality (Shapiroův-Wilkův)"
+msgstr "Test normality (Shapiro-Wilkův)"
 
 #: R/logregbin.b.R
 msgid "Not all coefficients could be estimated (likely due to singular fit)"
@@ -3450,7 +3449,7 @@ msgstr "Není k dispozici z důvodu příliš velkého počtu případů (> 5000
 
 #: R/mancova.b.R
 msgid "Not enough degrees of freedom to estimate all the model effects"
-msgstr "Nedostatek stupňů volnosti pro odhad všech výsledků modelu"
+msgstr "Nedostatek stupňů volnosti pro odhad všech účinků modelu"
 
 #: pca/ui[1][0][1].label
 msgid "Number of Components"
@@ -3501,13 +3500,13 @@ msgstr "Sledované počty"
 #: anova/options/emmPlotData.title
 #: anovaRM/options/emmPlotData.title
 msgid "Observed scores"
-msgstr "Sledované výsledky"
+msgstr "Pozorované hodnoty"
 
 #: logRegBin/ui[5][0][1][0].label
 #: logRegMulti/ui[4][0][1][0].label
 #: logRegOrd/ui[4][0][1][1].label
 msgid "Odds Ratio"
-msgstr "Poměr pravděpodobnosti"
+msgstr "Poměr šancí"
 
 #: contTables/options/odds.title
 #: contTables/results/odds.columns.content
@@ -3519,7 +3518,7 @@ msgstr "Poměr pravděpodobnosti"
 #: logRegOrd/results/models.template/coef.columns.title
 #: logRegOrd/results/models.template/thres.columns.title
 msgid "Odds ratio"
-msgstr "Poměr pravděpodobnosti"
+msgstr "Poměr šancí"
 
 #: contTables/options/yaxisPc/total_pc.title
 msgid "of total"
@@ -3580,7 +3579,7 @@ msgstr ""
 #: propTest2/options.menuSubgroup
 #: propTestN/options.menuSubgroup
 msgid "One Sample Proportion Tests"
-msgstr "Testy poměru jednoho vzorku"
+msgstr "Jednovýběrové testy podílu"
 
 #: package/analyses/ttestOneS.title
 #: package/analyses/ttestOneS.menuTitle
@@ -3589,7 +3588,7 @@ msgstr "Testy poměru jednoho vzorku"
 #: ttestOneS/results.title
 #: ttestOneS/results/ttest.title
 msgid "One Sample T-Test"
-msgstr "T-test jednoho vzorku"
+msgstr "Jednovýběrový t-test"
 
 #: package/analyses/anovaOneW.title
 #: package/analyses/anovaOneW.menuTitle
@@ -3776,9 +3775,8 @@ msgid ""
 "between two or more continuous variables while controlling for other\n"
 "variables"
 msgstr ""
-"Matice parciálních korelací umožňují zkoumat lineární vztahy mezi\n"
-"dvěma nebo více spojitými proměnnými při kontrole dalších\n"
-"proměnných"
+"Parciální korelační matice slouží ke zkoumání lineárních vztahů mezi dvěma "
+"nebo více spojitými proměnnými při kontrole ostatních proměnných"
 
 #: corrPart/options.description.main
 msgid ""
@@ -3801,20 +3799,21 @@ msgid ""
 "suggests the correlation co-efficient is not zero, and there is a linear\n"
 "(or more complex) relationship between the two variables."
 msgstr ""
-"Matice parciálních korelací umožňují zkoumat lineární vztahy mezi dvěma nebo "
-"více spojitými proměnnými při kontrole dalších proměnných.\n"
+"Parciální korelační matice slouží ke zkoumání lineárních vztahů mezi dvěma "
+"nebo více spojitými proměnnými při kontrole ostatních proměnných.\n"
 "\n"
-"Pro každý pár proměnných udává Pearsonův korelační koeficient r sílu a směr "
-"vztahu mezi těmito dvěma proměnnými. Kladná hodnota značí kladný vztah "
-"(vyšší hodnoty jedné proměnné předpovídají vyšší hodnoty druhé proměnné). "
-"Záporná hodnota Pearsonova korelačního koeficientu r značí záporný vztah "
-"(vyšší hodnoty jedné proměnné předpovídají nižší hodnoty druhé proměnné a "
-"naopak). Hodnota nula značí, že vztah neexistuje (to, zda je proměnná vysoká "
-"či nízká, nevypovídá nic o hodnotě druhé proměnné).\n"
+"Pro každou dvojici proměnných udává Pearsonův korelační koeficient r sílu a "
+"směr vztahu mezi těmito dvěma proměnnými. Kladná hodnota označuje kladný "
+"vztah (vyšší hodnoty jedné proměnné předpovídají vyšší hodnoty druhé "
+"proměnné). Záporná hodnota Pearsonova korelačního koeficientu r označuje "
+"záporný vztah (vyšší hodnoty jedné proměnné předpovídají nižší hodnoty druhé "
+"proměnné a naopak). Hodnota nula označuje, že mezi proměnnými není vztah "
+"(to, zda je proměnná vysoká nebo nízká, nic nevypovídá o hodnotě druhé "
+"proměnné).\n"
 "\n"
-"Formálněji lze testovat nulovou hypotézu, že korelace je nulová, a vypočítat "
-"p-hodnotu. Je-li p-hodnota nízká, naznačuje to, že korelační koeficient není "
-"nulový a mezi oběma proměnnými existuje lineární (nebo složitější) vztah."
+"Přesněji lze testovat nulovou hypotézu, že korelace je nulová, a vypočítat p-"
+"hodnotu. Pokud je p-hodnota nízká, naznačuje to, že korelační koeficient "
+"není nulový a mezi proměnnými existuje lineární (nebo složitější) vztah."
 
 #: anovaRM/options/effectSize/partEta.title
 msgid "Partial η²"
@@ -3899,14 +3898,14 @@ msgstr "Percentily"
 
 #: ttestIS/options/mann.description.ui
 msgid "perform a Mann-Whitney U test."
-msgstr "provést Mannův-Whitneyho U test."
+msgstr "provést Mannův-Whitneyův U test."
 
 #: ttestOneS/options/norm.description.ui
 msgid ""
 "perform a Shapiro-Wilk test of normality. A low p-value suggests the data is "
 "not from a normal distribution."
 msgstr ""
-"provést Shapirův-Wilkův test normality. Nízká p-hodnota naznačuje, že data "
+"provést Shapiro-Wilkův test normality. Nízká p-hodnota naznačuje, že data "
 "nepocházejí z normálního rozdělení."
 
 #: ancova/options/modelTest.description.ui
@@ -3959,7 +3958,7 @@ msgstr "provést Welchovy testy."
 #: ttestOneS/options/wilcoxon.description.ui
 #: ttestPS/options/wilcoxon.description.ui
 msgid "perform Wilcoxon signed rank tests."
-msgstr "provést Wilcoxonovy signifikantní rankové testy."
+msgstr "provést Wilcoxonovy testy se znaménkovými pořadími."
 
 #: contTables/options/phiCra.title
 msgid "Phi and Cramer's V"
@@ -4052,25 +4051,25 @@ msgstr "Post-hoc test ({title})"
 #: contTables/ui[1][2][0][0][0].label
 #: contTables/results/postHoc.title
 msgid "Post Hoc Tests"
-msgstr "Post Hoc testy"
+msgstr "Post-hoc testy"
 
 #: anovaOneW/results/postHoc.template.title
 msgid "Post Hoc Tests – $key"
-msgstr "Post Hoc testy - $key"
+msgstr "Post-hoc testy – $key"
 
 #: cfa/ui[5][0][0].label
 #: cfa/results/modelPerformance.title
 msgid "Post-Hoc Model Performance"
-msgstr "Výkonnost modelu post-Hoc"
+msgstr "Výkonnost modelu post-hoc"
 
 #: anovaOneW/ui[2][0][0][0].label
 msgid "Post-Hoc Test"
-msgstr "Post-Hoc test"
+msgstr "Post-hoc test"
 
 #: anovaOneW/options/phMethod.title
 #: anovaOneW/ui[2].label
 msgid "Post-Hoc Tests"
-msgstr "Post-Hoc testy"
+msgstr "Post-hoc testy"
 
 #: R/proptest2.b.R
 msgid "Posterior"
@@ -4094,9 +4093,7 @@ msgstr "Předpokládaná pravděpodobnost ... = ... (oproti ... = ...)"
 
 #: R/logregbin.b.R
 msgid "Predicted probability of {dep} = {level1} (vs {dep} = {level2})"
-msgstr ""
-"Předpokládaná pravděpodobnost {hloubka} = {úroveň1} (oproti {hloubka} = "
-"{úroveň2})"
+msgstr "Predikovaná pravděpodobnost {dep} = {level1} (oproti {dep} = {level2})"
 
 #: R/linreg.b.R
 #: linReg/options/predictOV.title
@@ -4161,7 +4158,7 @@ msgstr "Analýza hlavních komponent"
 #: ttestOneS/ui[1][0][0]/students/bf/bfPrior.label
 #: ttestPS/ui[1][0][0]/students/bf/bfPrior.label
 msgid "Prior"
-msgstr "Předchozí"
+msgstr "Apriorní"
 
 #: ttestIS/options/bfPrior.title
 #: ttestOneS/options/bfPrior.title
@@ -4188,21 +4185,21 @@ msgstr "promax"
 #: propTestN/ui[2]/ratio.columns.label
 #: propTestN/results/props.columns.title
 msgid "Proportion"
-msgstr "Poměr"
+msgstr "Podíl"
 
 #: package/analyses/propTest2.title
 #: propTest2/options.title
 #: propTest2/ui.title
 #: propTest2/results.title
 msgid "Proportion Test (2 Outcomes)"
-msgstr "Test poměru (2 výsledky)"
+msgstr "Test podílu (2 výsledky)"
 
 #: package/analyses/propTestN.title
 #: propTestN/options.title
 #: propTestN/ui.title
 #: propTestN/results.title
 msgid "Proportion Test (N Outcomes)"
-msgstr "Poměrový test (výsledky N)"
+msgstr "Test podílu (N výsledků)"
 
 #: ancova/options/postHocES.description.ui
 #: anova/options/postHocES.description.ui
@@ -4255,7 +4252,7 @@ msgstr "poskytnout Spearmanovo rho pro každou kombinaci proměnných."
 
 #: ttestOneS/options/desc.description.ui
 msgid "provide a table of descriptives for each variable."
-msgstr "poskytnout tabulku popisných statistik pro každou proměnnou."
+msgstr "poskytne tabulku deskriptivních statistik pro každou proměnnou."
 
 #: ancova/options/emmTables.description.ui
 #: anova/options/emmTables.description.ui
@@ -4269,7 +4266,7 @@ msgstr "poskytnout Bayesovy faktory pro Studentovy t-testy pro nezávislé výb�
 
 #: ttestOneS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's one-sample t-tests."
-msgstr "poskytnout Bayesovy faktory pro Studentovy jednovýběrové t-testy."
+msgstr "poskytne Bayesovy faktory pro jednovýběrové Studentovy t-testy."
 
 #: ttestPS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's paired samples t-tests."
@@ -4277,13 +4274,13 @@ msgstr "poskytnout Bayesovy faktory pro Studentovy párové t-testy."
 
 #: corrMatrix/options/ci.description.ui
 msgid "provide confidence intervals for Pearson's r."
-msgstr "poskytnout intervaly spolehlivosti pro Pearsonův korelační koeficient (r)."
+msgstr "poskytne intervaly spolehlivosti pro Pearsonův korelační koeficient r."
 
 #: ttestIS/options/ciES.description.ui
 #: ttestOneS/options/ciES.description.ui
 #: ttestPS/options/ciES.description.ui
 msgid "provide confidence intervals for the effect-sizes"
-msgstr "poskytnout intervaly spolehlivosti pro velikosti účinku"
+msgstr "poskytnout intervaly spolehlivosti pro velikosti účinku."
 
 #: ttestIS/options/ci.description.ui
 #: ttestPS/options/ci.description.ui
@@ -4293,7 +4290,7 @@ msgstr "poskytnout intervaly spolehlivosti pro rozdíly průměrů."
 #: ancova/options/postHocEsCi.description.ui
 #: anova/options/postHocEsCi.description.ui
 msgid "provide confidence intervals for the post-hoc effect sizes."
-msgstr "poskytnout intervaly spolehlivosti pro post-hoc velikosti efektů."
+msgstr "poskytují intervaly spolehlivosti pro velikosti post-hoc efektů."
 
 #: corrMatrix/options/plotStats.description.ui
 msgid "provide correlation co-efficients in the correlation matrix plot."
@@ -4314,7 +4311,7 @@ msgstr "poskytnout deskriptivní statistiky pro každou skupinu měření."
 #: anovaOneW/options/desc.description.ui
 #: ttestIS/options/desc.description.ui
 msgid "provide descriptives for each group."
-msgstr "poskytnout popisné statistiky pro každou skupinu."
+msgstr "poskytnout deskriptivní statistiky pro každou skupinu."
 
 #: ttestIS/options/plots.description.ui
 msgid "provide descriptives plots."
@@ -4342,13 +4339,13 @@ msgid ""
 "provide Levene's tests for the homogeneity of variances. A low p-value "
 "suggests the groups have unequal variances."
 msgstr ""
-"poskytnout Leveneho testy homogenity rozptylů. Nízká p-hodnota naznačuje, že "
+"poskytují Leveneho testy homogenity rozptylů. Nízká p-hodnota naznačuje, že "
 "skupiny mají nestejné rozptyly."
 
 #: ttestIS/options/meanDiff.description.ui
 #: ttestPS/options/meanDiff.description.ui
 msgid "provide mean differences and standard errors of the mean differences."
-msgstr "poskytnout rozdíly průměrů a jejich standardní chyby."
+msgstr "poskytnout rozdíly průměrů a standardní chyby těchto rozdílů."
 
 #: anovaOneW/options/phMeanDif.description.ui
 msgid "provide mean differences with the post-hoc tests."
@@ -4370,7 +4367,7 @@ msgstr "poskytnout míry velikosti účinku; η², parciální η² nebo ω²."
 
 #: anovaRM/options/spherCorr.description.ui
 msgid "provide p-value corrections for sphericity."
-msgstr "poskytnout korekce p-hodnot pro sférickost."
+msgstr "poskytne korekce p-hodnot pro sféricitu."
 
 #: ancova/options/emmPlots.description.ui
 #: anova/options/emmPlots.description.ui
@@ -4418,7 +4415,7 @@ msgstr "poskytnout hladiny významnosti pro post-hoc testy."
 
 #: anovaRM/options/spherTests.description.ui
 msgid "provide sphericity tests."
-msgstr "poskytnout testy sférickosti"
+msgstr "poskytne testy sféricity."
 
 #: anovaOneW/options/phTest.description.ui
 msgid "provide test results (t-value and degrees of freedom) for post-hoc tests."
@@ -4678,7 +4675,7 @@ msgstr "Reziduální kovariance"
 
 #: cfa/options/resCovEst.title
 msgid "Residual covariances"
-msgstr "Reziduální kovariance"
+msgstr "Kovariance reziduí"
 
 #: cfa/results/modelPerformance/modIndices/resCovMod.title
 msgid "Residual Covariances – Modification Indices"
@@ -4746,7 +4743,7 @@ msgstr "Grafy reziduí"
 #: empty/ui.title
 #: empty/results.title
 msgid "Results"
-msgstr "Výsledek"
+msgstr "Výsledky"
 
 #: R/reliability.b.R
 msgid "reverse scaled item"
@@ -5019,7 +5016,7 @@ msgstr ""
 
 #: R/anovarm.b.R
 msgid "Singularity error. Sphericity corrections are not available"
-msgstr "Chyba singularity. Korekce sféricity nejsou k dispozici"
+msgstr "Korekce sféricity"
 
 #: R/anovarm.b.R
 msgid "Singularity error. Sphericity tests are not available"
@@ -5119,7 +5116,7 @@ msgstr "Standardní chyba"
 #: anovaRM/options/emmPlotError/se.title
 #: descriptives/options/se.title
 msgid "Standard error"
-msgstr "Směrodatná odchylka"
+msgstr "Standardní chyba"
 
 #: linReg/ui[5][0][1][0].label
 msgid "Standardized Estimate"
@@ -5248,7 +5245,7 @@ msgstr "t"
 #: ttestOneS/options.menuGroup
 #: ttestPS/options.menuGroup
 msgid "T-Tests"
-msgstr "T-Testy"
+msgstr "T-testy"
 
 #: anovaOneW/results/postHoc.template.columns.content
 msgid "t-value"
@@ -5271,7 +5268,7 @@ msgstr "ten Berge"
 #: jamovi/js/logregbin.events.js:10
 #: jamovi/js/logregbin.events.js:61
 msgid "Term {0}"
-msgstr "Termín {0}"
+msgstr "Člen {0}"
 
 #: ancova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockName.label
 #: anova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockName.label
@@ -5439,16 +5436,16 @@ msgid ""
 "Note that the Welch's ANOVA is the same procedure as the Welch's\n"
 "independent samples t-test."
 msgstr ""
-"Analýza rozptylu (ANOVA) se používá ke zkoumání vztahu mezi kontinuální "
+"Analýza rozptylu (ANOVA) se používá ke zkoumání vztahu mezi spojitou "
 "závislou proměnnou a jednou nebo více kategoriálními vysvětlujícími "
-"proměnnými. Tato „jednofaktorová ANOVA“ je zjednodušenou verzí „běžné“ "
-"ANOVA: umožňuje pouze jeden vysvětlující faktor, ale zároveň nabízí Welchovu "
-"ANOVA. Výhodou Welchovy ANOVA je, že nevyžaduje předpoklad shodných rozptylů "
-"ve všech skupinách.\n"
-"\n"
-"Pro usnadnění umožňuje tato metoda zadat více závislých proměnných, což vede "
-"k několika nezávislým testům.\n"
-"\n"
+"proměnnými. Tato jednofaktorová ANOVA je zjednodušenou verzí běžné ANOVA, "
+"která umožňuje pouze jeden vysvětlující faktor, ale poskytuje také Welchovu "
+"ANOVU. Welchova ANOVA má tu výhodu, že nevyžaduje předpoklad shodnosti "
+"rozptylů všech skupin.\r\n"
+"\r\n"
+"Tato metoda pro větší pohodlí umožňuje zadat více závislých proměnných, což "
+"vede k více nezávislým testům.\r\n"
+"\r\n"
 "Welchova ANOVA je stejný postup jako Welchův t-test pro nezávislé výběry."
 
 #: anovaRM/options/bs.description.ui
@@ -5457,7 +5454,7 @@ msgstr "faktory mezi subjekty (nepovinné)."
 
 #: anovaRM/options/bsTerms.description.ui
 msgid "the between subjects terms of the model."
-msgstr "členy modelu mezi subjekty."
+msgstr "mezi-subjektové členy modelu."
 
 #: package/analyses/propTest2.description
 #: propTest2/options.description.main
@@ -5492,7 +5489,7 @@ msgstr "šířka intervalu spolehlivosti pro velikosti efektu."
 #: ancova/options/postHocEsCiWidth.description.ui
 #: anova/options/postHocEsCiWidth.description.ui
 msgid "the confidence interval width for the post-hoc effect sizes."
-msgstr "šířka intervalu spolehlivosti pro post-hoc velikosti efektů."
+msgstr "šířka intervalu spolehlivosti pro velikosti účinku v post-hoc testech."
 
 #: corrMatrix/options/ciWidth.description.ui
 #: ttestIS/options/ciWidth.description.ui
@@ -5519,11 +5516,11 @@ msgstr "kontrolní proměnné, které nás zajímají."
 
 #: anovaRM/options/cov.description.ui
 msgid "the covariates (specifying these makes this an ANCOVA)"
-msgstr "kovariáty (jejich zadáním se z této analýzy stane ANCOVA)"
+msgstr "kovariáty (jejich zadáním se z analýzy stává ANCOVA)"
 
 #: R/logregbin.b.R
 msgid "The cut-off value is set to {}"
-msgstr "Prahová hodnota je nastavena na {}"
+msgstr "Práhová hodnota je nastavena na {}"
 
 #: R/ancova.b.R
 #: R/mancova.b.R
@@ -5568,7 +5565,7 @@ msgstr ""
 
 #: ancova/options/dep.description.ui
 msgid "the dependent variable. For ANCOVA, these will be continuous."
-msgstr "závislá proměnná. Pro ANCOVA bude kontinuální."
+msgstr "závislá proměnná. V případě ANCOVA bude spojitá."
 
 #: anova/options/dep.description.ui
 msgid "the dependent variable. For ANOVA, these will be continuous."
@@ -5578,7 +5575,9 @@ msgstr "závislá proměnná. V případě ANOVA bude spojitá."
 msgid ""
 "the dependent variables -- a separate t-test is performed for each dependent "
 "variable specified."
-msgstr "závislé proměnné — pro každou z nich se provede samostatný t-test."
+msgstr ""
+"závislé proměnné – pro každou zadanou závislou proměnnou se provede "
+"samostatný t-test."
 
 #: anovaOneW/options/deps.description.ui
 msgid "the dependent variables. For ANOVA, these will be continuous."
@@ -5598,7 +5597,8 @@ msgstr "vysvětlující nebo nezávislá proměnná. V případě ANOVA bude kat
 msgid ""
 "the explanatory or independent variables. For ANOVA these will be "
 "categorical."
-msgstr "vysvětlující nebo nezávislé proměnné. Pro ANOVA budou kategoriální."
+msgstr ""
+"vysvětlující nebo nezávislé proměnné. V případě ANOVA budou kategoriální."
 
 #: package/analyses/anovaRMNP.description
 #: anovaRMNP/options.description.main
@@ -5611,12 +5611,12 @@ msgid ""
 "normality or homogeneity of variances. However, it has the limitation that "
 "it can only test a single explanatory variable at a time."
 msgstr ""
-"Friedmanův test se používá ke zkoumání vztahu mezi kontinuální závislou "
+"Friedmanův test se používá ke zkoumání vztahu mezi spojitou závislou "
 "proměnnou a kategoriální vysvětlující proměnnou, přičemž vysvětlující "
-"proměnná je „v rámci subjektů“ (tj. z téhož subjektu pochází více měření). "
-"Jde o neparametrický analog ANOVA s opakovanými měřeními, který nevyžaduje "
-"předpoklad normality ani homogenity rozptylů. Je však omezen na testování "
-"pouze jedné vysvětlující proměnné současně."
+"proměnná je měřena v rámci subjektů (více měření pochází od téhož subjektu). "
+"Je obdobou ANOVA s opakovanými měřeními, ale je neparametrický a nevyžaduje "
+"předpoklady normality ani homogenity rozptylů. Jeho omezením však je, že "
+"umožňuje testovat pouze jednu vysvětlující proměnnou najednou."
 
 #: package/analyses/anovaNP.description
 #: anovaNP/options.description.main
@@ -5634,7 +5634,7 @@ msgstr ""
 
 #: anovaRM/options/depLabel.description.ui
 msgid "the label to use for the dependent variable."
-msgstr "popisek, který se má použít pro závislou proměnnou."
+msgstr "štítek používaný pro závislou proměnnou."
 
 #: cfa/results/modelSyntax.description
 msgid "the lavaan syntax used to fit the model"
@@ -5679,13 +5679,13 @@ msgstr ""
 msgid ""
 "the pairs of measurements -- a separate t-test is performed for each pair of "
 "measurements."
-msgstr "páry měření — pro každý pár měření se provede samostatný t-test."
+msgstr "páry měření – pro každý pár měření se provede samostatný t-test."
 
 #: ancova/options/postHocCorr.description.ui
 #: anova/options/postHocCorr.description.ui
 #: anovaRM/options/postHocCorr.description.ui
 msgid "the post-hoc multiple comparisons corrections to use."
-msgstr "korekce pro vícenásobná post-hoc porovnání, které se mají použít."
+msgstr "korekce vícenásobných post-hoc porovnání, které se mají použít."
 
 #: ttestIS/options/bfPrior.description.ui
 msgid ""
@@ -5701,7 +5701,7 @@ msgid ""
 "the prior width for the Student's t-test's Bayes factors. Requires a value "
 "between 0.5 and 2.0, default 0.707."
 msgstr ""
-"šířka apriorního rozdělení pro Bayesovy faktory Studentova t-testu. Vyžaduje "
+"šířku apriorního rozdělení pro Bayesovy faktory Studentova t-testu. Vyžaduje "
 "hodnotu mezi 0,5 a 2,0, výchozí hodnota je 0,707."
 
 #: package/analyses/anovaRM.description
@@ -5713,11 +5713,11 @@ msgid ""
 "subject). Additionally, this analysis allows the inclusion of\n"
 "covariates, allowing for repeated measures ANCOVAs as well."
 msgstr ""
-"ANOVA s opakovanými měřeními se používá ke zkoumání vztahu mezi kontinuální "
+"ANOVA s opakovanými měřeními se používá ke zkoumání vztahu mezi spojitou "
 "závislou proměnnou a jednou nebo více kategoriálními vysvětlujícími "
-"proměnnými, přičemž jedna nebo více vysvětlujících proměnných je „v rámci "
-"subjektů“ (tj. z téhož subjektu pochází více měření). Tato analýza navíc "
-"umožňuje zahrnout kovariáty a provádět tak také analýzy ANCOVA s opakovanými "
+"proměnnými, přičemž jedna nebo více vysvětlujících proměnných je měřena v "
+"rámci subjektů (více měření pochází od téhož subjektu). Tato analýza také "
+"umožňuje zahrnout kovariáty, takže lze provádět i ANCOVA s opakovanými "
 "měřeními."
 
 #: anovaRM/options.description.main
@@ -5737,23 +5737,21 @@ msgid ""
 "the Friedman test. However, it has the limitation of only being able to\n"
 "test a single factor."
 msgstr ""
-"ANOVA s opakovanými měřeními se používá ke zkoumání vztahu mezi kontinuální "
+"ANOVA s opakovanými měřeními se používá ke zkoumání vztahu mezi spojitou "
 "závislou proměnnou a jednou nebo více kategoriálními vysvětlujícími "
-"proměnnými, přičemž jedna nebo více vysvětlujících proměnných je „v rámci "
-"subjektů“ (tj. z téhož subjektu pochází více měření). Tato analýza navíc "
-"umožňuje zahrnout kovariáty a provádět tak také analýzy ANCOVA s opakovanými "
-"měřeními.\n"
-"\n"
-"Tato analýza vyžaduje data v „širokém formátu“, v němž každý řádek "
-"představuje subjekt (na rozdíl od dlouhého formátu, v němž každý řádek "
-"představuje jedno měření závislé proměnné).\n"
-"\n"
-"Existuje také neparametrický ekvivalent ANOVA s opakovanými měřeními, "
-"Friedmanův test. Ten je však omezen na testování jediného faktoru."
+"proměnnými, přičemž jedna nebo více vysvětlujících proměnných je měřena v "
+"rámci subjektů (více měření pochází od téhož subjektu). Tato analýza také "
+"umožňuje zahrnout kovariáty, takže lze provádět i ANCOVA s opakovanými "
+"měřeními.`n`nTato analýza vyžaduje, aby data byla v „širokém formátu“, v "
+"němž každý řádek představuje subjekt (na rozdíl od „dlouhého formátu“, v "
+"němž je každý řádek reprezentací jednoho měření závislé proměnné)"
+".`n`nExistuje také neparametrická obdoba ANOVA s opakovanými měřeními, "
+"Friedmanův test. Jeho omezením však je, že umožňuje testovat pouze jeden "
+"faktor."
 
 #: anovaRM/options/rm.description.ui
 msgid "the repeated measures design."
-msgstr "uspořádání s opakovanými měřeními."
+msgstr "design opakovaných měření."
 
 #: R/anovarm.b.R
 msgid ""
@@ -5847,16 +5845,15 @@ msgid ""
 "note that the Wilcoxon signed-rank has a slightly different null\n"
 "hypothesis; that the <i>median</i> is equal to the test value)."
 msgstr ""
-"Studentův jednovýběrový t-test se používá k testování nulové hypotézy, že\n"
-"skutečný průměr se rovná určité hodnotě (obvykle nule). Nízká p-hodnota\n"
-"naznačuje, že nulová hypotéza neplatí, a skutečný průměr se proto liší\n"
-"od testované hodnoty.\n"
-"\n"
-"Studentův jednovýběrový t-test předpokládá, že data mají normální\n"
-"rozdělení – pokud tento předpoklad nechceme učinit, lze místo něj použít\n"
-"neparametrický Wilcoxonův test se znaménkovými pořadími (ten má\n"
-"však poněkud odlišnou nulovou hypotézu: <i>medián</i> se rovná\n"
-"testované hodnotě)."
+"Studentův jednovýběrový t-test se používá k testování nulové hypotézy, že "
+"skutečný průměr se rovná určité hodnotě (obvykle nule). Nízká p-hodnota "
+"naznačuje, že nulová hypotéza neplatí, a skutečný průměr se proto liší od "
+"testované hodnoty.\r\n"
+"\r\n"
+"Studentův jednovýběrový t-test předpokládá, že data mají normální rozdělení "
+"– pokud tento předpoklad nechceme učinit, lze místo něj použít "
+"neparametrický Wilcoxonův test se znaménkovými pořadími (ten má však poněkud "
+"odlišnou nulovou hypotézu: <i>medián</i> se rovná testované hodnotě)."
 
 #: package/analyses/ttestPS.description
 msgid ""
@@ -5903,8 +5900,8 @@ msgid ""
 "the terms to provide estimated marginal means for. Here you can specify "
 "multiple terms."
 msgstr ""
-"členy, pro které se mají uvést odhadované marginální průměry. Zde lze určit "
-"více členů."
+"členy, pro které se mají poskytnout odhadované marginální průměry. Zde lze "
+"zadat více členů."
 
 #: ttestOneS/options/testValue.description.ui
 msgid "the test value to test against (typically zero)."
@@ -5917,11 +5914,11 @@ msgstr "typ korelace, který se má vypočítat"
 #: ancova/options/ss.description.ui
 #: anova/options/ss.description.ui
 msgid "the type of sums of squares to use; Type 1, 2, or 3."
-msgstr "typ součtů čtverců, který se má použít: typ 1, 2 nebo 3."
+msgstr "typ součtů čtverců, který se má použít; Typ 1, 2 nebo 3."
 
 #: anovaRM/options/ss.description.ui
 msgid "the type of sums of squares to use; Type 2, or 3."
-msgstr "typ součtů čtverců, který se má použít: typ 2 nebo 3."
+msgstr "typ součtů čtverců, které se mají použít; typ 2 nebo 3."
 
 #: ancova/results/model.description
 #: anova/results/model.description
@@ -5976,10 +5973,10 @@ msgid ""
 "suggests that the Null hypothesis is false, and that the true proportions "
 "are different to those tested."
 msgstr ""
-"Test dobré shody χ² (nezaměňovat s testem nezávislosti χ²) testuje nulovou "
-"hypotézu, že podíly pozorování odpovídají očekávaným podílům. Je-li "
-"p-hodnota nízká, naznačuje to, že nulová hypotéza neplatí a skutečné podíly "
-"se liší od testovaných."
+"Test χ² dobré shody (nezaměňovat s testem nezávislosti χ²) testuje nulovou "
+"hypotézu, že podíly pozorování odpovídají očekávaným podílům. Pokud je p-"
+"hodnota nízká, naznačuje to, že nulová hypotéza neplatí a skutečné podíly se "
+"liší od testovaných."
 
 #: package/analyses/contTables.description
 #: contTables/options.description.main
@@ -5989,10 +5986,10 @@ msgid ""
 "associated. If the p-value is low, it suggests the variables are not "
 "independent, and that there is a relationship between the two variables."
 msgstr ""
-"Test asociace χ² (nezaměňovat s testem dobré shody χ²) se používá k ověření, "
-"zda jsou dvě kategoriální proměnné nezávislé, nebo spolu souvisejí. Je-li "
-"p-hodnota nízká, naznačuje to, že proměnné nejsou nezávislé a že mezi nimi "
-"existuje vztah."
+"Test χ² asociace (nezaměňovat s testem dobré shody χ²) se používá k "
+"testování, zda jsou dvě kategoriální proměnné nezávislé, nebo zda spolu "
+"souvisejí. Pokud je p-hodnota nízká, naznačuje to, že proměnné nejsou "
+"nezávislé a existuje mezi nimi vztah."
 
 #: R/ancova.b.R
 #: R/anovaonew.b.R
@@ -6108,11 +6105,11 @@ msgstr "Tukey (stejné rozptyly)"
 
 #: R/anovaonew.b.R
 msgid "Tukey Post-Hoc Test – {dep}"
-msgstr "Tukeyův post-hoc test – {dep}"
+msgstr "Tukeyho post-hoc test – {dep}"
 
 #: R/anovarm.b.R
 msgid "Type {ssType} Sums of Squares"
-msgstr "Součty čtverců typu {ssType}"
+msgstr "Typ {ssType} součtů čtverců"
 
 #: ancova/options/ss/1.title
 #: anova/options/ss/1.title
@@ -6268,8 +6265,8 @@ msgid ""
 "variation from the control variables is only removed from the variables in "
 "the columns"
 msgstr ""
-"Variabilita vlivem kontrolních proměnných se odstraňuje pouze z proměnných "
-"ve sloupcích"
+"Variace způsobená kontrolními proměnnými se odstraní pouze z proměnných ve "
+"sloupcích"
 
 #: efa/options/rotation/varimax.title
 #: pca/options/rotation/varimax.title
@@ -6287,7 +6284,7 @@ msgstr "VIF"
 
 #: descriptives/options/violin.title
 msgid "Violin"
-msgstr "Housle"
+msgstr "Violinový graf"
 
 #: R/descriptives.b.R
 msgid "W"
@@ -6347,7 +6344,7 @@ msgstr "Wilcoxonův test"
 #: ttestOneS/options/wilcoxon.title
 #: ttestPS/options/wilcoxon.title
 msgid "Wilcoxon signed rank test"
-msgstr "Wilcoxonův pořadový test se znaménky"
+msgstr "Wilcoxonův test pořadových součtů"
 
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
@@ -6357,7 +6354,7 @@ msgstr "Wilcoxonovo W"
 #: mancova/options/multivar/wilks.title
 #: mancova/results/multivar.columns.content
 msgid "Wilks' Lambda"
-msgstr "Wilksova lambda"
+msgstr "Wilksovo lambda"
 
 #: contTables/options/yaxisPc/column_pc.title
 msgid "within column"
@@ -6369,7 +6366,7 @@ msgstr "v rámci řádků"
 
 #: anovaRM/results/rmTable.title
 msgid "Within Subjects Effects"
-msgstr "Efekty v rámci subjektů"
+msgstr "Vnitrosubjektové účinky"
 
 #: contTables/ui[1][3][0][1][1].label
 msgid "X-Axis"
@@ -6385,7 +6382,7 @@ msgstr "Osa Y"
 
 #: contTables/options/yaxis.title
 msgid "Y-axis"
-msgstr "Osa y"
+msgstr "Osa Y"
 
 #: contTables/results/chiSq.columns.content
 msgid "z test difference in 2 proportions"
@@ -6393,11 +6390,11 @@ msgstr "z-test rozdílu dvou podílů"
 
 #: contTables/options/zProp.title
 msgid "z test for difference in 2 proportions"
-msgstr "z-test rozdílu dvou podílů"
+msgstr "z-test pro rozdíl dvou podílů"
 
 #: R/conttables.b.R
 msgid "z test only available for 2x2 tables"
-msgstr "z-test je k dispozici pouze pro tabulky 2 × 2"
+msgstr "z-test je k dispozici pouze pro tabulky 2×2"
 
 #: linReg/results/modelComp.columns.title
 msgid "ΔR²"
