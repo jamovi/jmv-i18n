@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-11-28 00:17+0000\n"
+"PO-Revision-Date: 2026-12-16 05:51+0000\n"
 "Last-Translator: Oleh Vasylenko "
 "<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/jmv-"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: R/errors.R
 msgid "'{col}' contains infinite values"
@@ -97,7 +97,7 @@ msgstr "{item1} і {item2}"
 
 #: R/utils.R
 msgid "{list}, {nextItem}"
-msgstr "{list}, {nextItem}'"
+msgstr "{list}, {nextItem}"
 
 #: R/utils.R
 msgid "{list}, and {lastItem}"
@@ -795,7 +795,7 @@ msgstr "b параметру"
 
 #: contTables/options/barplot.title
 msgid "Bar Plot"
-msgstr "Столбиковый графік"
+msgstr "Стовпчаста діаграма"
 
 #: descriptives/options/bar.title
 msgid "Bar plot"
@@ -808,7 +808,7 @@ msgstr "Столбиковые графіки"
 #: contTables/options/bartype.title
 #: contTables/ui[1][3][0][0][1].label
 msgid "Bar Type"
-msgstr "Тип бари"
+msgstr "Тип стовпчиків"
 
 #: efa/options/factorScoreMethod/Bartlett.title
 msgid "Bartlett"
@@ -952,7 +952,7 @@ msgstr "Бонферрони"
 
 #: descriptives/options/box.title
 msgid "Box plot"
-msgstr "Коробчатый графік"
+msgstr "Коробчаста діаграма"
 
 #: descriptives/ui[4][0][1].label
 msgid "Box Plots"
@@ -1431,7 +1431,7 @@ msgstr "Лічильник"
 #: contTables/ui[1][1][0][0][0].label
 #: descriptives/options/barCounts.title
 msgid "Counts"
-msgstr "Кількість"
+msgstr "Частоти"
 
 #: contTables/options/counts.title
 #: contTablesPaired/options/counts.title
@@ -1439,7 +1439,7 @@ msgstr "Кількість"
 #: logLinear/ui[0][1].label
 #: propTestN/options/counts.title
 msgid "Counts (optional)"
-msgstr "Кількість (необов'язково)"
+msgstr "Частоти (необов'язково)"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
@@ -1927,7 +1927,7 @@ msgstr "помилка %"
 #: anova/options/emmPlotError.title
 #: anovaRM/options/emmPlotError.title
 msgid "Error bars"
-msgstr "Смуги помилок"
+msgstr "Смуги похибок"
 
 #: ancova/results/contrasts.template.columns.title
 #: anovaRM/results/contrasts.template.columns.title
@@ -2040,7 +2040,7 @@ msgstr "Очікувати пропорції"
 #: package/analyses/descriptives.menuGroup
 #: descriptives/options.menuGroup
 msgid "Exploration"
-msgstr "Розвідка"
+msgstr "Дослідження"
 
 #: R/efa.b.R
 #: package/analyses/efa.title
@@ -2089,7 +2089,7 @@ msgstr "F-статистика не можучи бути розрахована
 #: pca/options.menuGroup
 #: reliability/options.menuGroup
 msgid "Factor"
-msgstr "Фактор"
+msgstr "Факторний"
 
 #: R/loglinear.b.R
 msgid ""
@@ -2293,7 +2293,7 @@ msgstr "позначіть значити апостериорные порів�
 #: propTest2/options.menuGroup
 #: propTestN/options.menuGroup
 msgid "Frequencies"
-msgstr "Частотний"
+msgstr "Частоти"
 
 #: descriptives/results/frequencies.template.title
 msgid "Frequencies of $key"
@@ -2414,7 +2414,7 @@ msgstr "Підсумки за групами"
 #: anovaOneW/ui[0][1].label
 #: ttestIS/options/group.title
 msgid "Grouping Variable"
-msgstr "Групування змінних"
+msgstr "Групувальна змінна"
 
 #: R/ttestis.b.R
 msgid ""
@@ -2964,7 +2964,7 @@ msgstr "Мочли W"
 #: linReg/results/models.template/dataSummary/mahal.columns.title
 #: logRegBin/results/models.template/dataSummary/cooks.columns.title
 msgid "Max"
-msgstr "Макс"
+msgstr "Макс."
 
 #: R/descriptives.b.R
 #: descriptives/options/max.title
@@ -3027,7 +3027,7 @@ msgstr "Тест Макнемара"
 #: ttestOneS/results/descriptives.columns.title
 #: ttestPS/results/desc.columns.title
 msgid "Mean"
-msgstr "Середнє значення"
+msgstr "Середнє"
 
 #: R/anovaonew.b.R
 #: R/ttestis.b.R
@@ -3126,7 +3126,7 @@ msgstr "Метод"
 #: linReg/results/models.template/dataSummary/mahal.columns.title
 #: logRegBin/results/models.template/dataSummary/cooks.columns.title
 msgid "Min"
-msgstr "Мін"
+msgstr "Мін."
 
 #: R/descriptives.b.R
 #: descriptives/options/min.title
@@ -3162,7 +3162,7 @@ msgstr "Пропущені значення"
 #: ttestPS/options/miss.title
 #: ttestPS/ui[1][0][2].label
 msgid "Missing values"
-msgstr "Відсутні значення"
+msgstr "Пропущені значення"
 
 #: anovaOneW/options/miss.title
 msgid "Missing values exclusion method"
@@ -3402,7 +3402,7 @@ msgstr "Непараметричний"
 #: efa/options/rotation/none.title
 #: pca/options/rotation/none.title
 msgid "None"
-msgstr "Жоден"
+msgstr "Немає"
 
 #: R/pca.b.R
 msgid "none"
@@ -4014,7 +4014,7 @@ msgstr "Тип графіка"
 #: ttestOneS/results/plots.title
 #: ttestPS/results/plots.title
 msgid "Plots"
-msgstr "Ділянки"
+msgstr "Графіки"
 
 #: R/descriptives.b.R
 msgid "Plots are not yet supported for weighted descriptives."
@@ -5126,7 +5126,7 @@ msgstr "Стандартна помилка"
 #: anovaRM/options/emmPlotError/se.title
 #: descriptives/options/se.title
 msgid "Standard error"
-msgstr "Стандартна помилки"
+msgstr "Стандартна похибка"
 
 #: linReg/ui[5][0][1][0].label
 msgid "Standardized Estimate"
@@ -5255,7 +5255,7 @@ msgstr "t"
 #: ttestOneS/options.menuGroup
 #: ttestPS/options.menuGroup
 msgid "T-Tests"
-msgstr "Т-тести"
+msgstr "t-критерії"
 
 #: anovaOneW/results/postHoc.template.columns.content
 msgid "t-value"
@@ -6324,7 +6324,7 @@ msgstr "VIF"
 
 #: descriptives/options/violin.title
 msgid "Violin"
-msgstr "Скрипка"
+msgstr "Скрипкова діаграма"
 
 #: R/descriptives.b.R
 msgid "W"
