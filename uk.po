@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2021-07-26 12:08:06+01000\n"
-"PO-Revision-Date: 2026-12-16 05:51+0000\n"
+"PO-Revision-Date: 2026-12-16 06:51+0000\n"
 "Last-Translator: Oleh Vasylenko "
 "<synapse.ova@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/jamovi/jmv-"
@@ -24,7 +24,7 @@ msgstr "'{col}' містить пропущені значення"
 
 #: R/errors.R
 msgid "'{col}' contains only missing values"
-msgstr "'{col}' містить тільки пропущені значення"
+msgstr "'{col}' містить лише пропущені значення"
 
 #: R/errors.R
 msgid "'{col}' contains only one unique value"
@@ -35,41 +35,40 @@ msgid ""
 "'{method}' extraction method was used in combination with a '{rotation}' "
 "rotation"
 msgstr ""
-"Метод видобутку '{method}' було використано у поєднанні з обертанням "
-"'{rotation}'"
+"Використано метод виділення '{method}' у поєднанні з обертанням '{rotation}'"
 
 #: R/pca.b.R
 msgid "'{rotation}' rotation was used"
-msgstr "Було використане обертання '{rotation}'"
+msgstr "Використано обертання '{rotation}'"
 
 #: R/descriptives.b.R
 #: R/linreg.b.R
 msgid "'{var}' contains negative values. Negative weights are not permitted."
-msgstr "'{var}' містить отрицательные значення. Отрицательные веса не допускають."
+msgstr "'{var}' містить від'ємні значення. Від'ємні ваги не допускаються."
 
 #: R/corrpart.b.R
 msgid "{} - Kendall's Tau B"
-msgstr "Тау B Кендалла"
+msgstr "{} — тау-b Кендалла"
 
 #: R/corrpart.b.R
 msgid "{} - Pearson's r"
-msgstr "{} – r Пирсона"
+msgstr "{} — r Пірсона"
 
 #: R/corrpart.b.R
 msgid "{} - Spearman's rho"
-msgstr "{} - ρ(rho) Спирмена"
+msgstr "{} — ρ Спірмена"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Lower"
-msgstr "{ciWidth}% CI Нижній"
+msgstr "Нижня межа {ciWidth}% ДІ"
 
 #: R/descriptives.b.R
 msgid "{ciWidth}% CI mean {title}"
-msgstr "{ciWidth}% ДИКИЙ средина {title}"
+msgstr "{ciWidth}% ДІ середнього {title}"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Upper"
-msgstr "{ciWidth}% CI Верхній"
+msgstr "Верхня межа {ciWidth}% ДІ"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -85,11 +84,11 @@ msgstr "{ciWidth}% CI Верхній"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "{ciWidth}% Confidence Interval"
-msgstr "{ciWidth}% доверительный интервал"
+msgstr "{ciWidth}% довірчий інтервал"
 
 #: R/conttables.b.R
 msgid "{ciWidth}% Confidence Intervals"
-msgstr "{ciWidth}% доверительные интервалы"
+msgstr "{ciWidth}% довірчі інтервали"
 
 #: R/utils.R
 msgid "{item1} and {item2}"
@@ -105,23 +104,23 @@ msgstr "{list} і {lastItem}"
 
 #: R/ttestps.b.R
 msgid "{n} pair(s) of values were tied"
-msgstr "{n} пар значень були связаны"
+msgstr "Кількість зв'язаних пар значень: {n}"
 
 #: R/reliability.b.R
 msgid "{type} score based on the variables {vars}"
-msgstr "лік {type} на основі переменных {vars}"
+msgstr "Показник ({type}) за змінними {vars}"
 
 #: R/reliability.b.R
 msgid "{varName} (reversed)"
-msgstr "{varName} (реверсирована)"
+msgstr "{varName} (зворотна)"
 
 #: R/logregbin.b.R
 msgid "{varType} of binomial logistic regression model{modelNo}"
-msgstr "{varType} моделі биномиальной логистической регрессии{modelNo}"
+msgstr "{varType} моделі біноміальної логістичної регресії{modelNo}"
 
 #: R/linreg.b.R
 msgid "{varType} of linear regression model{modelNo}"
-msgstr "{varType} моделі линейной регрессии{modelNo}"
+msgstr "{varType} моделі лінійної регресії{modelNo}"
 
 #: R/corrmatrix.b.R
 #: R/corrpart.b.R
@@ -164,52 +163,52 @@ msgstr "%"
 
 #: R/logregbin.b.R
 msgid "% Correct"
-msgstr "% Правильних"
+msgstr "% правильних"
 
 #: R/descriptives.b.R
 msgid "% of Total"
-msgstr "% від спільного кількості"
+msgstr "% від загальної кількості"
 
 #: R/conttables.b.R
 msgid "% of total"
-msgstr "% від спільного кількості"
+msgstr "% від загальної кількості"
 
 #: pca/results/factorStats/factorSummary.columns.title
 #: pca/results/eigen/initEigen.columns.title
 msgid "% of Variance"
-msgstr "% від дисперсии"
+msgstr "% дисперсії"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within column"
-msgstr "% у шпальті"
+msgstr "% у стовпці"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within row"
-msgstr "% у строке"
+msgstr "% у рядку"
 
 #: ancova/results/main.title
 msgid "`ANCOVA - ${dep}`"
-msgstr "`ANCOVA - ${dep}`"
+msgstr "`ANCOVA — ${dep}`"
 
 #: anova/results/main.title
 msgid "`ANOVA - ${dep}`"
-msgstr "`ANOVA - ${dep}`"
+msgstr "`ANOVA — ${dep}`"
 
 #: linReg/results/models.template/coef.title
 msgid "`Model Coefficients - ${ dep }`"
-msgstr "`Коефіцієнти моделі - ${ dep }`"
+msgstr "`Коефіцієнти моделі — ${ dep }`"
 
 #: logRegBin/results/models.template/coef.title
 #: logRegMulti/results/models.template/coef.title
 #: logRegOrd/results/models.template/coef.title
 msgid "`Model Coefficients - ${dep}`"
-msgstr "`Коефіцієнти моделі – ${dep}`"
+msgstr "`Коефіцієнти моделі — ${dep}`"
 
 #: propTestN/results/props.title
 msgid "`Proportions - ${var}`"
-msgstr "`Пропорції - ${var}`"
+msgstr "`Пропорції — ${var}`"
 
 #: ttestIS/results/ttest.columns.title
 #: ttestOneS/results/ttest.columns.title
@@ -236,18 +235,18 @@ msgstr "> Тестового значення"
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
 msgid "⁻ mean - 1SD, <sup>μ</sup> mean, ⁺ mean + 1SD"
-msgstr "⁻ mean - 1SD, <sup>μ</sup> mean, ⁺ mean + 1SD"
+msgstr "⁻ середнє − 1 SD, <sup>μ</sup> середнє, ⁺ середнє + 1 SD"
 
 #: R/logregbin.b.R
 msgid "1 - Specificity"
-msgstr "1 - Специфічність"
+msgstr "1 − Специфічність"
 
 #: package/analyses/logRegBin.menuTitle
 #: package/analyses/propTest2.menuTitle
 #: logRegBin/options.menuTitle
 #: propTest2/options.menuTitle
 msgid "2 Outcomes"
-msgstr "2 исхода"
+msgstr "2 наслідки"
 
 #: descriptives/options/pcValues.default
 msgid "25,50,75"
@@ -255,11 +254,11 @@ msgstr "25,50,75"
 
 #: corrPart/results/matrix.description
 msgid "a (semi)partial correlation matrix table"
-msgstr "таблиця (полу)приватної корреляционной матрицы"
+msgstr "таблиця матриці (напів)часткових кореляцій"
 
 #: corrMatrix/results/plot.description
 msgid "a correlation matrix plot"
-msgstr "графік корреляционной матрицы"
+msgstr "графік кореляційної матриці"
 
 #: corrMatrix/results/matrix.description
 msgid "a correlation matrix table"
@@ -267,30 +266,33 @@ msgstr "таблиця кореляційної матриці"
 
 #: anovaRMNP/results/plot.description
 msgid "a descriptives plot"
-msgstr "таблиця корреляционной матрицы"
+msgstr "графік описових статистик"
 
 #: ttestIS/results/assum/eqv.notes.p
 msgid "A low p-value suggests a violation of the assumption of equal variances"
-msgstr "Малое значення p припускає порушення припущення о рівних дисперсиях"
+msgstr ""
+"Низьке p-значення свідчить про порушення припущення про рівність дисперсій"
 
 #: anovaOneW/results/assump/norm.notes.p
 #: ttestIS/results/assum/norm.notes.p
 #: ttestOneS/results/normality.notes.p
 #: ttestPS/results/norm.notes.p
 msgid "A low p-value suggests a violation of the assumption of normality"
-msgstr "Малое значення p припускає порушення припущення о нормальности"
+msgstr ""
+"Низьке p-значення свідчить про порушення припущення про нормальність "
+"розподілу"
 
 #: package/datasets/Big5(Dolan,Oort,Stoel&Wicherts,2009).description
 msgid "A nice correlation data set"
-msgstr "Хороший набору корреляционных даних"
+msgstr "Хороший набір кореляційних даних"
 
 #: propTest2/ui[2][0][0]/priorA.label
 msgid "a parameter"
-msgstr "параметр"
+msgstr "параметр a"
 
 #: anovaOneW/results/postHoc.template.description
 msgid "a post-hoc table"
-msgstr "апостериорная таблиця"
+msgstr "таблиця post-hoc порівнянь"
 
 #: contTablesPaired/results/freqs.description
 msgid "a proportions table"
@@ -300,15 +302,15 @@ msgstr "таблиця пропорцій"
 #: anova/results/assump/qq.description
 #: anovaRM/results/assump/qq.description
 msgid "a q-q plot"
-msgstr "графік q-q"
+msgstr "Q-Q графік"
 
 #: package/datasets/Bugs(Ryan,Wilde&Crist,2013).description
 msgid "A repeated measures ANOVA data set"
-msgstr "Набір даних повторний вимірів ANOVA"
+msgstr "Набір даних для ANOVA з повторними вимірюваннями"
 
 #: anovaRM/results/groupSummary.description
 msgid "a summary of the groups"
-msgstr "зведення по групам"
+msgstr "зведення за групами"
 
 #: ancova/results/emm.template/emmTable.description
 #: anova/results/emm.template/emmTable.description
@@ -318,26 +320,26 @@ msgstr "зведення по групам"
 #: logRegBin/results/models.template/emm.template/emmTable.description
 #: logRegMulti/results/models.template/emm.template/emmTable.description
 msgid "a table containing estimated marginal means"
-msgstr "таблиця, котрий містити оценочные граничні середні значення"
+msgstr "таблиця, що містить оцінені маргінальні середні"
 
 #: cfa/results/factorEst/factorCov.description
 msgid "a table containing factor covariances estimates"
-msgstr "таблиця, котрий містити оцінки факторных ковариаций"
+msgstr "таблиця, що містить оцінки коваріацій факторів"
 
 #: cfa/results/factorEst/factorIntercept.description
 msgid "a table containing factor intercept estimates"
-msgstr "таблиця, котрий містити оцінки пересечения факторів"
+msgstr "таблиця, що містить оцінки вільних членів факторів"
 
 #: cfa/results/modelFit/fitMeasures.description
 msgid "a table containing fit measures"
-msgstr "таблиця, котрий містити міри відповідності"
+msgstr "таблиця, що містить міри відповідності"
 
 #: cfa/results/modelPerformance/modIndices/factorLoadingsMod.description
 msgid ""
 "a table containing modification indices for the factor loadings not included "
 "in the model"
 msgstr ""
-"таблиця, котрий містити індекси модифікації для факторных навантажень, не "
+"таблиця, що містить індекси модифікації для факторних навантажень, не "
 "включених у модель"
 
 #: cfa/results/modelPerformance/modIndices/resCovMod.description
@@ -345,67 +347,67 @@ msgid ""
 "a table containing modification indices for the residual covariances not "
 "included in the model"
 msgstr ""
-"таблиця, котрий містити індекси модифікації для остаточных ковариаций, не "
+"таблиця, що містить індекси модифікації для залишкових коваріацій, не "
 "включених у модель"
 
 #: cfa/results/resEst/resCov.description
 msgid "a table containing residual covariances estimates"
-msgstr "таблиця, котрий містити оцінки остаточных ковариаций"
+msgstr "таблиця, що містить оцінки залишкових коваріацій"
 
 #: cfa/results/resEst/resIntercept.description
 msgid "a table containing residual intercept estimates"
-msgstr "таблиця, котрий містити остаточные оцінки перехвата"
+msgstr "таблиця, що містить оцінки вільних членів залишків"
 
 #: cfa/results/modelPerformance/corRes.description
 msgid "a table containing residuals for the observed correlation matrix"
-msgstr "таблиця, котрий містити решти для спостерігати корреляционной матрицы"
+msgstr "таблиця, що містить залишки для спостережуваної кореляційної матриці"
 
 #: cfa/results/modelFit/test.description
 msgid "a table containing the chi-square test for exact fit"
-msgstr "таблиця, котрий містити критерій хи-квадрату для точного відповідності"
+msgstr "таблиця, що містить критерій χ² для точної відповідності"
 
 #: logRegBin/results/models.template/assump/collin.description
 msgid "a table containing the collinearity statistics"
-msgstr "таблиця, котрий містити статистику коллинеарности"
+msgstr "таблиця, що містить статистики колінеарності"
 
 #: anovaRMNP/results/desc.description
 #: ttestOneS/results/descriptives.description
 #: ttestPS/results/desc.description
 msgid "a table containing the descriptives"
-msgstr "таблиця з описательные статистики"
+msgstr "таблиця, що містить описові статистики"
 
 #: cfa/results/factorLoadings.description
 msgid "a table containing the factor loadings"
-msgstr "таблиця, котрий містити факторные навантаження"
+msgstr "таблиця, що містить факторні навантаження"
 
 #: anovaOneW/results/desc.description
 #: ttestIS/results/desc.description
 msgid "a table containing the group descriptives"
-msgstr "таблиця, котрий містити описи групи"
+msgstr "таблиця, що містить описові статистики за групами"
 
 #: ttestIS/results/assum/eqv.description
 msgid "a table containing the homogeneity of variances tests"
-msgstr "таблиця, котрий містити тести на однородность дисперсий"
+msgstr "таблиця, що містить критерії однорідності дисперсій"
 
 #: ttestOneS/results/normality.description
 #: ttestPS/results/norm.description
 msgid "a table containing the normality test results"
-msgstr "таблиця, котрий містити результати перевірки нормальности"
+msgstr "таблиця, що містить результати критерію нормальності"
 
 #: anovaOneW/results/assump/norm.description
 #: ttestIS/results/assum/norm.description
 msgid "a table containing the normality tests"
-msgstr "таблиця, котрий містити тести нормальности"
+msgstr "таблиця, що містить критерії нормальності"
 
 #: logRegBin/results/models.template/assump/boxTidwell.description
 msgid "a table containing the results from the Box-Tidwell test"
-msgstr "таблиця, котрий містити результати тесту Боксу-Тидвелла"
+msgstr "таблиця, що містить результати критерію Бокса — Тідвелла"
 
 #: ttestIS/results/ttest.description
 #: ttestOneS/results/ttest.description
 #: ttestPS/results/ttest.description
 msgid "a table containing the t-test results"
-msgstr "таблиця, котрий містити результати t-тесту"
+msgstr "таблиця, що містить результати t-критерію"
 
 #: ancova/results/main.description
 msgid "a table of ANCOVA results"
@@ -418,27 +420,27 @@ msgstr "таблиця результатів ANOVA"
 
 #: contTables/results/odds.description
 msgid "a table of comparative measures"
-msgstr "таблиця порівняльний мір"
+msgstr "таблиця порівняльних показників"
 
 #: anovaOneW/results/assump/eqv.description
 msgid "a table of homogeneity of variances tests"
-msgstr "таблиця тестів однородности дисперсий"
+msgstr "таблиця критеріїв однорідності дисперсій"
 
 #: ancova/results/assump/homo.description
 #: anova/results/assump/homo.description
 msgid "a table of homogeneity tests"
-msgstr "таблиця тестів на однородность"
+msgstr "таблиця критеріїв однорідності"
 
 #: logLinear/results/models.template/lrt.description
 #: logRegBin/results/models.template/lrt.description
 #: logRegMulti/results/models.template/lrt.description
 #: logRegOrd/results/models.template/lrt.description
 msgid "a table of likelihood ratio tests"
-msgstr "таблиця тестів ставлення правдоподобия"
+msgstr "таблиця критеріїв відношення правдоподібностей"
 
 #: logRegOrd/results/models.template/thres.description
 msgid "a table of model coefficient thresholds"
-msgstr "таблиця пороговых коефіцієнтів моделі"
+msgstr "таблиця порогів коефіцієнтів моделі"
 
 #: linReg/results/models.template/coef.description
 #: logLinear/results/models.template/coef.description
@@ -452,19 +454,19 @@ msgstr "таблиця коефіцієнтів моделі"
 #: anova/results/assump/norm.description
 #: linReg/results/models.template/assump/norm.description
 msgid "a table of normality tests"
-msgstr "таблиця тестів нормальности"
+msgstr "таблиця критеріїв нормальності"
 
 #: contTables/results/postHoc.description
 msgid "a table of post-hoc residuals"
-msgstr "таблиця постфактумних залишків"
+msgstr "таблиця post-hoc залишків"
 
 #: logRegBin/results/models.template/pred/class.description
 msgid "a table of predicted classifications"
-msgstr "таблиця прогнозувати класифікацій"
+msgstr "таблиця прогнозованих класифікацій"
 
 #: logRegBin/results/models.template/pred/measures.description
 msgid "a table of predictive measures"
-msgstr "таблиця прогностических мір"
+msgstr "таблиця показників прогнозування"
 
 #: contTables/results/freqs.description
 msgid "a table of proportions"
@@ -472,36 +474,36 @@ msgstr "таблиця пропорцій"
 
 #: contTablesPaired/results/test.description
 msgid "a table of test results"
-msgstr "таблиця результатів тесту"
+msgstr "таблиця результатів критерію"
 
 #: contTables/results/nom.description
 msgid "a table of the 'nominal' test results"
-msgstr "таблиця результатів 'номинального' тесту"
+msgstr "таблиця результатів «номінальних» критеріїв"
 
 #: descriptives/results/descriptives.description
 #: descriptives/results/descriptivesT.description
 msgid "a table of the descriptive statistics"
-msgstr "таблиця описательных статистик"
+msgstr "таблиця описових статистик"
 
 #: anovaRMNP/results/table.description
 msgid "a table of the Friedman test results"
-msgstr "таблиця результатів тесту Фридмана"
+msgstr "таблиця результатів критерію Фрідмана"
 
 #: contTables/results/gamma.description
 msgid "a table of the gamma test results"
-msgstr "таблиця результатів гамма-тесту"
+msgstr "таблиця результатів гамма-критерію"
 
 #: contTables/results/taub.description
 msgid "a table of the Kendall's tau-b test results"
-msgstr "таблиця результатів тау-b-тіста Кендалла"
+msgstr "таблиця результатів критерію тау-b Кендалла"
 
 #: contTables/results/mh.description
 msgid "a table of the Mantel-Haenszel test for trend"
-msgstr "таблиця тесту Мантеля-Хензеля на тренд"
+msgstr "таблиця критерію Мантеля — Гензеля для тренду"
 
 #: anovaRMNP/results/comp.description
 msgid "a table of the pairwise comparisons"
-msgstr "таблиця попарных порівнянь"
+msgstr "таблиця попарних порівнянь"
 
 #: propTestN/results/props.description
 msgid "a table of the proportions"
@@ -509,17 +511,17 @@ msgstr "таблиця пропорцій"
 
 #: propTest2/results/table.description
 msgid "a table of the proportions and test results"
-msgstr "таблиця пропорцій і результати тесту"
+msgstr "таблиця пропорцій і результатів критерію"
 
 #: anovaNP/results/table.description
 #: anovaOneW/results/anova.description
 #: propTestN/results/tests.description
 msgid "a table of the test results"
-msgstr "таблиця результатів тесту"
+msgstr "таблиця результатів критерію"
 
 #: contTables/results/chiSq.description
 msgid "a table of χ² test results"
-msgstr "таблиця результатів тесту χ²"
+msgstr "таблиця результатів критерію χ²"
 
 #: logRegBin/options/acc.title
 #: logRegBin/results/models.template/pred/measures.columns.title
@@ -543,7 +545,7 @@ msgstr "Додати новий блок"
 
 #: cfa/ui[0][0]/factors.addButton
 msgid "Add New Factor"
-msgstr "Додати новий фактору"
+msgstr "Додати новий фактор"
 
 #: ancova/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
 #: anova/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
@@ -553,19 +555,19 @@ msgstr "Додати новий фактору"
 #: logRegBin/ui[6][0]/emMeansSupplier[0]/emMeans.addButton
 #: logRegMulti/ui[5][0]/emMeansSupplier[0]/emMeans.addButton
 msgid "Add New Term"
-msgstr "Додати новий терм"
+msgstr "Додати нову складову"
 
 #: corrMatrix/ui[1][1].label
 #: corrPart/ui[1][3].label
 #: reliability/ui[1][0][1].label
 msgid "Additional Options"
-msgstr "Додаткові опции"
+msgstr "Додаткові параметри"
 
 #: cfa/ui[5].label
 #: efa/ui[1][1][2].label
 #: pca/ui[1][1][2].label
 msgid "Additional Output"
-msgstr "Додатковий виводу"
+msgstr "Додаткові результати"
 
 #: anovaOneW/ui[1][1][0].label
 #: propTest2/ui[1][1][0].label
@@ -573,7 +575,7 @@ msgstr "Додатковий виводу"
 #: ttestOneS/ui[1][1][0].label
 #: ttestPS/ui[1][1][0].label
 msgid "Additional Statistics"
-msgstr "Додатковий статистики"
+msgstr "Додаткові статистики"
 
 #: linReg/options/r2Adj.title
 #: linReg/results/modelFit.columns.title
@@ -599,7 +601,7 @@ msgstr "AIC"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "All observations are tied"
-msgstr "Все нагляди привязаны"
+msgstr "Усі спостереження є зв'язаними"
 
 #: contTables/options/hypothesis.title
 #: ttestIS/options/hypothesis.title
@@ -615,7 +617,7 @@ msgstr "масив таблиць контрастів"
 
 #: descriptives/results/plots.description
 msgid "an array of descriptive plots"
-msgstr "масив описательных графіків"
+msgstr "масив графіків описових статистик"
 
 #: descriptives/results/extremeValues.description
 msgid "an array of extreme values tables"
@@ -623,7 +625,7 @@ msgstr "масив таблиць екстремальних значень"
 
 #: descriptives/results/frequencies.description
 msgid "an array of frequency tables"
-msgstr "масив частотных таблиць"
+msgstr "масив таблиць частот"
 
 #: anovaOneW/results/plots.description
 #: ttestIS/results/plots.description
@@ -636,26 +638,26 @@ msgstr "масив груп графіків"
 #: logRegMulti/results/models.description
 #: logRegOrd/results/models.description
 msgid "an array of model specific results"
-msgstr "масив конкретний результатів моделі"
+msgstr "масив результатів конкретної моделі"
 
 #: anovaNP/results/comparisons.description
 #: anovaNP/results/comparisonsDunn.description
 msgid "an array of pairwise comparison tables"
-msgstr "масив таблиць парных порівнянь"
+msgstr "масив таблиць попарних порівнянь"
 
 #: ancova/results/postHoc.description
 #: anova/results/postHoc.description
 #: anovaOneW/results/postHoc.description
 msgid "an array of post-hoc tables"
-msgstr "масив апостериорных таблиць"
+msgstr "масив таблиць post-hoc порівнянь"
 
 #: ttestOneS/results/qq.description
 msgid "an array of Q-Q plots"
-msgstr "масив графіків Q-Q"
+msgstr "масив Q-Q графіків"
 
 #: ttestPS/results/plots.description
 msgid "an array of the descriptive plots"
-msgstr "масив описательных графіків"
+msgstr "масив графіків описових статистик"
 
 #: ancova/results/emm.description
 #: anova/results/emm.description
@@ -665,27 +667,27 @@ msgstr "масив описательных графіків"
 #: logRegBin/results/models.template/emm.description
 #: logRegMulti/results/models.template/emm.description
 msgid "an array of the estimated marginal means plots + tables"
-msgstr "масив оценочных граничних середній графіки + таблиці"
+msgstr "масив графіків і таблиць оцінених маргінальних середніх"
 
 #: propTest2/results/postPlots.description
 msgid "an array of the posterior plots"
-msgstr "масив постериорных графіків"
+msgstr "масив графіків апостеріорного розподілу"
 
 #: cfa/results/pathDiagram.description
 msgid "an image containing the model path diagram"
-msgstr "зображення, котрий містити диаграмму путі моделі"
+msgstr "зображення, що містить діаграму шляхів моделі"
 
 #: ttestOneS/results/plots.description
 msgid "an image of the descriptive plots"
-msgstr "зображення описательных графіків"
+msgstr "зображення графіків описових статистик"
 
 #: package/datasets/ToothGrowth.description
 msgid "An uninspiring ANOVA data set"
-msgstr "Скучный набору даних ANOVA"
+msgstr "Нецікавий набір даних для ANOVA"
 
 #: package.title
 msgid "Analyses bundled with jamovi"
-msgstr "Аналізи у комплекті з jamovi"
+msgstr "Аналізи в комплекті з jamovi"
 
 #: package/analyses/ancova.title
 #: package/analyses/ancova.menuTitle
@@ -697,11 +699,11 @@ msgstr "ANCOVA"
 
 #: efa/options/factorScoreMethod/Anderson.title
 msgid "Anderson & Rubin"
-msgstr "Андерсон і Рубин"
+msgstr "Андерсона — Рубіна"
 
 #: package/datasets/Anderson'sIrisData.name
 msgid "Anderson's Iris Data"
-msgstr "Дані по ирисам Андерсона"
+msgstr "Дані про іриси Андерсона"
 
 #: R/anova.b.R
 #: package/analyses/anovaOneW.menuGroup
@@ -728,17 +730,18 @@ msgstr "ANOVA"
 
 #: linReg/options/anova.title
 msgid "ANOVA test"
-msgstr "Дисперсионный аналізу"
+msgstr "Дисперсійний аналіз"
 
 #: R/anovarm.b.R
 msgid ""
 "As there are no between subjects factors specified this assumption is always "
 "met."
-msgstr "Оскільки між суб'єктами не вказані фактори, це допущение завжди виконується."
+msgstr ""
+"Оскільки міжсуб'єктних факторів не вказано, це припущення завжди виконується."
 
 #: anovaOneW/options/fishers.title
 msgid "Assume equal (Fisher's)"
-msgstr "Припускати рівними (Фишера)"
+msgstr "Припускати рівними (Фішера)"
 
 #: ancova/ui[3].label
 #: ancova/results/assump.title
@@ -770,7 +773,7 @@ msgstr "Припущення"
 
 #: R/conttables.b.R
 msgid "At least one variable must have two levels"
-msgstr "Принаймні одна переменная повинна мати два рівня"
+msgstr "Принаймні одна змінна повинна мати два рівні"
 
 #: logRegBin/options/auc.title
 #: logRegBin/results/models.template/pred/measures.columns.title
@@ -779,19 +782,19 @@ msgstr "AUC"
 
 #: linReg/results/models.template/assump/durbin.columns.title
 msgid "Autocorrelation"
-msgstr "Автокорреляция"
+msgstr "Автокореляція"
 
 #: linReg/options/durbin.title
 msgid "Autocorrelation test"
-msgstr "Автокорреляционный тесту"
+msgstr "Критерій автокореляції"
 
 #: R/conttables.b.R
 msgid "Available for 2x2 tables only"
-msgstr "Доступно тільки для таблиць 2x2"
+msgstr "Доступно лише для таблиць 2×2"
 
 #: propTest2/ui[2][0][0]/priorB.label
 msgid "b parameter"
-msgstr "b параметру"
+msgstr "параметр b"
 
 #: contTables/options/barplot.title
 msgid "Bar Plot"
@@ -799,11 +802,11 @@ msgstr "Стовпчаста діаграма"
 
 #: descriptives/options/bar.title
 msgid "Bar plot"
-msgstr "Столбиковый графік"
+msgstr "Стовпчаста діаграма"
 
 #: descriptives/ui[4][0][2].label
 msgid "Bar Plots"
-msgstr "Столбиковые графіки"
+msgstr "Стовпчасті діаграми"
 
 #: contTables/options/bartype.title
 #: contTables/ui[1][3][0][0][1].label
@@ -812,21 +815,21 @@ msgstr "Тип стовпчиків"
 
 #: efa/options/factorScoreMethod/Bartlett.title
 msgid "Bartlett"
-msgstr "Бартлетт"
+msgstr "Бартлетта"
 
 #: pca/results/assump/bartlett.title
 msgid "Bartlett's Test of Sphericity"
-msgstr "Тест Бартлетта на сферичность"
+msgstr "Критерій сферичності Бартлетта"
 
 #: efa/options/bartlett.title
 #: pca/options/bartlett.title
 msgid "Bartlett's test of sphericity"
-msgstr "Тест Бартлетта на сферичность"
+msgstr "Критерій сферичності Бартлетта"
 
 #: efa/options/nFactorMethod/eigen.title
 #: pca/ui[1][0][1]/nFactorMethod_eigen.label
 msgid "Based on eigenvalue"
-msgstr "На основі собственного значення"
+msgstr "На основі власного значення"
 
 #: efa/options/nFactorMethod/parallel.title
 #: pca/ui[1][0][1]/nFactorMethod_parallel.label
@@ -841,38 +844,38 @@ msgstr "На основі паралельного аналізу"
 #: ttestPS/options/bf.title
 #: ttestPS/ui[1][0][0]/students/bf.label
 msgid "Bayes factor"
-msgstr "Фактор Байеса"
+msgstr "Коефіцієнт Баєса"
 
 #: propTest2/results/table.columns.title
 #: ttestIS/results/ttest.columns.content
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Bayes factor₁₀"
-msgstr "Фактор Байеса₁₀"
+msgstr "Коефіцієнт Баєса₁₀"
 
 #: propTest2/ui[2].label
 msgid "Bayesian Statistics"
-msgstr "Байесовские статистики"
+msgstr "Баєсівські статистики"
 
 #: propTest2/options/priorA.title
 msgid "beta 'a' parameter"
-msgstr "бета 'a' параметру"
+msgstr "параметр 'a' бета-розподілу"
 
 #: propTest2/options/priorB.title
 msgid "beta 'b' parameter"
-msgstr "параметр 'b' бета"
+msgstr "параметр 'b' бета-розподілу"
 
 #: anovaRM/options/bs.title
 msgid "Between Subject Factors"
-msgstr "Між предметными факторами"
+msgstr "Міжсуб'єктні фактори"
 
 #: anovaRM/ui[2]/bscModelSupplier.label
 msgid "Between Subjects Components"
-msgstr "Компоненти між суб'єктами"
+msgstr "Міжсуб'єктні компоненти"
 
 #: anovaRM/results/bsTable.title
 msgid "Between Subjects Effects"
-msgstr "Ефекти між предметами"
+msgstr "Міжсуб'єктні ефекти"
 
 #: cfa/options/fitMeasures/bic.title
 #: cfa/results/modelFit/fitMeasures.columns.title
@@ -892,12 +895,12 @@ msgstr "BIC"
 
 #: package/datasets/Big5(Dolan,Oort,Stoel&Wicherts,2009).name
 msgid "Big 5 (Dolan, Oort, Stoel & Wicherts, 2009)"
-msgstr "Велика пятерка (Долан, Оорт, Крісло і Вихертс, 2009 г.)"
+msgstr "Велика п'ятірка (Долан, Оорт, Стул і Віхертс, 2009)"
 
 #: package/analyses/logRegBin.menuSubtitle
 #: logRegBin/options.menuSubtitle
 msgid "Binomial"
-msgstr "Биномиальный"
+msgstr "Біноміальна"
 
 #: package/analyses/logRegBin.title
 #: package/analyses/logRegBin.description
@@ -910,12 +913,12 @@ msgstr "Біноміальна логістична регресія"
 
 #: propTest2/results/table.title
 msgid "Binomial Test"
-msgstr "Биномиальный тесту"
+msgstr "Біноміальний критерій"
 
 #: package/analyses/propTest2.menuSubtitle
 #: propTest2/options.menuSubtitle
 msgid "Binomial test"
-msgstr "Биномиальный тесту"
+msgstr "Біноміальний критерій"
 
 #: jamovi/js/linreg.events.js:4
 #: jamovi/js/linreg.events.js:40
@@ -948,7 +951,7 @@ msgstr "Блоки"
 #: anova/options/postHocCorr/bonf.title
 #: anovaRM/options/postHocCorr/bonf.title
 msgid "Bonferroni"
-msgstr "Бонферрони"
+msgstr "Бонферроні"
 
 #: descriptives/options/box.title
 msgid "Box plot"
@@ -956,35 +959,35 @@ msgstr "Коробчаста діаграма"
 
 #: descriptives/ui[4][0][1].label
 msgid "Box Plots"
-msgstr "Коробчатый графік"
+msgstr "Коробчасті діаграми"
 
 #: logRegBin/options/boxTidwell.title
 msgid "Box-Tidwell test"
-msgstr "Тест Боксу-Тидвелла"
+msgstr "Критерій Бокса — Тідвелла"
 
 #: logRegBin/results/models.template/assump/boxTidwell.title
 msgid "Box-Tidwell Test for Linearity of the Logit"
-msgstr "Тест Боксу-Тидвелла на линейность логит регрессии"
+msgstr "Критерій Бокса — Тідвелла на лінійність логіту"
 
 #: mancova/results/assump/boxM.title
 msgid "Box's Homogeneity of Covariance Matrices Test"
-msgstr "Тест Боксу на однородность ковариационных матриц"
+msgstr "Критерій Бокса на однорідність коваріаційних матриць"
 
 #: mancova/ui[1][1][0]/boxM.label
 msgid "Box's M test"
-msgstr "M-тесту Боксу"
+msgstr "M-критерій Бокса"
 
 #: mancova/options/boxM.title
 msgid "Box's M test for homogeneity of covariance matrices"
-msgstr "М-критерій Боксу для однородности ковариационных матриц"
+msgstr "M-критерій Бокса для однорідності коваріаційних матриць"
 
 #: package/datasets/Bugs(Ryan,Wilde&Crist,2013).name
 msgid "Bugs (Ryan, Wilde & Crist, 2013)"
-msgstr "Жуки (Райан, Уайлд і Крист, 2013)"
+msgstr "Жуки (Раян, Вайлд і Кріст, 2013)"
 
 #: contTables/ui[1][1].label
 msgid "Cells"
-msgstr "Осередки"
+msgstr "Комірки"
 
 #: descriptives/ui[2][1][0].label
 msgid "Central Tendency"
@@ -997,27 +1000,27 @@ msgstr "CFI"
 
 #: R/mancova.b.R
 msgid "Chi-Square Quantiles"
-msgstr "Квантили Хи-квадрату"
+msgstr "Квантилі хі-квадрата"
 
 #: corrMatrix/results/matrix.columns.content
 msgid "CI Lower"
-msgstr "CI Нижній"
+msgstr "Нижня межа ДІ"
 
 #: corrMatrix/results/matrix.columns.content
 msgid "CI Upper"
-msgstr "CI Верхній"
+msgstr "Верхня межа ДІ"
 
 #: logRegBin/results/models.template/pred/class.title
 msgid "Classification Table"
-msgstr "Классификационная таблиця"
+msgstr "Таблиця класифікації"
 
 #: logRegBin/options/class.title
 msgid "Classification table"
-msgstr "Классификационная таблиця"
+msgstr "Таблиця класифікації"
 
 #: R/logregbin.b.R
 msgid "Classification Table – {dep}"
-msgstr "Классификационная таблиця – {dep}"
+msgstr "Таблиця класифікації — {dep}"
 
 #: R/ancova.b.R
 #: ancova/options/postHocES/d.title
@@ -1026,12 +1029,12 @@ msgstr "Классификационная таблиця – {dep}"
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Cohen's d"
-msgstr "Коен d"
+msgstr "d Коена"
 
 #: linReg/results/models.template/assump/collin.title
 #: logRegBin/results/models.template/assump/collin.title
 msgid "Collinearity Statistics"
-msgstr "Статистики коллинеарности"
+msgstr "Статистики колінеарності"
 
 #: linReg/options/collin.title
 #: logRegBin/options/collin.title
@@ -1041,35 +1044,35 @@ msgstr "Статистика колінеарності"
 #: contTables/options/pcCol.title
 #: contTablesPaired/options/pcCol.title
 msgid "Column"
-msgstr "Колонка"
+msgstr "Стовпець"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "Column variable '{var}' contains fewer than 2 levels"
-msgstr "Переменная шпальти '{var}' містить менее 2 рівнів"
+msgstr "Змінна стовпця '{var}' містить менше ніж 2 рівні"
 
 #: contTables/options/cols.title
 #: contTables/options/xaxis/xcols.title
 #: contTablesPaired/options/cols.title
 #: descriptives/ui[3][0][0].label
 msgid "Columns"
-msgstr "Шпальти"
+msgstr "Стовпці"
 
 #: contTables/options/compare/columns.title
 msgid "columns"
-msgstr "шпальти"
+msgstr "стовпці"
 
 #: R/conttables.b.R
 msgid "Columns compared"
-msgstr "Порівняння шпальт"
+msgstr "Порівнювані стовпці"
 
 #: contTables/results/odds.title
 msgid "Comparative Measures"
-msgstr "Порівняльні виміру"
+msgstr "Порівняльні показники"
 
 #: contTables/ui[1][0][0][1][0].label
 msgid "Comparative Measures (2x2 only)"
-msgstr "Порівняльний виміри (тільки 2x2)"
+msgstr "Порівняльні показники (лише 2×2)"
 
 #: contTables/options/compare.title
 msgid "Compare"
@@ -1087,7 +1090,7 @@ msgstr "Порівняння"
 
 #: R/ancova.b.R
 msgid "Comparisons are based on estimated marginal means"
-msgstr "Порівняння засновані на оценочных граничних середніх"
+msgstr "Порівняння ґрунтуються на оцінених маргінальних середніх"
 
 #: R/pca.b.R
 #: pca/results/loadings.columns.superTitle
@@ -1098,23 +1101,23 @@ msgstr "Компонент"
 
 #: pca/options/factorCor.title
 msgid "Component correlations"
-msgstr "Корреляции компоненту"
+msgstr "Кореляції компонентів"
 
 #: pca/results/loadings.title
 msgid "Component Loadings"
-msgstr "Навантаження компоненту"
+msgstr "Навантаження компонентів"
 
 #: pca/options/factorScoresOV.title
 msgid "Component scores"
-msgstr "Оцінки компоненту"
+msgstr "Значення компонентів"
 
 #: pca/results/factorStats.title
 msgid "Component Statistics"
-msgstr "Статистики компоненту"
+msgstr "Статистики компонентів"
 
 #: pca/options/factorSummary.title
 msgid "Component summary"
-msgstr "Зведення компонентів"
+msgstr "Зведення за компонентами"
 
 #: pca/ui[1][0][1]/nFactorMethod_fixed/nFactors.suffix
 msgid "component(s)"
@@ -1176,7 +1179,7 @@ msgstr "Довірчий інтервал"
 
 #: descriptives/ui[2][2][1][0]/ci.label
 msgid "Confidence interval for Mean"
-msgstr "Доверительный интервал для середнішій"
+msgstr "Довірчий інтервал для середнього"
 
 #: anova/options/ciWidthEmm.title
 #: corrMatrix/options/ciWidth.title
@@ -1186,14 +1189,14 @@ msgstr "Ширина довірчого інтервалу"
 #: contTables/results/odds.columns.superTitle
 #: contTables/results/gamma.columns.superTitle
 msgid "Confidence Intervals"
-msgstr "Доверительный интервал"
+msgstr "Довірчі інтервали"
 
 #: contTables/options/ci.title
 #: corrMatrix/options/ci.title
 #: corrMatrix/ui[1][1]/ci.label
 #: propTest2/options/ci.title
 msgid "Confidence intervals"
-msgstr "Доверительные интервалы"
+msgstr "Довірчі інтервали"
 
 #: ancova/options/postHocEsCiWidth.title
 #: ancova/options/ciWidthEmm.title
@@ -1222,7 +1225,7 @@ msgstr "Доверительные интервалы"
 #: ttestPS/options/ciWidth.title
 #: ttestPS/options/ciWidthES.title
 msgid "Confidence level"
-msgstr "Рівень доверительности"
+msgstr "Рівень довіри"
 
 #: package/analyses/cfa.title
 #: package/analyses/cfa.menuTitle
@@ -1232,7 +1235,7 @@ msgstr "Рівень доверительности"
 #: cfa/ui.title
 #: cfa/results.title
 msgid "Confirmatory Factor Analysis"
-msgstr "котрий Підтверджувати факторный аналізу"
+msgstr "Конфірматорний факторний аналіз"
 
 #: cfa/options/constrain.title
 #: cfa/ui[2][1][0].label
@@ -1242,7 +1245,7 @@ msgstr "Обмеження"
 #: contTables/options/contCoef.title
 #: contTables/results/nom.columns.content
 msgid "Contingency coefficient"
-msgstr "Коефіцієнт сопряжения"
+msgstr "Коефіцієнт спряженості"
 
 #: package/analyses/contTables.title
 #: package/analyses/contTables.menuSubgroup
@@ -1255,7 +1258,7 @@ msgstr "Коефіцієнт сопряжения"
 #: contTablesPaired/options.menuSubgroup
 #: contTablesPaired/results/freqs.title
 msgid "Contingency Tables"
-msgstr "Таблиці сопряжения"
+msgstr "Таблиці спряженості"
 
 #: ancova/options/contrasts.title
 #: ancova/ui[4].label
@@ -1273,19 +1276,19 @@ msgstr "Контрасти"
 #: anova/results/contrasts.template.title
 #: anovaRM/results/contrasts.template.title
 msgid "Contrasts - $key"
-msgstr "Контрасти - $key"
+msgstr "Контрасти — $key"
 
 #: corrPart/ui/variablesupplier[1].label
 msgid "Control Variables"
-msgstr "Переменные управління"
+msgstr "Контрольні змінні"
 
 #: corrPart/options/controls.title
 msgid "Control variables"
-msgstr "Переменные управління"
+msgstr "Контрольні змінні"
 
 #: R/corrpart.b.R
 msgid "controlling for {items}"
-msgstr "контроль за {items}"
+msgstr "із контролем {items}"
 
 #: linReg/results/models.template/dataSummary/cooks.title
 #: linReg/results/cooksOV.title
@@ -1313,22 +1316,22 @@ msgstr "Поправка"
 #: anovaRM/options/postHocCorr.title
 #: anovaRM/ui[5][1][0].label
 msgid "Corrections"
-msgstr "Виправлення"
+msgstr "Поправки"
 
 #: corrMatrix/options/hypothesis/corr.title
 #: corrPart/options/hypothesis/corr.title
 msgid "Correlated"
-msgstr "Корельований"
+msgstr "Корелюють"
 
 #: corrMatrix/options/hypothesis/neg.title
 #: corrPart/options/hypothesis/neg.title
 msgid "Correlated negatively"
-msgstr "Негативно корелює"
+msgstr "Негативно корелюють"
 
 #: corrMatrix/options/hypothesis/pos.title
 #: corrPart/options/hypothesis/pos.title
 msgid "Correlated positively"
-msgstr "Позитивно корелює"
+msgstr "Позитивно корелюють"
 
 #: R/corrpart.b.R
 #: corrPart/results/matrix.title
@@ -1338,23 +1341,23 @@ msgstr "Кореляція"
 #: corrMatrix/ui[1][0].label
 #: corrPart/ui[1][0].label
 msgid "Correlation Coefficients"
-msgstr "Коефіцієнти корреляции"
+msgstr "Коефіцієнти кореляції"
 
 #: reliability/options/corPlot.title
 #: reliability/results/corPlot.title
 msgid "Correlation Heatmap"
-msgstr "Теплова карта корреляции"
+msgstr "Теплова карта кореляцій"
 
 #: reliability/ui[1][0][1]/corPlot.label
 msgid "Correlation heatmap"
-msgstr "Теплова карта корреляции"
+msgstr "Теплова карта кореляцій"
 
 #: package/analyses/corrMatrix.description
 msgid ""
 "Correlation matrices are a way to examine linear relationships between\n"
 "two or more continuous variables."
 msgstr ""
-"Кореляційні матриці – це спосіб дослідження лінійних зв'язків між двома або "
+"Кореляційні матриці — це спосіб дослідження лінійних зв'язків між двома або "
 "більше неперервними змінними."
 
 #: corrMatrix/options.description.main
@@ -1377,11 +1380,11 @@ msgid ""
 "suggests the correlation co-efficient is not zero, and there is a linear\n"
 "(or more complex) relationship between the two variables."
 msgstr ""
-"Кореляційні матриці – це спосіб дослідження лінійних зв'язків між\n"
+"Кореляційні матриці — це спосіб дослідження лінійних зв'язків між\n"
 "двома або більше неперервними змінними.\n"
 "\n"
-"Для кожної пари змінних значення коефіцієнта Пірсона вказує на силу\n"
-"та напрямок зв'язку між цими двома змінними. Позитивне значення\n"
+"Для кожної пари змінних значення r Пірсона вказує на силу\n"
+"та напрямок зв'язку між цими двома змінними. Додатне значення\n"
 "вказує на позитивний зв'язок (вищі значення однієї\n"
 "змінної передбачають вищі значення іншої змінної). Від'ємне\n"
 "r Пірсона вказує на негативний зв'язок (вищі значення однієї\n"
@@ -1390,11 +1393,11 @@ msgstr ""
 "чи низькою, нічого не говорить нам про значення іншої\n"
 "змінної).\n"
 "\n"
-"Більш формально, можна перевірити нульову гіпотезу про те, що\n"
+"Більш формально можна перевірити нульову гіпотезу про те, що\n"
 "кореляція дорівнює нулю, і обчислити p-значення. Якщо p-значення низьке, це\n"
-"свідчить про те, що коефіцієнт кореляції не дорівнює нулю, і між двома "
+"свідчить про те, що коефіцієнт кореляції не дорівнює нулю і між двома "
 "змінними існує лінійний\n"
-"(або більш складний) зв'язок."
+"(або складніший) зв'язок."
 
 #: package/analyses/corrMatrix.title
 #: package/analyses/corrMatrix.menuTitle
@@ -1412,17 +1415,17 @@ msgstr "Кореляційна матриця"
 
 #: corrPart/ui[1][2].label
 msgid "Correlation Type"
-msgstr "Тип корреляции"
+msgstr "Тип кореляції"
 
 #: corrPart/options/type.title
 msgid "Correlation type"
-msgstr "Тип корреляции"
+msgstr "Тип кореляції"
 
 #: R/conttablespaired.b.R
 #: propTest2/results/table.columns.title
 #: propTestN/results/props.columns.title
 msgid "Count"
-msgstr "Лічильник"
+msgstr "Частота"
 
 #: R/conttables.b.R
 #: R/descriptives.b.R
@@ -1445,13 +1448,13 @@ msgstr "Частоти (необов'язково)"
 #: R/conttablespaired.b.R
 #: R/proptestn.b.R
 msgid "Counts may not be infinite"
-msgstr "Лічильник не можучи бути неопределенным"
+msgstr "Частоти не можуть бути нескінченними"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 #: R/proptestn.b.R
 msgid "Counts may not be negative"
-msgstr "Лічильник не можучи бути отрицательным"
+msgstr "Частоти не можуть бути від'ємними"
 
 #: R/conttables.b.R
 #: R/proptestn.b.R
@@ -1460,7 +1463,7 @@ msgstr "Частоти не можуть містити пропущених з�
 
 #: R/conttablespaired.b.R
 msgid "Counts must be non-negative and finite"
-msgstr "Лічильник повинен бути неотрицательным і кінцевим"
+msgstr "Частоти мають бути невід'ємними та скінченними"
 
 #: ancova/options/covs.title
 #: anovaRM/options/cov.title
@@ -1481,19 +1484,19 @@ msgstr "Коваріати"
 #: logRegMulti/options/pseudoR2/r2cs.title
 #: logRegOrd/options/pseudoR2/r2cs.title
 msgid "Cox & Snell's R²"
-msgstr "Кокс і Снелл R²"
+msgstr "R² Кокса — Снелла"
 
 #: contTables/results/nom.columns.content
 msgid "Cramer's V"
-msgstr "Крамер V"
+msgstr "V Крамера"
 
 #: propTest2/results/table.columns.superTitle
 msgid "Credible Interval"
-msgstr "Достовірний інтервал"
+msgstr "Імовірнісний інтервал"
 
 #: propTest2/options/ciBayes.title
 msgid "Credible intervals"
-msgstr "Достовірні інтервали"
+msgstr "Імовірнісні інтервали"
 
 #: reliability/options/alphaScale.title
 #: reliability/results/scale.columns.title
@@ -1503,7 +1506,7 @@ msgstr "α Кронбаха"
 
 #: reliability/options/alphaItems.title
 msgid "Cronbach's α (if item is dropped)"
-msgstr "Кронбаха α (якщо елемент випав)"
+msgstr "α Кронбаха (якщо пункт вилучено)"
 
 #: R/utilsanova.R
 msgid "cubic"
@@ -1513,7 +1516,7 @@ msgstr "кубічний"
 #: pca/results/factorStats/factorSummary.columns.title
 #: pca/results/eigen/initEigen.columns.title
 msgid "Cumulative %"
-msgstr "Накопленный %"
+msgstr "Накопичений %"
 
 #: descriptives/options/freqCumPc.title
 msgid "Cumulative percentage"
@@ -1521,12 +1524,12 @@ msgstr "Накопичений відсоток"
 
 #: descriptives/options/pcNEqGr.title
 msgid "Cut point values"
-msgstr "Значення точок відсікання"
+msgstr "Значення точок поділу"
 
 #: descriptives/options/pcEqGr.title
 #: descriptives/ui[2][0][1][0]/pcEqGr.label
 msgid "Cut points for"
-msgstr "Зниження балів для"
+msgstr "Точки поділу на"
 
 #: R/logregbin.b.R
 #: logRegBin/ui[7][0][0][0].label
@@ -1535,11 +1538,11 @@ msgstr "Відсікання"
 
 #: logRegBin/results/models.template/pred/cutOffPlot.title
 msgid "Cut-Off Plot"
-msgstr "Графік отсечки"
+msgstr "Графік відсікання"
 
 #: logRegBin/options/cutOffPlot.title
 msgid "Cut-off plot"
-msgstr "Графік отсечки"
+msgstr "Графік відсікання"
 
 #: logRegBin/options/cutOff.title
 msgid "Cut-off value"
@@ -1554,7 +1557,7 @@ msgstr "Дані"
 #: package/analyses/efa.menuSubgroup
 #: package/analyses/cfa.menuSubgroup
 msgid "Data Reduction"
-msgstr "Стиснення даних"
+msgstr "Зниження розмірності"
 
 #: weights/results/text.content
 msgid "Data set is currently unweighted"
@@ -1572,7 +1575,7 @@ msgstr "ступінь"
 
 #: corrMatrix/options/plotDens.title
 msgid "Densities for variables"
-msgstr "Плотности розподілу для змінних"
+msgstr "Щільності розподілу змінних"
 
 #: R/proptest2.b.R
 #: descriptives/options/dens.title
@@ -1581,7 +1584,7 @@ msgstr "Щільність"
 
 #: anovaRM/options/depLabel.default
 msgid "Dependent"
-msgstr "Залежати"
+msgstr "Залежна"
 
 #: ancova/options/dep.title
 #: anova/options/dep.title
@@ -1591,7 +1594,7 @@ msgstr "Залежати"
 #: logRegOrd/options/dep.title
 #: mancova/results/univar.columns.title
 msgid "Dependent Variable"
-msgstr "Залежати змінна"
+msgstr "Залежна змінна"
 
 #: R/ancova.b.R
 msgid "Dependent variable '{dep}' contains infinite values"
@@ -1602,16 +1605,16 @@ msgid ""
 "Dependent variable '{dep}' contains no data (after removing rows with "
 "missing values)"
 msgstr ""
-"Залежна змінна '{dep}' не містить даних (після видалення рядків з відсутніми "
-"значеннями)"
+"Залежна змінна '{dep}' не містить даних (після видалення рядків із "
+"пропущеними значеннями)"
 
 #: R/ancova.b.R
 msgid ""
 "Dependent variable '{dep}' contains only one unique value (after removing "
 "rows with missing values)"
 msgstr ""
-"Залежна змінна '{dep}' містить тільки одне неповторюване значення (після "
-"видалення рядків з відсутніми значеннями)"
+"Залежна змінна '{dep}' містить лише одне унікальне значення (після видалення "
+"рядків із пропущеними значеннями)"
 
 #: R/ancova.b.R
 msgid "Dependent variable '{dep}' must be continuous"
@@ -1619,7 +1622,7 @@ msgstr "Залежна змінна '{dep}' повинна бути непере
 
 #: anovaRM/ui[1][1][0].label
 msgid "Dependent Variable Label"
-msgstr "Позначка залежати переменной"
+msgstr "Позначка залежної змінної"
 
 #: anovaNP/options/deps.title
 #: anovaOneW/options/deps.title
@@ -1628,7 +1631,7 @@ msgstr "Позначка залежати переменной"
 #: ttestIS/options/vars.title
 #: ttestOneS/options/vars.title
 msgid "Dependent Variables"
-msgstr "Залежати переменные"
+msgstr "Залежні змінні"
 
 #: R/mancova.b.R
 msgid "Dependent variables are very highly correlated"
@@ -1636,15 +1639,15 @@ msgstr "Залежні змінні дуже сильно корелюють м�
 
 #: ttestOneS/options/mann.description
 msgid "deprecated"
-msgstr "застарів"
+msgstr "застаріле"
 
 #: anovaRMNP/results/plot.title
 msgid "Descriptive Plot"
-msgstr "Описовий графік"
+msgstr "Графік описових статистик"
 
 #: anovaRMNP/options/plots.title
 msgid "Descriptive plot"
-msgstr "Описовий графік"
+msgstr "Графік описових статистик"
 
 #: package/analyses/descriptives.title
 #: package/analyses/descriptives.menuTitle
@@ -1672,9 +1675,10 @@ msgid ""
 "practice to explore your data with descriptives before proceeding to more "
 "formal tests."
 msgstr ""
-"Описи – це набір узагальнюючих статистичних даних та візуалізацій, які "
-"дозволяють досліджувати форму та розподіл даних. Рекомендується досліджувати "
-"дані за допомогою описів, перш ніж переходити до більш формальних тестів."
+"Описові статистики — це набір узагальнювальних показників і візуалізацій, "
+"які дозволяють дослідити форму та розподіл даних. Перш ніж переходити до "
+"формальніших критеріїв, рекомендується дослідити дані за допомогою описових "
+"статистик."
 
 #: anovaOneW/results/plots.template/desc.description
 #: ttestIS/results/plots.template/desc.description
@@ -1686,24 +1690,24 @@ msgstr "графік описових статистик"
 #: ttestOneS/options/plots.title
 #: ttestPS/options/plots.title
 msgid "Descriptives Plots"
-msgstr "Описові графіки"
+msgstr "Графіки описових статистик"
 
 #: anovaOneW/options/descPlot.title
 #: ttestIS/ui[1][1][0]/plots.label
 #: ttestOneS/ui[1][1][0]/plots.label
 #: ttestPS/ui[1][1][0]/plots.label
 msgid "Descriptives plots"
-msgstr "Описові графіки"
+msgstr "Графіки описових статистик"
 
 #: ttestIS/options/desc.title
 #: ttestOneS/options/desc.title
 #: ttestPS/options/desc.title
 msgid "Descriptives Table"
-msgstr "Описова таблиця"
+msgstr "Таблиця описових статистик"
 
 #: anovaOneW/options/desc.title
 msgid "Descriptives table"
-msgstr "Описова таблиця"
+msgstr "Таблиця описових статистик"
 
 #: logLinear/options/dev.title
 #: logLinear/results/modelFit.columns.title
@@ -1714,19 +1718,19 @@ msgstr "Описова таблиця"
 #: logRegOrd/options/dev.title
 #: logRegOrd/results/modelFit.columns.title
 msgid "Deviance"
-msgstr "Девіантність"
+msgstr "Девіанс"
 
 #: R/conttables.b.R
 msgid "Deviance residuals"
-msgstr "Залишки відхилення"
+msgstr "Залишки девіансу"
 
 #: contTables/options/resA.title
 msgid "Deviance residuals (Poisson GLM)"
-msgstr "Залишки відхилення (GLM Пуассона)"
+msgstr "Залишки девіансу (GLM Пуассона)"
 
 #: R/conttables.b.R
 msgid "Deviance residuals are adjusted residuals from a Poisson GLM."
-msgstr "Залишки відхилення – це скориговані залишки з пуассонівського GLM."
+msgstr "Залишки девіансу — це скориговані залишки пуассонівської GLM."
 
 #: ancova/options/contrasts.template/type/deviation.title
 #: anova/options/contrasts.template/type/deviation.title
@@ -1768,7 +1772,7 @@ msgstr "Відхилення"
 #: ttestOneS/results/ttest.columns.title
 #: ttestPS/results/ttest.columns.title
 msgid "df"
-msgstr "df (ступенів свободи)"
+msgstr "df"
 
 #: anovaOneW/results/anova.columns.title
 #: linReg/results/modelFit.columns.title
@@ -1792,15 +1796,15 @@ msgstr "Різниця"
 
 #: contTables/results/odds.columns.content
 msgid "Difference in 2 proportions"
-msgstr "Різниця у 2 пропорціях"
+msgstr "Різниця 2 пропорцій"
 
 #: contTables/options/diffProp.title
 msgid "Difference in proportions"
-msgstr "Різниця у пропорціях"
+msgstr "Різниця пропорцій"
 
 #: descriptives/ui[2][2][0].label
 msgid "Dispersion"
-msgstr "Дисперсія"
+msgstr "Розсіювання"
 
 #: descriptives/ui[2][3][0].label
 msgid "Distribution"
@@ -1812,11 +1816,11 @@ msgstr "Поки що не підтримує зважені дані."
 
 #: anovaOneW/options/welchs.title
 msgid "Don't assume equal (Welch's)"
-msgstr "Не припускати рівними (Уэлч)"
+msgstr "Не припускати рівними (Велча)"
 
 #: anovaRM/ui/variablesupplier[1]/rmCells.template[0].ghostText
 msgid "drag variable here"
-msgstr "перетягніть сюди змінну"
+msgstr "перетягніть змінну сюди"
 
 #: ancova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockList.ghostText
 #: anova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockList.ghostText
@@ -1845,7 +1849,7 @@ msgstr "Попарні порівняння Данна"
 
 #: linReg/results/models.template/assump/durbin.title
 msgid "Durbin–Watson Test for Autocorrelation"
-msgstr "Тест Дурбіна-Ватсона на автокореляцію"
+msgstr "Критерій Дарбіна — Вотсона на автокореляцію"
 
 #: linReg/results/models.template/assump/durbin.columns.title
 msgid "DW Statistic"
@@ -1853,7 +1857,7 @@ msgstr "Статистика DW"
 
 #: anovaNP/results/comparisons.title
 msgid "Dwass-Steel-Critchlow-Fligner pairwise comparisons"
-msgstr "Попарні порівняння Двасса-Стіла-Крітчлоу-Флігнера"
+msgstr "Попарні порівняння Двасса — Стіла — Крітчлоу — Флігнера"
 
 #: ancova/options/effectSize.title
 #: ancova/ui[1][1].label
@@ -1893,15 +1897,15 @@ msgstr "Власні значення"
 #: efa/ui[1][0][1]/nFactorMethod_eigen/minEigen.label
 #: pca/ui[1][0][1]/nFactorMethod_eigen/minEigen.label
 msgid "Eigenvalues greater than"
-msgstr "Власні значення більші за"
+msgstr "Власні значення, більші за"
 
 #: R/anovarm.b.R
 msgid ""
 "Empty cells in between subject design: at least one combination of between "
 "subject factor levels has 0 observations"
 msgstr ""
-"Порожні клітинки між предметом дизайну: принаймні одне поєднання між рівнями "
-"фактора має 0 спостережень"
+"Порожні комірки в міжсуб'єктному плані: принаймні одна комбінація рівнів "
+"міжсуб'єктних факторів має 0 спостережень"
 
 #: ancova/options/emmWeights.title
 #: anova/options/emmWeights.title
@@ -1911,7 +1915,7 @@ msgstr ""
 #: logRegBin/options/emmWeights.title
 #: logRegMulti/options/emmWeights.title
 msgid "Equal cell weights"
-msgstr "Рівні веса осередків"
+msgstr "Рівні ваги комірок"
 
 #: descriptives/ui[2][0][1][0]/pcEqGr/pcNEqGr.suffix
 msgid "equal groups"
@@ -1921,7 +1925,7 @@ msgstr "рівні групи"
 #: ttestOneS/results/ttest.columns.title
 #: ttestPS/results/ttest.columns.title
 msgid "error %"
-msgstr "помилка %"
+msgstr "похибка %"
 
 #: ancova/options/emmPlotError.title
 #: anova/options/emmPlotError.title
@@ -1945,17 +1949,17 @@ msgstr "Смуги похибок"
 #: logRegOrd/results/models.template/coef.columns.title
 #: logRegOrd/results/models.template/thres.columns.title
 msgid "Estimate"
-msgstr "Оцінити"
+msgstr "Оцінка"
 
 #: logRegBin/ui[5][0][0][1].label
 #: logRegMulti/ui[4][0][0][1].label
 #: logRegOrd/ui[4][0][1][0].label
 msgid "Estimate (Log Odds Ratio)"
-msgstr "Оцінка (логарифмічне відношення шансів)"
+msgstr "Оцінка (логарифм відношення шансів)"
 
 #: logLinear/ui[4][0][0][1].label
 msgid "Estimate (Log Rate Ratio)"
-msgstr "Оцінка (коефіцієнт логарифмічної швидкості)"
+msgstr "Оцінка (логарифм відношення інтенсивностей)"
 
 #: ancova/ui[6].label
 #: ancova/results/emm.title
@@ -1972,7 +1976,7 @@ msgstr "Оцінка (коефіцієнт логарифмічної швидк
 #: logRegMulti/ui[5].label
 #: logRegMulti/results/models.template/emm.title
 msgid "Estimated Marginal Means"
-msgstr "Очікувані граничні середні значення"
+msgstr "Оцінені маргінальні середні"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -1981,7 +1985,7 @@ msgstr "Очікувані граничні середні значення"
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
 msgid "Estimated Marginal Means - {term}"
-msgstr "Очікувані граничні середні значення - {term}"
+msgstr "Оцінені маргінальні середні — {term}"
 
 #: cfa/ui[3].label
 msgid "Estimates"
@@ -1989,26 +1993,26 @@ msgstr "Оцінки"
 
 #: R/logregbin.b.R
 msgid "Estimates represent the log odds of …"
-msgstr "Оцінки представляють логарифм ймовірності …"
+msgstr "Оцінки відображають логарифм шансів …"
 
 #: R/logregbin.b.R
 msgid ""
 "Estimates represent the log odds of \"{dep} = {level1}\" vs. \"{dep} = "
 "{level2}\""
 msgstr ""
-"Оцінки представляють логарифм ймовірності \"{dep} = {level1}\" проти \"{dep} "
-"= {level2}\""
+"Оцінки відображають логарифм шансів «{dep} = {level1}» проти «{dep} = "
+"{level2}»"
 
 #: efa/options/factorScoreMethod.title
 msgid "Estimation method"
-msgstr "Метод оцінки"
+msgstr "Метод оцінювання"
 
 #: anovaOneW/ui[1][0][1]/miss_perAnalysis.label
 #: ttestIS/ui[1][0][2]/miss_perAnalysis.label
 #: ttestOneS/ui[1][0][2]/miss_perAnalysis.label
 #: ttestPS/ui[1][0][2]/miss_perAnalysis.label
 msgid "Exclude cases analysis by analysis"
-msgstr "Виключити аналіз нагод за аналізом"
+msgstr "Виключати спостереження окремо для кожного аналізу"
 
 #: anovaOneW/ui[1][0][1]/miss_listwise.label
 #: cfa/ui[2][0][0]/miss_listwise.label
@@ -2016,7 +2020,7 @@ msgstr "Виключити аналіз нагод за аналізом"
 #: ttestOneS/ui[1][0][2]/miss_listwise.label
 #: ttestPS/ui[1][0][2]/miss_listwise.label
 msgid "Exclude cases listwise"
-msgstr "Виключити нагоди списком"
+msgstr "Виключати спостереження за списком"
 
 #: anovaRM/results/groupSummary.columns.title
 msgid "Excluded"
@@ -2025,22 +2029,22 @@ msgstr "Виключено"
 #: R/conttables.b.R
 #: propTestN/results/props.columns.content
 msgid "Expected"
-msgstr "Очікувати"
+msgstr "Очікувані"
 
 #: contTables/options/exp.title
 #: propTestN/options/expected.title
 msgid "Expected counts"
-msgstr "Очікувати кількість"
+msgstr "Очікувані частоти"
 
 #: propTestN/options/ratio.title
 #: propTestN/ui[2].label
 msgid "Expected Proportions"
-msgstr "Очікувати пропорції"
+msgstr "Очікувані пропорції"
 
 #: package/analyses/descriptives.menuGroup
 #: descriptives/options.menuGroup
 msgid "Exploration"
-msgstr "Дослідження"
+msgstr "Огляд"
 
 #: R/efa.b.R
 #: package/analyses/efa.title
@@ -2052,11 +2056,11 @@ msgstr "Дослідження"
 #: efa/results.title
 #: efa/results/text.title
 msgid "Exploratory Factor Analysis"
-msgstr "Дослідницький факторный аналізу"
+msgstr "Експлораторний факторний аналіз"
 
 #: efa/options/extraction.title
 msgid "Extraction"
-msgstr "Витяг"
+msgstr "Виділення"
 
 #: descriptives/options/extreme.title
 msgid "Extreme values"
@@ -2072,11 +2076,11 @@ msgstr "Екстремальні значення $key"
 
 #: linReg/options/modelTest.title
 msgid "F test"
-msgstr "F-тесту"
+msgstr "F-критерій"
 
 #: R/ttestis.b.R
 msgid "F-statistic could not be calculated"
-msgstr "F-статистика не можучи бути розрахована"
+msgstr "Не вдалося обчислити F-статистику"
 
 #: R/efa.b.R
 #: package/analyses/reliability.menuGroup
@@ -2096,12 +2100,12 @@ msgid ""
 "Factor '{factor}' has less than two levels. Factors must have at least two "
 "levels"
 msgstr ""
-"Фактор '{factor}' має менше двох рівнів. Фактори повинні мати не менше двох "
-"рівнів"
+"Фактор '{factor}' має менше двох рівнів. Фактори повинні мати щонайменше два "
+"рівні"
 
 #: R/linreg.b.R
 msgid "Factor '{factor}' needs to have at least 2 levels"
-msgstr "Фактор '{factor}' повинен мати як мінімум 2 рівня"
+msgstr "Фактор '{factor}' повинен мати щонайменше 2 рівні"
 
 #: R/utilsanova.R
 msgid ""
@@ -2120,16 +2124,16 @@ msgid ""
 "Factor '{factorName}' contains no data (after removing rows with missing "
 "values)"
 msgstr ""
-"Фактор '{factorName}' не містить даних (після видалення рядків з відсутніми "
-"значеннями)"
+"Фактор '{factorName}' не містить даних (після видалення рядків із "
+"пропущеними значеннями)"
 
 #: R/ancova.b.R
 msgid ""
 "Factor '{factorName}' contains only a single level (after removing rows with "
 "missing values)"
 msgstr ""
-"Фактор '{factorName}' містить тільки один рівень (після видалення рядків з "
-"відсутніми значеннями)"
+"Фактор '{factorName}' містить лише один рівень (після видалення рядків із "
+"пропущеними значеннями)"
 
 #: R/utilsreg.R
 msgid ""
@@ -2151,11 +2155,11 @@ msgstr "Фактор 1"
 
 #: efa/options/factorCor.title
 msgid "Factor correlations"
-msgstr "Факторні кореляції"
+msgstr "Кореляції факторів"
 
 #: cfa/results/factorEst/factorCov.title
 msgid "Factor Covariances"
-msgstr "Факторні коваріації"
+msgstr "Коваріації факторів"
 
 #: cfa/options/factCovEst.title
 msgid "Factor covariances"
@@ -2167,11 +2171,11 @@ msgstr "Оцінки факторів"
 
 #: cfa/results/factorEst/factorIntercept.title
 msgid "Factor Intercepts"
-msgstr "Перетини з факторами"
+msgstr "Вільні члени факторів"
 
 #: cfa/options/factInterceptEst.title
 msgid "Factor intercepts"
-msgstr "Перетиски з точкою множення"
+msgstr "Вільні члени факторів"
 
 #: R/efa.b.R
 #: cfa/results/factorLoadings.title
@@ -2182,24 +2186,24 @@ msgstr "Факторні навантаження"
 
 #: cfa/results/modelPerformance/modIndices/factorLoadingsMod.title
 msgid "Factor Loadings – Modification Indices"
-msgstr "Факторные навантаження – Індекси модифікації"
+msgstr "Факторні навантаження — індекси модифікації"
 
 #: efa/options/factorScoresOV.title
 #: pca/results/factorScoresOV.title
 msgid "Factor scores"
-msgstr "Факторные бали"
+msgstr "Значення факторів"
 
 #: R/efa.b.R
 msgid "Factor Statistics"
-msgstr "Факторные статистики"
+msgstr "Статистики факторів"
 
 #: efa/options/factorSummary.title
 msgid "Factor summary"
-msgstr "Резюме факторів"
+msgstr "Зведення за факторами"
 
 #: cfa/ui[2][1][0]/constrain_facVar.label
 msgid "Factor variances = 1"
-msgstr "Варіації фактора = 1"
+msgstr "Дисперсії факторів = 1"
 
 #: efa/ui[1][0][1]/nFactorMethod_fixed/nFactors.suffix
 msgid "factor(s)"
@@ -2227,12 +2231,12 @@ msgstr "фактори"
 
 #: anovaOneW/results/anova.columns.content
 msgid "Fisher's"
-msgstr "Фішер"
+msgstr "Фішера"
 
 #: contTables/options/fisher.title
 #: contTables/results/chiSq.columns.content
 msgid "Fisher's exact test"
-msgstr "Точний тест Фішера"
+msgstr "Точний критерій Фішера"
 
 #: cfa/options/fitMeasures.title
 #: cfa/ui[4][1][0]/fitMeasures.label
@@ -2247,7 +2251,7 @@ msgstr "Міри відповідності"
 
 #: R/linreg.b.R
 msgid "Fitted"
-msgstr "Фіттен"
+msgstr "Підігнані значення"
 
 #: ancova/options/factors.title
 #: anova/options/factors.title
@@ -2257,29 +2261,29 @@ msgstr "Фіксовані фактори"
 #: efa/options/nFactorMethod/fixed.title
 #: pca/ui[1][0][1]/nFactorMethod_fixed.label
 msgid "Fixed number"
-msgstr "Фіксований номер"
+msgstr "Фіксована кількість"
 
 #: R/cfa.b.R
 msgid "fixed parameter"
-msgstr "фіксований параметру"
+msgstr "фіксований параметр"
 
 #: anovaOneW/options/phFlag.title
 msgid "Flag significant comparisons"
-msgstr "Позначити значити порівняння"
+msgstr "Позначати значущі порівняння"
 
 #: corrMatrix/options/flag.title
 #: corrPart/options/flag.title
 msgid "Flag significant correlations"
-msgstr "Позначення значущих кореляцій"
+msgstr "Позначати значущі кореляції"
 
 #: corrMatrix/options/flag.description.ui
 #: corrPart/options/flag.description.ui
 msgid "flag significant correlations (p < .05) with symbols."
-msgstr "позначте значущі кореляції (p < 0,05) символами."
+msgstr "позначати значущі кореляції (p < .05) символами."
 
 #: anovaOneW/options/phFlag.description.ui
 msgid "flag significant post-hoc comparisons."
-msgstr "позначіть значити апостериорные порівняння."
+msgstr "позначати значущі post-hoc порівняння."
 
 #: package/analyses/propTest2.menuGroup
 #: package/analyses/propTestN.menuGroup
@@ -2312,19 +2316,19 @@ msgstr "Таблиці частот"
 #: anovaRMNP/options.menuSubtitle
 #: anovaRMNP/results/table.title
 msgid "Friedman"
-msgstr "Фридман"
+msgstr "Фрідмана"
 
 #: cfa/ui[2][0][0]/miss_fiml.label
 msgid "Full information maximum likelihood"
-msgstr "Повна інформація, максимальна ймовірність"
+msgstr "Метод максимальної правдоподібності з повною інформацією"
 
 #: anovaOneW/ui[2][0][0][0]/phMethod_gamesHowell.label
 msgid "Games-Howell (unequal variances)"
-msgstr "Геймс-Хауелл (нерівні дисперсії)"
+msgstr "Геймса — Гауелла (нерівні дисперсії)"
 
 #: R/anovaonew.b.R
 msgid "Games-Howell Post-Hoc Test – {dep}"
-msgstr "Пост-хок тест Ігор-Хауелла – {dep}"
+msgstr "Post-hoc критерій Геймса — Гауелла — {dep}"
 
 #: contTables/options/gamma.title
 #: contTables/results/gamma.title
@@ -2344,20 +2348,20 @@ msgstr "Загальні параметри"
 
 #: anovaRM/options/effectSize/ges.title
 msgid "Generalised η²"
-msgstr "Узагальнений η²"
+msgstr "Узагальнена η²"
 
 #: linReg/ui[2][1]/intercept_grandMean.label
 msgid "Grand mean (simple coding)"
-msgstr "Поєднане середнішій (простое кодирование)"
+msgstr "Загальне середнє (просте кодування)"
 
 #: anovaRM/options/spherCorr/GG.title
 #: anovaRM/results/rmTable.columns.content
 msgid "Greenhouse-Geisser"
-msgstr "Греенхоус-Геиссер"
+msgstr "Грінхауса — Гейссера"
 
 #: anovaRM/results/assump/spherTable.columns.title
 msgid "Greenhouse-Geisser ε"
-msgstr "Греенхоус-Геиссер ε"
+msgstr "ε Грінхауса — Гейссера"
 
 #: ttestIS/results/desc.columns.title
 msgid "Group"
@@ -2395,15 +2399,15 @@ msgstr "Група 2"
 #: anovaOneW/results/desc.title
 #: ttestIS/results/desc.title
 msgid "Group Descriptives"
-msgstr "Описові статистики групи"
+msgstr "Описові статистики за групами"
 
 #: anovaRM/results/groupSummary.title
 msgid "Group Summary"
-msgstr "Резюме групи"
+msgstr "Зведення за групами"
 
 #: anovaRM/options/groupSumm.title
 msgid "Group summary"
-msgstr "Резюме групи"
+msgstr "Зведення за групами"
 
 #: descriptives/options/freqGroupTotals.title
 msgid "Group totals"
@@ -2420,55 +2424,57 @@ msgstr "Групувальна змінна"
 msgid ""
 "Grouping variable '{a}' has less than 2 levels after missing values are "
 "excluded"
-msgstr "Змінна групування '{a}' має менше 2 рівнів після виключення відсутніх значень"
+msgstr ""
+"Групувальна змінна '{a}' має менше 2 рівнів після виключення пропущених "
+"значень"
 
 #: R/ttestis.b.R
 msgid "Grouping variable '{a}' must have exactly 2 levels"
-msgstr "Группирующая переменная '{a}' повинна мати рівне 2 рівня"
+msgstr "Групувальна змінна '{a}' повинна мати рівно 2 рівні"
 
 #: R/ttestis.b.R
 msgid "Grouping variable '{a}' must not also be a dependent variable"
-msgstr "Змінна групування '{a}' не повинна бути також залежною змінною"
+msgstr "Групувальна змінна '{a}' не може водночас бути залежною змінною"
 
 #: R/corrmatrix.b.R
 #: R/corrpart.b.R
 msgid "Hₐ is negative correlation"
-msgstr "Hₐ – негативна кореляція"
+msgstr "Hₐ — негативна кореляція"
 
 #: R/corrmatrix.b.R
 #: R/corrpart.b.R
 msgid "Hₐ is positive correlation"
-msgstr "Hₐ – позитивна кореляція"
+msgstr "Hₐ — позитивна кореляція"
 
 #: R/proptest2.b.R
 msgid "Hₐ is proportion {direction} {testValue}"
-msgstr "Hₐ - пропорція {direction} {testValue}"
+msgstr "Hₐ — пропорція {direction} {testValue}"
 
 #: R/conttables.b.R
 msgid "Haldane-Anscombe correction applied"
-msgstr "Застосована поправка Холдейна-Анскомба"
+msgstr "Застосовано поправку Голдейна — Анскомба"
 
 #: efa/options/factorScoreMethod/Harman.title
 msgid "Harman"
-msgstr "Харман"
+msgstr "Гармана"
 
 #: ancova/options/contrasts.template/type/helmert.title
 #: anova/options/contrasts.template/type/helmert.title
 #: anovaRM/options/contrasts.template/type/helmert.title
 msgid "Helmert"
-msgstr "Гельмерт"
+msgstr "Гельмерта"
 
 #: package/analyses/empty.menuGroup
 #: package/analyses/weights.menuGroup
 #: empty/options.menuGroup
 #: weights/options.menuGroup
 msgid "hidden"
-msgstr "прихований"
+msgstr "приховано"
 
 #: efa/options/hideLoadings.title
 #: pca/options/hideLoadings.title
 msgid "Hide loadings below"
-msgstr "Приховати завантаження нижче"
+msgstr "Приховувати навантаження, менші за"
 
 #: R/descriptives.b.R
 msgid "Highest"
@@ -2480,7 +2486,7 @@ msgstr "Найбільші"
 #: contTables/options/hlresS.title
 #: contTables/options/hlresA.title
 msgid "Highlight values above"
-msgstr "Виділити значення вище"
+msgstr "Виділяти значення, більші за"
 
 #: descriptives/options/hist.title
 msgid "Histogram"
@@ -2494,7 +2500,7 @@ msgstr "Гістограми"
 #: anova/options/postHocCorr/holm.title
 #: anovaRM/options/postHocCorr/holm.title
 msgid "Holm"
-msgstr "Пагорб"
+msgstr "Гольма"
 
 #: ancova/results/assump/homo.title
 #: anova/results/assump/homo.title
@@ -2510,21 +2516,21 @@ msgstr "Критерій однорідності дисперсій (Левен
 #: anovaRM/options/leveneTest.title
 #: ttestIS/options/eqv.title
 msgid "Homogeneity test"
-msgstr "Тест на однородность"
+msgstr "Критерій однорідності"
 
 #: mancova/options/multivar/hotel.title
 #: mancova/results/multivar.columns.content
 msgid "Hotelling's Trace"
-msgstr "Слід Хотеллинга"
+msgstr "Слід Готеллінга"
 
 #: anovaRM/options/spherCorr/HF.title
 #: anovaRM/results/rmTable.columns.content
 msgid "Huynh-Feldt"
-msgstr "Хьюн-Фельдт"
+msgstr "Гюйна — Фельдта"
 
 #: anovaRM/results/assump/spherTable.columns.title
 msgid "Huynh-Feldt ε"
-msgstr "Хьюн-Фельдт ε"
+msgstr "ε Гюйна — Фельдта"
 
 #: contTables/ui[1][0][0][0][1].label
 #: corrMatrix/options/hypothesis.title
@@ -2541,11 +2547,11 @@ msgstr "Гіпотеза"
 
 #: reliability/results/items.columns.superTitle
 msgid "If item dropped"
-msgstr "Якщо елемент впав"
+msgstr "Якщо пункт вилучено"
 
 #: anovaRM/options/groupSumm.description.ui
 msgid "include a summary of the groups"
-msgstr "включити короткий виклад груп"
+msgstr "включити зведення за групами"
 
 #: package/analyses/contTables.menuTitle
 #: contTables/options.menuTitle
@@ -2559,7 +2565,7 @@ msgstr "Незалежні вибірки"
 #: ttestIS/results.title
 #: ttestIS/results/ttest.title
 msgid "Independent Samples T-Test"
-msgstr "Т-тесту незалежний вибірок"
+msgstr "t-критерій для незалежних вибірок"
 
 #: cfa/results/factorLoadings.columns.title
 msgid "Indicator"
@@ -2589,7 +2595,7 @@ msgstr "Міжфакторні кореляції"
 #: linReg/options/intercept.title
 #: linReg/ui[2][1].label
 msgid "Intercept"
-msgstr "Перехват"
+msgstr "Вільний член"
 
 #: cfa/ui[3][1][0]/ci/ciWidth.label
 #: contTables/options/ciWidth.title
@@ -2616,7 +2622,7 @@ msgstr "Інтервал"
 #: R/descriptives.b.R
 #: descriptives/options/iqr.title
 msgid "IQR"
-msgstr "Міжквартильне відстань"
+msgstr "Міжквартильний розмах"
 
 #: R/utilsanova.R
 msgid ""
@@ -2635,21 +2641,21 @@ msgstr ""
 
 #: R/anovarm.b.R
 msgid "Item '{item}' consists of one level only"
-msgstr "Елемент '{item}' містить тільки один рівень"
+msgstr "Елемент '{item}' містить лише один рівень"
 
 #: R/anovarm.b.R
 #: R/reliability.b.R
 msgid "Item '{item}' contains infinite values"
-msgstr "Елемент '{item}' містить неопределенное кількість значень"
+msgstr "Елемент '{item}' містить нескінченні значення"
 
 #: R/anovarm.b.R
 #: R/reliability.b.R
 msgid "Item '{item}' contains only missing values"
-msgstr "Елемент '{item}' містить тільки пропущені значення"
+msgstr "Елемент '{item}' містить лише пропущені значення"
 
 #: R/reliability.b.R
 msgid "Item '{item}' has no variance"
-msgstr "Елемент '{item}' не має відхилень"
+msgstr "Пункт '{item}' має нульову дисперсію"
 
 #: R/anovarm.b.R
 msgid "Item '{item}' needs to be numeric"
@@ -2660,71 +2666,71 @@ msgid ""
 "item {item} correlates negatively with the total scale and probably should "
 "be reversed"
 msgstr ""
-"елемент {item} негативно корелює із загальною шкалою і, ймовірно, має бути "
-"зворотним"
+"пункт {item} негативно корелює із загальною шкалою, тому його, ймовірно, "
+"варто інвертувати"
 
 #: reliability/results/items.title
 msgid "Item Reliability Statistics"
-msgstr "Статистики надійності елемента"
+msgstr "Статистики надійності пунктів"
 
 #: reliability/ui[1][1][0].label
 msgid "Item Statistics"
-msgstr "Статистика товарів"
+msgstr "Статистики пунктів"
 
 #: reliability/options/itemRestCor.title
 #: reliability/results/items.columns.title
 msgid "Item-rest correlation"
-msgstr "Кореляція між елементами та відпочинком"
+msgstr "Кореляція пункту із сумою решти пунктів"
 
 #: reliability/options/vars.title
 msgid "Items"
-msgstr "Елементи"
+msgstr "Пункти"
 
 #: R/reliability.b.R
 msgid ""
 "items {items} correlate negatively with the total scale and probably should "
 "be reversed"
 msgstr ""
-"елементи {items} негативно корелюють із загальною шкалою і, ймовірно, "
-"повинні бути протилежно"
+"пункти {items} негативно корелюють із загальною шкалою, тому їх, імовірно, "
+"варто інвертувати"
 
 #: descriptives/options/dotType/jitter.title
 msgid "Jittered"
-msgstr "Разброс"
+msgstr "Зі зміщенням"
 
 #: corrMatrix/results/matrix.columns.content
 #: corrPart/results/matrix.columns.content
 msgid "Kendall's Tau B"
-msgstr "Тау Кендалла Б"
+msgstr "Тау-b Кендалла"
 
 #: contTables/results/taub.columns.title
 msgid "Kendall's Tau-B"
-msgstr "Кендалл Тау-B"
+msgstr "Тау-b Кендалла"
 
 #: contTables/results/taub.title
 msgid "Kendall's Tau-b"
-msgstr "Кендалл Тау-b"
+msgstr "Тау-b Кендалла"
 
 #: contTables/options/taub.title
 #: corrMatrix/options/kendall.title
 #: corrPart/options/kendall.title
 msgid "Kendall's tau-b"
-msgstr "Кендалл Тау-b"
+msgstr "Тау-b Кендалла"
 
 #: pca/results/assump/kmo.title
 msgid "KMO Measure of Sampling Adequacy"
-msgstr "KMO міра адекватности вибірки"
+msgstr "Міра адекватності вибірки KMO"
 
 #: efa/options/kmo.title
 #: pca/options/kmo.title
 msgid "KMO measure of sampling adequacy"
-msgstr "KMO міра адекватности вибірки"
+msgstr "Міра адекватності вибірки KMO"
 
 #: package/analyses/anovaNP.menuSubtitle
 #: anovaNP/options.menuSubtitle
 #: anovaNP/results/table.title
 msgid "Kruskal-Wallis"
-msgstr "Крускал-Уолліс"
+msgstr "Краскела — Волліса"
 
 #: R/descriptives.b.R
 #: descriptives/options/kurt.title
@@ -2733,7 +2739,7 @@ msgstr "Ексцес"
 
 #: descriptives/options/boxLabelOutliers.title
 msgid "Label outliers"
-msgstr "Позначити викиди"
+msgstr "Позначати викиди"
 
 #: contTables/options/layers.title
 msgid "Layers"
@@ -2758,24 +2764,24 @@ msgid ""
 "Levene's test is significant (p < .05), suggesting a violation of the "
 "assumption of equal variances"
 msgstr ""
-"Критерій Левена є значущим (p < 0,05), що свідчить про порушення припущення "
+"Критерій Левена є значущим (p < .05), що свідчить про порушення припущення "
 "про рівність дисперсій"
 
 #: R/proptest2.b.R
 msgid "Likelihood"
-msgstr "Ймовірність"
+msgstr "Правдоподібність"
 
 #: contTables/options/likeRat.title
 #: contTables/results/chiSq.columns.content
 msgid "Likelihood ratio"
-msgstr "Коефіцієнт правдоподібності"
+msgstr "Відношення правдоподібностей"
 
 #: logLinear/options/omni.title
 #: logRegBin/options/omni.title
 #: logRegMulti/options/omni.title
 #: logRegOrd/options/omni.title
 msgid "Likelihood ratio tests"
-msgstr "Тести на коефіцієнт правдоподібності"
+msgstr "Критерії відношення правдоподібностей"
 
 #: R/utilsanova.R
 msgid "linear"
@@ -2805,12 +2811,12 @@ msgstr ""
 #: contTables/options/logOdds.title
 #: contTables/results/odds.columns.content
 msgid "Log odds ratio"
-msgstr "Коефіцієнт шансів логарифмічний"
+msgstr "Логарифм відношення шансів"
 
 #: contTablesPaired/options/exact.title
 #: contTablesPaired/results/test.columns.content
 msgid "Log odds ratio exact"
-msgstr "Точний логарифм коефіцієнта шансів"
+msgstr "Точний логарифм відношення шансів"
 
 #: package/analyses/logLinear.title
 #: package/analyses/logLinear.menuTitle
@@ -2821,7 +2827,7 @@ msgstr "Точний логарифм коефіцієнта шансів"
 #: logLinear/ui.title
 #: logLinear/results.title
 msgid "Log-Linear Regression"
-msgstr "Логічно-лінійна регресія"
+msgstr "Лог-лінійна регресія"
 
 #: package/analyses/logRegBin.menuSubgroup
 #: package/analyses/logRegMulti.menuSubgroup
@@ -2861,7 +2867,7 @@ msgstr "Нижня"
 
 #: R/descriptives.b.R
 msgid "lower bound"
-msgstr "нижня кордон"
+msgstr "нижня межа"
 
 #: R/descriptives.b.R
 msgid "Lowest"
@@ -2869,7 +2875,7 @@ msgstr "Найменші"
 
 #: R/linreg.b.R
 msgid "Mahalanobis ChiSq"
-msgstr "Махаланобіс ЧіСквер"
+msgstr "Хі-квадрат Махаланобіса"
 
 #: linReg/options/mahal.title
 #: linReg/options/mahalOV.title
@@ -2879,27 +2885,27 @@ msgstr "Відстань Махаланобіса"
 #: linReg/results/models.template/dataSummary/mahal.title
 #: linReg/results/mahalOV.title
 msgid "Mahalanobis Distance"
-msgstr "Відстань Махаланобіс"
+msgstr "Відстань Махаланобіса"
 
 #: R/linreg.b.R
 msgid "Mahalanobis distance (Chi sq.)"
-msgstr "Відстань Махаланобіса (Чі кв.)"
+msgstr "Відстань Махаланобіса (хі-кв.)"
 
 #: R/linreg.b.R
 msgid "Mahalanobis distance (p)"
-msgstr "Відстань Махаланобіса ( p )"
+msgstr "Відстань Махаланобіса (p)"
 
 #: R/linreg.b.R
 msgid ""
 "Mahalanobis distance can only be calculated for models with two or more "
 "covariates"
 msgstr ""
-"Відстань Махаланобіса можна розрахувати лише для моделей з двома або більше "
+"Відстань Махаланобіса можна обчислити лише для моделей із двома або більше "
 "коваріатами"
 
 #: R/linreg.b.R
 msgid "Mahalanobis p"
-msgstr "Махаланобіс П"
+msgstr "p Махаланобіса"
 
 #: package/analyses/mancova.title
 #: package/analyses/mancova.menuTitle
@@ -2912,19 +2918,19 @@ msgstr "MANCOVA"
 #: ttestIS/options/mann.title
 #: ttestIS/results/ttest.columns.content
 msgid "Mann-Whitney U"
-msgstr "Манн-Вітні Ю"
+msgstr "U Манна — Вітні"
 
 #: contTables/options/mh.title
 msgid "Mantel-Haenszel"
-msgstr "Мантель-Хензель"
+msgstr "Мантеля — Гензеля"
 
 #: contTables/results/mh.title
 msgid "Mantel-Haenszel Test for Trend"
-msgstr "Тест Мантеля-Хензеля на тренд"
+msgstr "Критерій Мантеля — Гензеля для тренду"
 
 #: R/linreg.b.R
 msgid "Marginal Mean"
-msgstr "Граничне середнє значення"
+msgstr "Маргінальне середнє"
 
 #: ancova/options/emMeans.title
 #: anova/options/emMeans.title
@@ -2934,7 +2940,7 @@ msgstr "Граничне середнє значення"
 #: logRegBin/options/emMeans.title
 #: logRegMulti/options/emMeans.title
 msgid "Marginal Means"
-msgstr "Граничні середні"
+msgstr "Маргінальні середні"
 
 #: ancova/options/emmPlots.title
 #: anova/options/emmPlots.title
@@ -2944,7 +2950,7 @@ msgstr "Граничні середні"
 #: logRegBin/options/emmPlots.title
 #: logRegMulti/options/emmPlots.title
 msgid "Marginal means plots"
-msgstr "Ділянки граничних засобів"
+msgstr "Графіки маргінальних середніх"
 
 #: ancova/options/emmTables.title
 #: anova/options/emmTables.title
@@ -2954,11 +2960,11 @@ msgstr "Ділянки граничних засобів"
 #: logRegBin/options/emmTables.title
 #: logRegMulti/options/emmTables.title
 msgid "Marginal means tables"
-msgstr "Таблиці граничних середніх значень"
+msgstr "Таблиці маргінальних середніх"
 
 #: anovaRM/results/assump/spherTable.columns.title
 msgid "Mauchly's W"
-msgstr "Мочли W"
+msgstr "W Моклі"
 
 #: linReg/results/models.template/dataSummary/cooks.columns.title
 #: linReg/results/models.template/dataSummary/mahal.columns.title
@@ -2980,33 +2986,33 @@ msgstr "Максимальна правдоподібність"
 #: reliability/results/scale.columns.title
 #: reliability/results/items.columns.title
 msgid "McDonald's ω"
-msgstr "Макдональдс ω"
+msgstr "ω Макдональда"
 
 #: reliability/options/omegaItems.title
 msgid "McDonald's ω (if item is dropped)"
-msgstr "Макдональдс ω (якщо елемент випав)"
+msgstr "ω Макдональда (якщо пункт вилучено)"
 
 #: logLinear/options/pseudoR2/r2mf.title
 #: logRegBin/options/pseudoR2/r2mf.title
 #: logRegMulti/options/pseudoR2/r2mf.title
 #: logRegOrd/options/pseudoR2/r2mf.title
 msgid "McFadden's R²"
-msgstr "Макфадден R²"
+msgstr "R² Макфаддена"
 
 #: R/conttablespaired.b.R
 msgid "McNemar requires a 2x2 table"
-msgstr "Тест Макнемара вимагає таблицю 2х2"
+msgstr "Критерій Макнемара потребує таблиці 2×2"
 
 #: contTablesPaired/results/test.title
 msgid "McNemar Test"
-msgstr "Тест Макнемара"
+msgstr "Критерій Макнемара"
 
 #: package/analyses/contTablesPaired.menuSubtitle
 #: package/analyses/contTablesPaired.description
 #: contTablesPaired/options.menuSubtitle
 #: contTablesPaired/options.description.main
 msgid "McNemar test"
-msgstr "Тест Макнемара"
+msgstr "Критерій Макнемара"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -3033,7 +3039,7 @@ msgstr "Середнє"
 #: R/ttestis.b.R
 #: R/ttestps.b.R
 msgid "Mean ({ciWidth}% CI)"
-msgstr "Середнішій ({ciWidth}% ДИКИЙ)"
+msgstr "Середнє ({ciWidth}% ДІ)"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -3056,7 +3062,7 @@ msgstr "Різниця середніх"
 
 #: descriptives/ui[2][2][1].label
 msgid "Mean Dispersion"
-msgstr "Середня дисперсія"
+msgstr "Розсіювання середнього"
 
 #: reliability/options/meanScoreOV.title
 #: reliability/results/meanScoreOV.title
@@ -3077,27 +3083,27 @@ msgstr "Середні"
 
 #: R/anovarmnp.b.R
 msgid "Measure"
-msgstr "Міра"
+msgstr "Вимірювання"
 
 #: R/ttestps.b.R
 msgid "Measure 1 - Measure 2"
-msgstr "Міра 1 - Міра 2"
+msgstr "Вимірювання 1 − Вимірювання 2"
 
 #: ttestPS/ui[1][0][1]/hypothesis_twoGreater.label
 msgid "Measure 1 < Measure 2"
-msgstr "Міра 1 < Міра 2"
+msgstr "Вимірювання 1 < Вимірювання 2"
 
 #: ttestPS/ui[1][0][1]/hypothesis_different.label
 msgid "Measure 1 ≠ Measure 2"
-msgstr "Міра 1 ≠ Міра 2"
+msgstr "Вимірювання 1 ≠ Вимірювання 2"
 
 #: ttestPS/ui[1][0][1]/hypothesis_oneGreater.label
 msgid "Measure 1 > Measure 2"
-msgstr "Міра 1 > Міра 2"
+msgstr "Вимірювання 1 > Вимірювання 2"
 
 #: anovaRMNP/options/measures.title
 msgid "Measures"
-msgstr "Міри"
+msgstr "Вимірювання"
 
 #: R/descriptives.b.R
 #: R/ttestis.b.R
@@ -3135,11 +3141,11 @@ msgstr "Мінімум"
 
 #: R/pca.b.R
 msgid "Minimum residual"
-msgstr "Мінімальний решту"
+msgstr "Мінімальний залишок"
 
 #: efa/options/extraction/minres.title
 msgid "Minimum residuals"
-msgstr "Мінімальні решти"
+msgstr "Мінімальні залишки"
 
 #: efa/options/minEigen.title
 #: pca/options/minEigen.title
@@ -3149,7 +3155,7 @@ msgstr "Мінімальне значення"
 #: R/descriptives.b.R
 #: descriptives/options/missing.title
 msgid "Missing"
-msgstr "Пропущений"
+msgstr "Пропущені"
 
 #: anovaOneW/ui[1][0][1].label
 msgid "Missing Values"
@@ -3166,17 +3172,17 @@ msgstr "Пропущені значення"
 
 #: anovaOneW/options/miss.title
 msgid "Missing values exclusion method"
-msgstr "Метод виключення відсутніх значень"
+msgstr "Метод виключення пропущених значень"
 
 #: cfa/options/miss.title
 #: cfa/ui[2][0][0].label
 msgid "Missing Values Method"
-msgstr "Метод відсутніх значень"
+msgstr "Метод обробки пропущених значень"
 
 #: R/descriptives.b.R
 #: descriptives/options/mode.title
 msgid "Mode"
-msgstr "Режим"
+msgstr "Мода"
 
 #: R/logregbin.b.R
 #: ancova/ui[2].label
@@ -3201,7 +3207,7 @@ msgstr "Модель"
 #: logRegMulti/ui[1].label
 #: logRegOrd/ui[1].label
 msgid "Model Builder"
-msgstr "Конструктор моделей"
+msgstr "Конструктор моделі"
 
 #: linReg/ui[5].label
 #: logLinear/ui[4].label
@@ -3235,7 +3241,7 @@ msgstr "Відповідність моделі"
 
 #: R/utilsanova.R
 msgid "Model fit issue detected!"
-msgstr "Виявлено проблему з підбором моделі!"
+msgstr "Виявлено проблему з відповідністю моделі!"
 
 #: linReg/results/modelFit.title
 #: logLinear/results/modelFit.title
@@ -3244,7 +3250,7 @@ msgstr "Виявлено проблему з підбором моделі!"
 #: logRegOrd/results/modelFit.title
 #: pca/results/modelFit/fit.title
 msgid "Model Fit Measures"
-msgstr "Показники відповідності моделі"
+msgstr "Міри відповідності моделі"
 
 #: efa/options/modelFit.title
 msgid "Model fit measures"
@@ -3256,18 +3262,18 @@ msgstr "Міри відповідності моделі"
 #: logRegMulti/results/models.title
 #: logRegOrd/results/models.title
 msgid "Model Specific Results"
-msgstr "Результати, специфічні для моделі"
+msgstr "Результати окремих моделей"
 
 #: ancova/options/modelTerms.title
 #: anova/options/modelTerms.title
 #: anovaRM/options/rmTerms.title
 #: anovaRM/options/bsTerms.title
 msgid "Model Terms"
-msgstr "Термы моделі"
+msgstr "Складові моделі"
 
 #: pca/results/modelFit/fit.columns.superTitle
 msgid "Model Test"
-msgstr "Тест моделі"
+msgstr "Критерій моделі"
 
 #: logRegOrd/results/models.template/thres.title
 msgid "Model Thresholds"
@@ -3282,7 +3288,7 @@ msgstr "Пороги моделі"
 #: R/logregmulti.b.R
 #: R/logregord.b.R
 msgid "Models estimated using sample size of N={n}"
-msgstr "Моделі, оцінені з використанням розміру вибірки N={n}"
+msgstr "Моделі оцінено на вибірці обсягом N={n}"
 
 #: cfa/results/modelPerformance/modIndices.title
 msgid "Modification Indices"
@@ -3298,11 +3304,11 @@ msgstr "Моделювання Монте-Карло"
 
 #: R/descriptives.b.R
 msgid "More than one mode exists, only the first is reported"
-msgstr "Існує понад одної моди, повідомляє тільки о першій"
+msgstr "Існує більше ніж одна мода, повідомляється лише про першу"
 
 #: descriptives/ui[2][3][2][0]/extreme.label
 msgid "Most extreme"
-msgstr "Найекстремальніший"
+msgstr "Найекстремальніші"
 
 #: pca/results/assump/kmo.columns.title
 msgid "MSA"
@@ -3311,7 +3317,7 @@ msgstr "MSA"
 #: package/analyses/logRegMulti.menuSubtitle
 #: logRegMulti/options.menuSubtitle
 msgid "Multinomial"
-msgstr "Поліноміальний"
+msgstr "Мультиноміальна"
 
 #: package/analyses/logRegMulti.title
 #: package/analyses/logRegMulti.description
@@ -3320,7 +3326,7 @@ msgstr "Поліноміальний"
 #: logRegMulti/ui.title
 #: logRegMulti/results.title
 msgid "Multinomial Logistic Regression"
-msgstr "Поліноміальна логістична регресія"
+msgstr "Мультиноміальна логістична регресія"
 
 #: package/analyses/mancova.description
 #: mancova/options.description.main
@@ -3329,18 +3335,18 @@ msgid ""
 "relationship between multiple dependent variables, and one or more "
 "categorical and/or continuous explanatory variables."
 msgstr ""
-"Багатовимірний аналіз (ко)варіантності (MANCOVA) використовується для "
-"дослідження зв'язку між кількома залежними змінними та однією або кількома "
-"категоріальними та/або безперервними пояснювальними змінними."
+"Багатовимірний дисперсійний/коваріаційний аналіз (MANCOVA) використовується "
+"для дослідження зв'язку між кількома залежними змінними та однією або "
+"кількома категоріальними та/або неперервними пояснювальними змінними."
 
 #: mancova/options/multivar.title
 #: mancova/ui[1][0][0].label
 msgid "Multivariate Statistics"
-msgstr "Багатовимірна статистика"
+msgstr "Багатовимірні статистики"
 
 #: mancova/results/multivar.title
 msgid "Multivariate Tests"
-msgstr "Багатовимірні тести"
+msgstr "Багатовимірні критерії"
 
 #: R/descriptives.b.R
 msgid "N"
@@ -3351,18 +3357,18 @@ msgstr "N"
 #: logRegMulti/options.menuTitle
 #: propTestN/options.menuTitle
 msgid "N Outcomes"
-msgstr "N Результати"
+msgstr "N наслідків"
 
 #: logLinear/options/pseudoR2/r2n.title
 #: logRegBin/options/pseudoR2/r2n.title
 #: logRegMulti/options/pseudoR2/r2n.title
 #: logRegOrd/options/pseudoR2/r2n.title
 msgid "Nagelkerke's R²"
-msgstr "Нагелькерке R²"
+msgstr "R² Нагелькерке"
 
 #: R/pca.b.R
 msgid "No components have an eigenvalue greater than {value}"
-msgstr "Жодні компоненти не мають власного значення, більшого за {value}"
+msgstr "Жоден компонент не має власного значення, більшого за {value}"
 
 #: ancova/options/postHocCorr/none.title
 #: anova/options/postHocCorr/none.title
@@ -3375,7 +3381,7 @@ msgid ""
 "No factors defined. Box's M test is only relevant when model contains "
 "factors."
 msgstr ""
-"Фактори не визначені. М-тесту Боксу актуален тільки тоді, коли модель "
+"Фактори не визначено. M-критерій Бокса застосовується лише тоді, коли модель "
 "містить фактори."
 
 #: contTables/ui[1][0][1][0][0].label
@@ -3388,7 +3394,7 @@ msgstr "Номінальний"
 #: anovaNP/options.menuSubgroup
 #: anovaRMNP/options.menuSubgroup
 msgid "Non-Parametric"
-msgstr "Непараметричний"
+msgstr "Непараметричні"
 
 #: ancova/options/contrasts.template/type/none.title
 #: ancova/options/emmPlotError/none.title
@@ -3406,11 +3412,11 @@ msgstr "Немає"
 
 #: R/pca.b.R
 msgid "none"
-msgstr "нi"
+msgstr "немає"
 
 #: reliability/ui[2]/revItemsSupplier.label
 msgid "Normal Scaled Items"
-msgstr "Звичайні масштабовані елементи"
+msgstr "Пункти з прямою шкалою"
 
 #: descriptives/ui[2][3][1].label
 msgid "Normality"
@@ -3424,7 +3430,7 @@ msgstr "Нормальність"
 #: ttestOneS/options/norm.title
 #: ttestPS/options/norm.title
 msgid "Normality test"
-msgstr "Тест на нормальність"
+msgstr "Критерій нормальності"
 
 #: ancova/results/assump/norm.title
 #: anova/results/assump/norm.title
@@ -3434,19 +3440,20 @@ msgstr "Тест на нормальність"
 #: ttestOneS/results/normality.title
 #: ttestPS/results/norm.title
 msgid "Normality Test (Shapiro-Wilk)"
-msgstr "Тест на нормальність (Шапіро-Вілка)"
+msgstr "Критерій нормальності (Шапіро — Вілка)"
 
 #: R/logregbin.b.R
 msgid "Not all coefficients could be estimated (likely due to singular fit)"
-msgstr "Не всі коефіцієнти можна оцінити (ймовірно, через сингулярну підгонку)"
+msgstr ""
+"Не всі коефіцієнти вдалося оцінити (імовірно, через сингулярність моделі)"
 
 #: R/descriptives.b.R
 msgid "Not all statistics support weighted data yet."
-msgstr "Не вся статистика ще підтримує зважені дані."
+msgstr "Поки що не всі статистики підтримують зважені дані."
 
 #: R/mancova.b.R
 msgid "Not available due to too large number of cases (> 5000)."
-msgstr "Не доступно через занадто велику кількість випадків (> 5000)."
+msgstr "Недоступно через надто велику кількість спостережень (> 5000)."
 
 #: R/mancova.b.R
 msgid "Not enough degrees of freedom to estimate all the model effects"
@@ -3454,11 +3461,11 @@ msgstr "Недостатньо ступенів свободи для оцінк
 
 #: pca/ui[1][0][1].label
 msgid "Number of Components"
-msgstr "Кількість компоненту"
+msgstr "Кількість компонентів"
 
 #: pca/options/nFactorMethod.title
 msgid "Number of components"
-msgstr "Кількість компоненту"
+msgstr "Кількість компонентів"
 
 #: descriptives/options/extremeN.title
 msgid "Number of extreme values"
@@ -3483,33 +3490,33 @@ msgstr ""
 #: efa/options/rotation/oblimin.title
 #: pca/options/rotation/oblimin.title
 msgid "Oblimin"
-msgstr "Облимин"
+msgstr "Облімін"
 
 #: R/pca.b.R
 msgid "oblimin"
-msgstr "облимин"
+msgstr "облімін"
 
 #: R/conttables.b.R
 #: R/logregbin.b.R
 #: propTestN/results/props.columns.content
 msgid "Observed"
-msgstr "Спостерігати"
+msgstr "Спостережувані"
 
 #: contTables/options/obs.title
 msgid "Observed counts"
-msgstr "Спостерігати підрахунки"
+msgstr "Спостережувані частоти"
 
 #: ancova/options/emmPlotData.title
 #: anova/options/emmPlotData.title
 #: anovaRM/options/emmPlotData.title
 msgid "Observed scores"
-msgstr "Спостерігати оцінки"
+msgstr "Спостережувані значення"
 
 #: logRegBin/ui[5][0][1][0].label
 #: logRegMulti/ui[4][0][1][0].label
 #: logRegOrd/ui[4][0][1][1].label
 msgid "Odds Ratio"
-msgstr "Ставлення шансів"
+msgstr "Відношення шансів"
 
 #: contTables/options/odds.title
 #: contTables/results/odds.columns.content
@@ -3521,37 +3528,37 @@ msgstr "Ставлення шансів"
 #: logRegOrd/results/models.template/coef.columns.title
 #: logRegOrd/results/models.template/thres.columns.title
 msgid "Odds ratio"
-msgstr "Ставлення шансів"
+msgstr "Відношення шансів"
 
 #: contTables/options/yaxisPc/total_pc.title
 msgid "of total"
-msgstr "з всього"
+msgstr "від загальної кількості"
 
 #: linReg/results/models.template/anova.title
 msgid "Omnibus ANOVA Test"
-msgstr "Омнібусний дисперсійний тест"
+msgstr "Омнібусний критерій ANOVA"
 
 #: logLinear/results/models.template/lrt.title
 #: logRegBin/results/models.template/lrt.title
 #: logRegMulti/results/models.template/lrt.title
 #: logRegOrd/results/models.template/lrt.title
 msgid "Omnibus Likelihood Ratio Tests"
-msgstr "Омнібусні тести коефіцієнта правдоподібності"
+msgstr "Омнібусні критерії відношення правдоподібностей"
 
 #: linReg/ui[5][0][0][0].label
 msgid "Omnibus Test"
-msgstr "Всі тести"
+msgstr "Омнібусний критерій"
 
 #: logLinear/ui[4][0][0][0].label
 #: logRegBin/ui[5][0][0][0].label
 #: logRegMulti/ui[4][0][0][0].label
 #: logRegOrd/ui[4][0][0][0].label
 msgid "Omnibus Tests"
-msgstr "Омнібусні тести"
+msgstr "Омнібусні критерії"
 
 #: R/ttestis.b.R
 msgid "One or both groups do not contain enough observations"
-msgstr "Одна або обидві групи не містять достаточного кількості наглядів"
+msgstr "Одна або обидві групи не містять достатньої кількості спостережень"
 
 #: R/ttestps.b.R
 msgid "One or both variables are not numeric"
@@ -3574,15 +3581,15 @@ msgid ""
 "One or more coefficients in model '{modelNo}' could not be estimated due to "
 "perfect collinearity."
 msgstr ""
-"Один або декілька коефіцієнтів у моделі '{modelNo}' неможливо оцінити через "
-"ідеальну колінеарність."
+"Один або кілька коефіцієнтів у моделі '{modelNo}' не вдалося оцінити через "
+"повну колінеарність."
 
 #: package/analyses/propTest2.menuSubgroup
 #: package/analyses/propTestN.menuSubgroup
 #: propTest2/options.menuSubgroup
 #: propTestN/options.menuSubgroup
 msgid "One Sample Proportion Tests"
-msgstr "Тести пропорцій одного зразка"
+msgstr "Критерії пропорцій для однієї вибірки"
 
 #: package/analyses/ttestOneS.title
 #: package/analyses/ttestOneS.menuTitle
@@ -3591,7 +3598,7 @@ msgstr "Тести пропорцій одного зразка"
 #: ttestOneS/results.title
 #: ttestOneS/results/ttest.title
 msgid "One Sample T-Test"
-msgstr "Один зразок T-Тесту"
+msgstr "t-критерій для однієї вибірки"
 
 #: package/analyses/anovaOneW.title
 #: package/analyses/anovaOneW.menuTitle
@@ -3602,27 +3609,27 @@ msgstr "Один зразок T-Тесту"
 #: anovaOneW/results.title
 #: anovaOneW/results/anova.title
 msgid "One-Way ANOVA"
-msgstr "Односторонній ANOVA"
+msgstr "Однофакторний ANOVA"
 
 #: R/anovaonew.b.R
 msgid "One-Way ANOVA (Fisher's)"
-msgstr "Односторонній ANOVA (Рибалка)"
+msgstr "Однофакторний ANOVA (Фішера)"
 
 #: package/analyses/anovaNP.title
 #: anovaNP/options.title
 #: anovaNP/ui.title
 #: anovaNP/results.title
 msgid "One-Way ANOVA (Non-parametric)"
-msgstr "Однофакторний дисперсійний аналіз (непараметричний)"
+msgstr "Однофакторний ANOVA (непараметрична)"
 
 #: R/anovaonew.b.R
 msgid "One-Way ANOVA (Welch's)"
-msgstr "Односторонній ANOVA (Велч)"
+msgstr "Однофакторний ANOVA (Велча)"
 
 #: anovaRM/ui[7].label
 #: cfa/ui[2].label
 msgid "Options"
-msgstr "Варіанти"
+msgstr "Параметри"
 
 #: contTables/ui[1][0][1][1][0].label
 msgid "Ordinal"
@@ -3635,12 +3642,12 @@ msgstr "Порядковий"
 #: logRegOrd/ui.title
 #: logRegOrd/results.title
 msgid "Ordinal Logistic Regression"
-msgstr "Звичайний логістичний регіон"
+msgstr "Порядкова логістична регресія"
 
 #: package/analyses/logRegOrd.menuTitle
 #: logRegOrd/options.menuTitle
 msgid "Ordinal Outcomes"
-msgstr "Звичайні результати"
+msgstr "Порядкові наслідки"
 
 #: descriptives/ui[2][3][2].label
 msgid "Outliers"
@@ -3671,7 +3678,7 @@ msgstr "Загальна модель"
 #: logRegMulti/options/modelTest.title
 #: logRegOrd/options/modelTest.title
 msgid "Overall model test"
-msgstr "Загальний тест моделі"
+msgstr "Загальний критерій моделі"
 
 #: linReg/ui[4][0][1][0].label
 #: linReg/results/modelFit.columns.superTitle
@@ -3680,7 +3687,7 @@ msgstr "Загальний тест моделі"
 #: logRegMulti/results/modelFit.columns.superTitle
 #: logRegOrd/results/modelFit.columns.superTitle
 msgid "Overall Model Test"
-msgstr "Загальний Модельний тест"
+msgstr "Загальний критерій моделі"
 
 #: R/ancova.b.R
 #: R/descriptives.b.R
@@ -3703,7 +3710,7 @@ msgstr "p<sub>(Бонферроні)</sub>"
 
 #: anovaNP/results/comparisonsDunn.template.columns.title
 msgid "p<sub>(unadj)</sub>"
-msgstr "p<sub>(всередині)</sub>"
+msgstr "p<sub>(нескор.)</sub>"
 
 #: R/ancova.b.R
 msgid "p<sub>bonferroni</sub>"
@@ -3724,14 +3731,14 @@ msgstr "p<sub>tukey</sub>"
 #: package/analyses/contTablesPaired.menuTitle
 #: contTablesPaired/options.menuTitle
 msgid "Paired Samples"
-msgstr "Парні зразки"
+msgstr "Парні вибірки"
 
 #: package/analyses/contTablesPaired.title
 #: contTablesPaired/options.title
 #: contTablesPaired/ui.title
 #: contTablesPaired/results.title
 msgid "Paired Samples Contingency Tables"
-msgstr "Парні зразки таблиць непередбачених ситуацій"
+msgstr "Таблиці спряженості для парних вибірок"
 
 #: package/analyses/ttestPS.title
 #: package/analyses/ttestPS.menuTitle
@@ -3740,7 +3747,7 @@ msgstr "Парні зразки таблиць непередбачених си
 #: ttestPS/results.title
 #: ttestPS/results/ttest.title
 msgid "Paired Samples T-Test"
-msgstr "Парні зразки T-Тесту"
+msgstr "t-критерій для парних вибірок"
 
 #: ttestPS/options/pairs.title
 msgid "Paired Variables"
@@ -3749,19 +3756,19 @@ msgstr "Парні змінні"
 #: anovaNP/results/comparisons.template.title
 #: anovaNP/results/comparisonsDunn.template.title
 msgid "Pairwise comparisons - $key"
-msgstr "Паралельні порівняння - $key"
+msgstr "Попарні порівняння — $key"
 
 #: anovaRMNP/options/pairs.title
 msgid "Pairwise comparisons (Durbin-Conover)"
-msgstr "Паралельні порівняння (Дурбін-Коновер)"
+msgstr "Попарні порівняння (Дарбіна — Коновера)"
 
 #: anovaRMNP/results/comp.title
 msgid "Pairwise Comparisons (Durbin-Conover)"
-msgstr "Паралельні порівняння (Дурбін-Коновер)"
+msgstr "Попарні порівняння (Дарбіна — Коновера)"
 
 #: corrPart/options/type/part.title
 msgid "Partial"
-msgstr "Частковий"
+msgstr "Часткова"
 
 #: R/corrpart.b.R
 #: package/analyses/corrPart.title
@@ -3778,9 +3785,9 @@ msgid ""
 "between two or more continuous variables while controlling for other\n"
 "variables"
 msgstr ""
-"Матриці часткової кореляції - це спосіб вивчення лінійних зв’язків\n"
-"між двома або більше безперервними змінними під час контролю за іншими\n"
-"змінними"
+"Матриці часткових кореляцій — це спосіб дослідження лінійних зв'язків\n"
+"між двома або більше неперервними змінними за контролю інших\n"
+"змінних"
 
 #: corrPart/options.description.main
 msgid ""
@@ -3803,56 +3810,57 @@ msgid ""
 "suggests the correlation co-efficient is not zero, and there is a linear\n"
 "(or more complex) relationship between the two variables."
 msgstr ""
-"Матриці часткової кореляції - це спосіб вивчення лінійних зв’язків\n"
-"між двома або більше безперервними змінними під час контролю за іншими\n"
-"змінними\n"
+"Матриці часткових кореляцій — це спосіб дослідження лінійних зв'язків\n"
+"між двома або більше неперервними змінними за контролю інших\n"
+"змінних\n"
 "\n"
-"Для кожної пари змінних значення r Пірсона вказує на міцність\n"
-"і напрямок взаємозв'язку між цими двома змінними. А\n"
-"позитивне значення вказує на позитивний зв’язок (більші значення однієї\n"
-"змінної прогнозує більш високі значення іншої змінної). Негативний\n"
-"r Пірсона вказує на негативний зв’язок (більші значення однієї\n"
-"змінної прогнозує нижчі значення іншої змінної та навпаки).\n"
-"Значення нуля вказує на відсутність співвідношення (чи є змінна високою\n"
-"або низький, нічого не говорить нам про цінність іншої\n"
+"Для кожної пари змінних значення r Пірсона вказує на силу\n"
+"та напрямок зв'язку між цими двома змінними. Додатне значення\n"
+"вказує на позитивний зв'язок (вищі значення однієї\n"
+"змінної передбачають вищі значення іншої змінної). Від'ємне\n"
+"r Пірсона вказує на негативний зв'язок (вищі значення однієї\n"
+"змінної передбачають нижчі значення іншої змінної, і навпаки).\n"
+"Нульове значення вказує на відсутність зв'язку (те, чи є змінна високою,\n"
+"чи низькою, нічого не говорить нам про значення іншої\n"
 "змінної).\n"
 "\n"
 "Більш формально можна перевірити нульову гіпотезу про те, що\n"
-"кореляція дорівнює нулю і обчислює р-значення. Якщо значення p низьке, воно\n"
-"припускає, що коефіцієнт кореляції не дорівнює нулю, і існує лінійний\n"
-"(або більш складне) співвідношення між двома змінними."
+"кореляція дорівнює нулю, і обчислити p-значення. Якщо p-значення низьке, це\n"
+"свідчить про те, що коефіцієнт кореляції не дорівнює нулю і між двома "
+"змінними існує лінійний\n"
+"(або складніший) зв'язок."
 
 #: ancova/options/effectSize/partEta.title
 #: anova/options/effectSize/partEta.title
 msgid "partial η²"
-msgstr "частковий η²"
+msgstr "часткова η²"
 
 #: anovaRM/options/effectSize/partEta.title
 msgid "Partial η²"
-msgstr "Частковий η²"
+msgstr "Часткова η²"
 
 #: linReg/results/models.template/dataSummary/mahal.columns.title
 msgid "Participants (rows) below p-threshold"
-msgstr "Учасники (рядки) нижче p-порогової шкали"
+msgstr "Учасники (рядки) нижче порогу p"
 
 #: cfa/options/pathDiagram.title
 msgid "Path diagram"
-msgstr "Діаграма шляху"
+msgstr "Діаграма шляхів"
 
 #: cfa/results/pathDiagram.title
 msgid "Path Diagram"
-msgstr "Діаграма Шляху"
+msgstr "Діаграма шляхів"
 
 #: corrMatrix/options/pearson.title
 #: corrMatrix/ui[1][0]/pearson.label
 #: corrPart/options/pearson.title
 #: corrPart/ui[1][0]/pearson.label
 msgid "Pearson"
-msgstr "Пірсон"
+msgstr "Пірсона"
 
 #: R/corrmatrix.b.R
 msgid "Pearson correlation cannot be calculated for non-numeric values"
-msgstr "Кореляцію Пірсона неможливо розрахувати для нечислових значень"
+msgstr "Кореляцію Пірсона неможливо обчислити для нечислових значень"
 
 #: R/conttables.b.R
 #: contTables/options/resP.title
@@ -3862,11 +3870,11 @@ msgstr "Залишки Пірсона"
 #: corrMatrix/results/matrix.columns.content
 #: corrPart/results/matrix.columns.content
 msgid "Pearson's r"
-msgstr "Пірсона r"
+msgstr "r Пірсона"
 
 #: R/reliability.b.R
 msgid "Pearson{}Correlation"
-msgstr "Пірсонова{}Кореляція"
+msgstr "Кореляція{}Пірсона"
 
 #: descriptives/options/freqPc.title
 msgid "Percentage of total"
@@ -3888,7 +3896,7 @@ msgstr "Відсотки в межах {var}"
 
 #: descriptives/options/pc.title
 msgid "Percentile"
-msgstr "Процетиль"
+msgstr "Процентиль"
 
 #: descriptives/options/pcValues.title
 msgid "Percentile values"
@@ -3896,7 +3904,7 @@ msgstr "Процентильні значення"
 
 #: descriptives/ui[2][0][1].label
 msgid "Percentile Values"
-msgstr "Процентильні цінності"
+msgstr "Процентильні значення"
 
 #: R/descriptives.b.R
 #: descriptives/ui[2][0][1][1]/pc.label
@@ -3905,24 +3913,25 @@ msgstr "Процентилі"
 
 #: ttestIS/options/mann.description.ui
 msgid "perform a Mann-Whitney U test."
-msgstr "виконати тест Манна-Вітні Ю."
+msgstr "виконати критерій U Манна — Вітні."
 
 #: ttestOneS/options/norm.description.ui
 msgid ""
 "perform a Shapiro-Wilk test of normality. A low p-value suggests the data is "
 "not from a normal distribution."
 msgstr ""
-"виконати тест на нормальність Шапіро-Вілка. Низьке p-значення говорить про "
-"те, що дані не з нормального розподілу."
+"виконати критерій нормальності Шапіро — Вілка. Низьке p-значення свідчить "
+"про те, що дані не мають нормального розподілу."
 
 #: ancova/options/modelTest.description.ui
 #: anova/options/modelTest.description.ui
 msgid "perform an overall model test."
-msgstr "виконати загальний тест моделі."
+msgstr "виконати загальний критерій моделі."
 
 #: anovaOneW/options/fishers.description.ui
 msgid "perform Fisher's (or what might be call 'normal') ANOVAs."
-msgstr "Виконати тест ANOVA Фішера (або те, що можна назвати \"нормальним\")."
+msgstr ""
+"виконати однофакторний ANOVA Фішера (або те, що можна назвати «звичайним»)."
 
 #: ttestIS/options/norm.description.ui
 #: ttestPS/options/norm.description.ui
@@ -3930,8 +3939,8 @@ msgid ""
 "perform Shapiro-Wilk tests of normality. A low p-value suggests the data is "
 "not from a normal distribution."
 msgstr ""
-"виконати тест Шапіро-Вілка на нормальність. Низьке значення p означає, що "
-"дані не належать до нормального розподілу."
+"виконати критерії нормальності Шапіро — Вілка. Низьке p-значення свідчить "
+"про те, що дані не мають нормального розподілу."
 
 #: ancova/options/norm.description.ui
 #: anova/options/norm.description.ui
@@ -3939,41 +3948,41 @@ msgid ""
 "perform Shapiro-Wilk tests of normality. A low p-value suggests the "
 "residuals are not normally distributed."
 msgstr ""
-"виконати тест Шапіро-Вілка на нормальність. Низьке значення p означає, що "
-"залишки розподілені ненормально."
+"виконати критерії нормальності Шапіро — Вілка. Низьке p-значення свідчить "
+"про те, що залишки не мають нормального розподілу."
 
 #: ttestIS/options/students.description.ui
 msgid "perform Student's independent samples t-tests."
-msgstr "виконати t-критерії незалежних вибірок Стьюдента."
+msgstr "виконати t-критерії Стьюдента для незалежних вибірок."
 
 #: ttestOneS/options/students.description.ui
 msgid "perform Student's one-sample t-tests."
-msgstr "виконати одновибіркові t-тести Стьюдента."
+msgstr "виконати t-критерії Стьюдента для однієї вибірки."
 
 #: ttestPS/options/students.description.ui
 msgid "perform Student's paired samples t-tests."
-msgstr "виконати t-критерії для парних вибірок Стьюдента."
+msgstr "виконати t-критерії Стьюдента для парних вибірок."
 
 #: anovaOneW/options/welchs.description.ui
 msgid "perform Welch's ANOVAs."
-msgstr "виконати дисперсійний аналіз Велча."
+msgstr "виконати однофакторний ANOVA Велча."
 
 #: ttestIS/options/welchs.description.ui
 msgid "perform Welch's tests."
-msgstr "вони виконують тести Велча."
+msgstr "виконати критерії Велча."
 
 #: ttestOneS/options/wilcoxon.description.ui
 #: ttestPS/options/wilcoxon.description.ui
 msgid "perform Wilcoxon signed rank tests."
-msgstr "виконувати знакові рангові тести Вілкоксона."
+msgstr "виконати знакові рангові критерії Вілкоксона."
 
 #: contTables/options/phiCra.title
 msgid "Phi and Cramer's V"
-msgstr "Фі та Крамер V"
+msgstr "Фі та V Крамера"
 
 #: contTables/results/nom.columns.content
 msgid "Phi-coefficient"
-msgstr "Коефіцієнт Фі"
+msgstr "Коефіцієнт фі"
 
 #: mancova/options/multivar/pillai.title
 #: mancova/results/multivar.columns.content
@@ -3986,17 +3995,18 @@ msgstr "Слід Піллаї"
 #: corrMatrix/ui[1][3].label
 #: corrMatrix/results/plot.title
 msgid "Plot"
-msgstr "Сюжет"
+msgstr "Графік"
 
 #: corrMatrix/options/plotDens.description.ui
 msgid "plot densities along the diagonal of the correlation matrix plot."
-msgstr "щільності графіка вздовж діагоналі графіка кореляційної матриці."
+msgstr ""
+"будувати графіки щільності вздовж діагоналі графіка кореляційної матриці."
 
 #: ancova/options/emmPlotData.description.ui
 #: anova/options/emmPlotData.description.ui
 #: anovaRM/options/emmPlotData.description.ui
 msgid "plot the data along with the marginal means."
-msgstr "побудувати графік даних разом із марґінальними середніми значеннями."
+msgstr "відображати дані на графіку разом із маргінальними середніми."
 
 #: anovaRMNP/options/plotType.title
 msgid "Plot Type"
@@ -4018,13 +4028,13 @@ msgstr "Графіки"
 
 #: R/descriptives.b.R
 msgid "Plots are not yet supported for weighted descriptives."
-msgstr "Діаграми ще не підтримуються для зважених описів."
+msgstr "Графіки поки що не підтримуються для зважених описових статистик."
 
 #: ancova/options/contrasts.template/type/polynomial.title
 #: anova/options/contrasts.template/type/polynomial.title
 #: anovaRM/options/contrasts.template/type/polynomial.title
 msgid "Polynomial"
-msgstr "Поліном"
+msgstr "Поліноміальний"
 
 #: R/anovarm.b.R
 msgid "Polynomials limited to degree 6"
@@ -4033,15 +4043,15 @@ msgstr "Степінь поліномів обмежено 6"
 #: R/ancova.b.R
 #: R/anovarm.b.R
 msgid "Post Hoc Comparisons - {term}"
-msgstr "Порівняння Post Hoc - {term}"
+msgstr "Post-hoc порівняння — {term}"
 
 #: R/conttables.b.R
 msgid "Post Hoc Test"
-msgstr "Пост-хок тест"
+msgstr "Post-hoc критерій"
 
 #: R/conttables.b.R
 msgid "Post Hoc Test ({title})"
-msgstr "Постфактумний тест ({title})"
+msgstr "Post-hoc критерій ({title})"
 
 #: ancova/options/postHoc.title
 #: ancova/ui[5].label
@@ -4058,49 +4068,49 @@ msgstr "Постфактумний тест ({title})"
 #: contTables/ui[1][2][0][0][0].label
 #: contTables/results/postHoc.title
 msgid "Post Hoc Tests"
-msgstr "Post Hoc тести"
+msgstr "Post-hoc критерії"
 
 #: anovaOneW/results/postHoc.template.title
 msgid "Post Hoc Tests – $key"
-msgstr "Post Hoc тести – $key"
+msgstr "Post-hoc критерії — $key"
 
 #: cfa/ui[5][0][0].label
 #: cfa/results/modelPerformance.title
 msgid "Post-Hoc Model Performance"
-msgstr "Post-Hoc Модель Продуктивності"
+msgstr "Post-hoc показники якості моделі"
 
 #: anovaOneW/ui[2][0][0][0].label
 msgid "Post-Hoc Test"
-msgstr "Post-Hoc Тест"
+msgstr "Post-hoc критерій"
 
 #: anovaOneW/options/phMethod.title
 #: anovaOneW/ui[2].label
 msgid "Post-Hoc Tests"
-msgstr "Post-Hoc Тести"
+msgstr "Post-hoc критерії"
 
 #: R/proptest2.b.R
 msgid "Posterior"
-msgstr "Постеріорний"
+msgstr "Апостеріорний"
 
 #: propTest2/options/postPlots.title
 msgid "Posterior plot"
-msgstr "Постеріорний графік"
+msgstr "Графік апостеріорного розподілу"
 
 #: propTest2/results/postPlots.title
 msgid "Posterior Plots"
-msgstr "Постеріорні графіки"
+msgstr "Графіки апостеріорного розподілу"
 
 #: R/logregbin.b.R
 msgid "Predicted"
-msgstr "Прогнозовано"
+msgstr "Прогнозовані"
 
 #: R/logregbin.b.R
 msgid "Predicted probability of … = … (vs … = …)"
-msgstr "Прогнозована ймовірність … = … (vs … = …)"
+msgstr "Прогнозована ймовірність … = … (проти … = …)"
 
 #: R/logregbin.b.R
 msgid "Predicted probability of {dep} = {level1} (vs {dep} = {level2})"
-msgstr "Прогнозована ймовірність {dep} = {level1} (vs {dep} = {level2})"
+msgstr "Прогнозована ймовірність {dep} = {level1} (проти {dep} = {level2})"
 
 #: R/linreg.b.R
 #: linReg/options/predictOV.title
@@ -4108,7 +4118,7 @@ msgstr "Прогнозована ймовірність {dep} = {level1} (vs {de
 #: logRegBin/options/predictOV.title
 #: logRegBin/results/predictOV.title
 msgid "Predicted values"
-msgstr "Прогнозоване значення"
+msgstr "Прогнозовані значення"
 
 #: logRegBin/ui[7].label
 #: logRegBin/results/models.template/pred.title
@@ -4118,7 +4128,7 @@ msgstr "Прогнозування"
 #: logRegBin/ui[7][0][1][0].label
 #: logRegBin/results/models.template/pred/measures.title
 msgid "Predictive Measures"
-msgstr "Прогнозні заходи"
+msgstr "Показники прогнозування"
 
 #: linReg/results/models.template/coef.columns.title
 #: logLinear/results/models.template/lrt.columns.title
@@ -4143,11 +4153,11 @@ msgstr "Предиктори"
 
 #: efa/options/extraction/pa.title
 msgid "Principal axis"
-msgstr "Основна ось"
+msgstr "Головна вісь"
 
 #: R/pca.b.R
 msgid "Principal axis factoring"
-msgstr "Факторинг головної осі"
+msgstr "Факторизація головних осей"
 
 #: package/analyses/pca.title
 #: package/analyses/pca.menuTitle
@@ -4157,7 +4167,7 @@ msgstr "Факторинг головної осі"
 #: pca/ui.title
 #: pca/results.title
 msgid "Principal Component Analysis"
-msgstr "Аналіз головних складових"
+msgstr "Аналіз головних компонент"
 
 #: R/proptest2.b.R
 #: propTest2/ui[2][0][0].label
@@ -4165,13 +4175,13 @@ msgstr "Аналіз головних складових"
 #: ttestOneS/ui[1][0][0]/students/bf/bfPrior.label
 #: ttestPS/ui[1][0][0]/students/bf/bfPrior.label
 msgid "Prior"
-msgstr "Попередній"
+msgstr "Апріорний"
 
 #: ttestIS/options/bfPrior.title
 #: ttestOneS/options/bfPrior.title
 #: ttestPS/options/bfPrior.title
 msgid "Prior width"
-msgstr "Попередня ширина"
+msgstr "Ширина апріорного розподілу"
 
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
@@ -4199,46 +4209,46 @@ msgstr "Пропорція"
 #: propTest2/ui.title
 #: propTest2/results.title
 msgid "Proportion Test (2 Outcomes)"
-msgstr "Тест пропорцій (2 результати)"
+msgstr "Критерій пропорцій (2 наслідки)"
 
 #: package/analyses/propTestN.title
 #: propTestN/options.title
 #: propTestN/ui.title
 #: propTestN/results.title
 msgid "Proportion Test (N Outcomes)"
-msgstr "Тест пропорцій (N результатів)"
+msgstr "Критерій пропорцій (N наслідків)"
 
 #: ancova/options/postHocES.description.ui
 #: anova/options/postHocES.description.ui
 msgid "provide a Cohen's d measure of effect size for the post-hoc tests."
-msgstr "надайте міру розміру ефекту Коена's для post-hoc тестів."
+msgstr "розраховувати міру розміру ефекту d Коена для post-hoc критеріїв."
 
 #: ttestOneS/options/ci.description.ui
 msgid ""
 "provide a confidence interval for the difference between the mean estimate "
 "and the test value."
 msgstr ""
-"забезпечити довірчий інтервал для різниці між середньою оцінкою та тестовим "
-"значенням."
+"розраховувати довірчий інтервал для різниці між оцінкою середнього та "
+"тестовим значенням."
 
 #: corrMatrix/options/plots.description.ui
 msgid "provide a correlation matrix plot."
-msgstr "надайте графік матриці кореляції."
+msgstr "будувати графік кореляційної матриці."
 
 #: corrMatrix/options/kendall.description.ui
 #: corrPart/options/kendall.description.ui
 msgid "provide a Kendall's tau-b for each combination of variables."
-msgstr "надати тау-b Кендалла для кожноїкомбінації переменных."
+msgstr "розраховувати тау-b Кендалла для кожної комбінації змінних."
 
 #: corrMatrix/options/sig.description.ui
 #: corrPart/options/sig.description.ui
 msgid "provide a p-value for each correlation co-efficient."
-msgstr "надати p-значення для кожногокоефіцієнта кореляції."
+msgstr "розраховувати p-значення для кожного коефіцієнта кореляції."
 
 #: corrMatrix/options/pearson.description.ui
 #: corrPart/options/pearson.description.ui
 msgid "provide a Pearson's r for each combination of variables."
-msgstr "надати значення r Пирсона для кожноїкомбінації змінних."
+msgstr "розраховувати r Пірсона для кожної комбінації змінних."
 
 #: ttestOneS/options/qq.description.ui
 msgid ""
@@ -4247,88 +4257,93 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the data is not "
 "from a normal distribution."
 msgstr ""
-"надати графік Q-Q решт -- графік фактичний решт по порівнянню з тем, що "
-"можна було би очікувати, якщо би дані були <i>ідеально</i> нормально "
-"розподілені. Великий відхилення від діагональної лінії припускають, що дані "
-"не мають нормального розподілу."
+"будувати Q-Q графік залишків — графік фактичних залишків порівняно з тими, "
+"які очікувалися б, якби дані мали <i>ідеально</i> нормальний розподіл. "
+"Великі відхилення від діагональної лінії свідчать про те, що дані не мають "
+"нормального розподілу."
 
 #: corrMatrix/options/spearman.description.ui
 #: corrPart/options/spearman.description.ui
 msgid "provide a Spearman's rho for each combination of variables."
-msgstr "надати ρ Спирмена для кожноїкомбінації змінних."
+msgstr "розраховувати ρ Спірмена для кожної комбінації змінних."
 
 #: ttestOneS/options/desc.description.ui
 msgid "provide a table of descriptives for each variable."
-msgstr "надати таблицю описових характеристик для кожної змінної."
+msgstr "формувати таблицю описових статистик для кожної змінної."
 
 #: ancova/options/emmTables.description.ui
 #: anova/options/emmTables.description.ui
 #: anovaRM/options/emmTables.description.ui
 msgid "provide a table of the estimated marginal means."
-msgstr "надати таблицю расчетных граничних середніх."
+msgstr "формувати таблицю оцінених маргінальних середніх."
 
 #: ttestIS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's independent samples t-tests."
-msgstr "надати коефіцієнти Байеса для t-тестів Стьюдента для незалежний вибірок."
+msgstr ""
+"розраховувати коефіцієнти Баєса для t-критеріїв Стьюдента для незалежних "
+"вибірок."
 
 #: ttestOneS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's one-sample t-tests."
-msgstr "надати коефіцієнти Байеса для одновибіркових t-критеріїв Стьюдента."
+msgstr ""
+"розраховувати коефіцієнти Баєса для t-критеріїв Стьюдента для однієї вибірки."
 
 #: ttestPS/options/bf.description.ui
 msgid "provide Bayes factors for the Student's paired samples t-tests."
-msgstr "надати коефіцієнти Байеса для t-тестів Стьюдента для парних вибірок."
+msgstr ""
+"розраховувати коефіцієнти Баєса для t-критеріїв Стьюдента для парних вибірок."
 
 #: corrMatrix/options/ci.description.ui
 msgid "provide confidence intervals for Pearson's r."
-msgstr "надати довірчі інтервали для r Пирсона."
+msgstr "розраховувати довірчі інтервали для r Пірсона."
 
 #: ttestIS/options/ciES.description.ui
 #: ttestOneS/options/ciES.description.ui
 #: ttestPS/options/ciES.description.ui
 msgid "provide confidence intervals for the effect-sizes"
-msgstr "надати довірчі інтервали для розмірів ефекту"
+msgstr "розраховувати довірчі інтервали для розмірів ефекту"
 
 #: ttestIS/options/ci.description.ui
 #: ttestPS/options/ci.description.ui
 msgid "provide confidence intervals for the mean differences."
-msgstr "надати довірчі інтервали для различий середніх."
+msgstr "розраховувати довірчі інтервали для різниць середніх."
 
 #: ancova/options/postHocEsCi.description.ui
 #: anova/options/postHocEsCi.description.ui
 msgid "provide confidence intervals for the post-hoc effect sizes."
-msgstr "представляє довірчі інтервали для розмірів апостериорного ефекту."
+msgstr ""
+"розраховувати довірчі інтервали для розмірів ефекту в post-hoc критеріях."
 
 #: corrMatrix/options/plotStats.description.ui
 msgid "provide correlation co-efficients in the correlation matrix plot."
-msgstr "представляє коефіцієнти корреляции на графіку матриці кореляції."
+msgstr "відображати коефіцієнти кореляції на графіку кореляційної матриці."
 
 #: anovaOneW/options/descPlot.description.ui
 msgid "provide descriptive plots for each group."
-msgstr "представляє описові графіки для кожної групи."
+msgstr "будувати графіки описових статистик для кожної групи."
 
 #: ttestOneS/options/plots.description.ui
 msgid "provide descriptive plots for each variable."
-msgstr "представляє описові графіки для кожної змінної."
+msgstr "будувати графіки описових статистик для кожної змінної."
 
 #: ttestPS/options/plots.description.ui
 msgid "provide descriptives for each group of measurements."
-msgstr "представляє описи для кожної групи вимірів."
+msgstr "показувати описові статистики для кожної групи вимірювань."
 
 #: anovaOneW/options/desc.description.ui
 #: ttestIS/options/desc.description.ui
 msgid "provide descriptives for each group."
-msgstr "надайте описи для кожної групи."
+msgstr "показувати описові статистики для кожної групи."
 
 #: ttestIS/options/plots.description.ui
 msgid "provide descriptives plots."
-msgstr "надайте описові сюжети."
+msgstr "будувати графіки описових статистик."
 
 #: ttestIS/options/effectSize.description.ui
 #: ttestOneS/options/effectSize.description.ui
 #: ttestPS/options/effectSize.description.ui
 msgid "provide effect-sizes (Cohen's d)."
-msgstr "представляє розміри ефекту (d Коена)."
+msgstr "розраховувати розміри ефекту (d Коена)."
 
 #: ancova/options/homo.description.ui
 #: anova/options/homo.description.ui
@@ -4337,8 +4352,8 @@ msgid ""
 "provide Levene's test for homogeneity of variances. A low p-value suggests "
 "the groups have unequal variances."
 msgstr ""
-"наведіть тест Левена на однорідність дисперсій. Низьке значення p свідчить "
-"про те, що групи мають нерівні дисперсії."
+"виконувати критерій Левена на однорідність дисперсій. Низьке p-значення "
+"свідчить про те, що групи мають нерівні дисперсії."
 
 #: anovaOneW/options/eqv.description.ui
 #: ttestIS/options/eqv.description.ui
@@ -4346,48 +4361,48 @@ msgid ""
 "provide Levene's tests for the homogeneity of variances. A low p-value "
 "suggests the groups have unequal variances."
 msgstr ""
-"наведіть тести Левена на однорідність дисперсій. Низьке p-значення свідчить "
-"про те, що групи мають нерівні дисперсії."
+"виконувати критерії Левена на однорідність дисперсій. Низьке p-значення "
+"свідчить про те, що групи мають нерівні дисперсії."
 
 #: ttestIS/options/meanDiff.description.ui
 #: ttestPS/options/meanDiff.description.ui
 msgid "provide mean differences and standard errors of the mean differences."
-msgstr "надайте середні різниці та стандартні помилки середніх різниць."
+msgstr "розраховувати різниці середніх і стандартні похибки різниць середніх."
 
 #: anovaOneW/options/phMeanDif.description.ui
 msgid "provide mean differences with the post-hoc tests."
-msgstr "наведіть середні різниці з постфактумними тестами."
+msgstr "розраховувати різниці середніх у post-hoc критеріях."
 
 #: ttestOneS/options/meanDiff.description.ui
 msgid ""
 "provide mean differences, and standard errors of the mean differences, "
 "between the mean estimate, and the test value."
 msgstr ""
-"надайте середні різниці та стандартні помилки середніх різниць між оцінкою "
-"середнього значення та тестовим значенням."
+"розраховувати різниці середніх і стандартні похибки різниць середніх між "
+"оцінкою середнього та тестовим значенням."
 
 #: ancova/options/effectSize.description.ui
 #: anova/options/effectSize.description.ui
 #: anovaRM/options/effectSize.description.ui
 msgid "provide measures of effect size; η², partial η², or ω²."
-msgstr "надайте міри величини ефекту; η², часткове η² або ω²."
+msgstr "розраховувати міри розміру ефекту: η², часткову η² або ω²."
 
 #: anovaRM/options/spherCorr.description.ui
 msgid "provide p-value corrections for sphericity."
-msgstr "забезпечити корекцію p-значення для сферичності."
+msgstr "застосовувати поправки до p-значення на сферичність."
 
 #: ancova/options/emmPlots.description.ui
 #: anova/options/emmPlots.description.ui
 #: anovaRM/options/emmPlots.description.ui
 msgid "provide plots of the estimated marginal means."
-msgstr "надайте графіки оцінених граничних середніх значень."
+msgstr "будувати графіки оцінених маргінальних середніх."
 
 #: ancova/options/postHoc.description.ui
 #: anova/options/postHoc.description.ui
 #: anovaOneW/options/phMethod.description.ui
 #: anovaRM/options/postHoc.description.ui
 msgid "provide post-hoc tests."
-msgstr "представляє апостеріорні тести."
+msgstr "виконувати post-hoc критерії."
 
 #: anovaOneW/options/qq.description.ui
 #: ttestIS/options/qq.description.ui
@@ -4398,9 +4413,9 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the data is not "
 "from a normal distribution."
 msgstr ""
-"надайте Q-Q графіки залишків – графік фактичних залишків порівняно з тим, що "
-"очікувалося б, якби дані були <i>ідеально</i> нормально розподілені. Великі "
-"відхилення від діагональної лінії свідчать про те, що дані не мають "
+"будувати Q-Q графіки залишків — графік фактичних залишків порівняно з тими, "
+"які очікувалися б, якби дані мали <i>ідеально</i> нормальний розподіл. "
+"Великі відхилення від діагональної лінії свідчать про те, що дані не мають "
 "нормального розподілу."
 
 #: ancova/options/qq.description.ui
@@ -4412,29 +4427,29 @@ msgid ""
 "distributed. Large deviations from the diagonal line suggest the residuals "
 "are not normally distributed."
 msgstr ""
-"надайте Q-Q графіки залишків – графік фактичних залишків порівняно з тим, що "
-"очікувалося б, якби дані були <i>ідеально</i> нормально розподілені. Великі "
-"відхилення від діагональної лінії свідчать про те, що залишки не розподілені "
-"нормально."
+"будувати Q-Q графіки залишків — графік фактичних залишків порівняно з тими, "
+"які очікувалися б, якби дані мали <i>ідеально</i> нормальний розподіл. "
+"Великі відхилення від діагональної лінії свідчать про те, що залишки не "
+"мають нормального розподілу."
 
 #: anovaOneW/options/phSig.description.ui
 msgid "provide significance levels for the post-hoc tests."
-msgstr "Представляє рівні значущості для апостеріорних тестів."
+msgstr "відображати рівні значущості для post-hoc критеріїв."
 
 #: anovaRM/options/spherTests.description.ui
 msgid "provide sphericity tests."
-msgstr "Представляє тести на сферичність."
+msgstr "виконувати критерії сферичності."
 
 #: anovaOneW/options/phTest.description.ui
 msgid "provide test results (t-value and degrees of freedom) for post-hoc tests."
 msgstr ""
-"Представляє результати іспитів (t-значення і ступені свободи) для "
-"апостеріорних іспитів."
+"відображати результати критеріїв (t-значення та ступені свободи) для post-"
+"hoc критеріїв."
 
 #: corrMatrix/options/n.description.ui
 #: corrPart/options/n.description.ui
 msgid "provide the number of cases."
-msgstr "Представляє кількість нагод."
+msgstr "відображати кількість спостережень."
 
 #: logLinear/options/pseudoR2.title
 #: logLinear/ui[3][0][1]/pseudoR2.label
@@ -4445,7 +4460,7 @@ msgstr "Представляє кількість нагод."
 #: logRegOrd/options/pseudoR2.title
 #: logRegOrd/ui[3][0][1]/pseudoR2.label
 msgid "Pseudo R²"
-msgstr "Псевдо R²"
+msgstr "Псевдо-R²"
 
 #: descriptives/ui[4][0][0][1]/qq.label
 msgid "Q-Q"
@@ -4462,7 +4477,7 @@ msgstr "Q-Q"
 #: ttestOneS/options/qq.title
 #: ttestPS/options/qq.title
 msgid "Q-Q Plot"
-msgstr "Q-Q Графік"
+msgstr "Q-Q графік"
 
 #: anovaOneW/results/plots.template/qq.description
 #: descriptives/options/qq.title
@@ -4471,35 +4486,35 @@ msgstr "Q-Q Графік"
 #: ttestOneS/results/qq.template.description
 #: ttestPS/results/plots.template/qq.description
 msgid "Q-Q plot"
-msgstr "Q-Q Графік"
+msgstr "Q-Q графік"
 
 #: mancova/results/assump/qqPlot.title
 msgid "Q-Q Plot Assessing Multivariate Normality"
-msgstr "Q-Q-діаграма оцінки багатовимірної нормальності"
+msgstr "Q-Q графік для оцінки багатовимірної нормальності"
 
 #: mancova/options/qqPlot.title
 msgid "Q-Q plot of multivariate normality"
-msgstr "Q-Q-графік багатовимірної нормальності"
+msgstr "Q-Q графік багатовимірної нормальності"
 
 #: linReg/options/qqPlot.title
 msgid "Q-Q plot of residuals"
-msgstr "Q-Q графік решт"
+msgstr "Q-Q графік залишків"
 
 #: descriptives/ui[4][0][0][1].label
 msgid "Q-Q Plots"
-msgstr "Q-Q Графіки"
+msgstr "Q-Q графіки"
 
 #: ttestOneS/results/qq.title
 msgid "Q-Q plots"
-msgstr "Q-Q Графіки"
+msgstr "Q-Q графіки"
 
 #: R/utilsanova.R
 msgid "quadratic"
-msgstr "квадратичній"
+msgstr "квадратичний"
 
 #: R/utilsanova.R
 msgid "quartic"
-msgstr "біквадратній"
+msgstr "біквадратний"
 
 #: R/pca.b.R
 msgid "quartimax"
@@ -4546,22 +4561,22 @@ msgstr "R²<sub>T</sub>"
 #: linReg/results/models.template/dataSummary/mahal.columns.superTitle
 #: logRegBin/results/models.template/dataSummary/cooks.columns.superTitle
 msgid "Range"
-msgstr "Діапазон"
+msgstr "Розмах"
 
 #: ttestIS/results/ttest.columns.content
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Rank biserial correlation"
-msgstr "Рангова бісерійна кореляція"
+msgstr "Рангова бісеріальна кореляція"
 
 #: logLinear/options/RR.title
 #: logLinear/results/models.template/coef.columns.title
 msgid "Rate ratio"
-msgstr "Ставлення ризиків (ОР)"
+msgstr "Відношення інтенсивностей"
 
 #: logLinear/ui[4][0][1][0].label
 msgid "Rate Ratio"
-msgstr "Ставлення ризиків (ОР)"
+msgstr "Відношення інтенсивностей"
 
 #: propTestN/ui[2]/ratio.columns.label
 msgid "Ratio"
@@ -4590,7 +4605,7 @@ msgstr "Опорний рівень (фіктивне кодування)"
 #: logRegOrd/options/refLevels.title
 #: logRegOrd/ui[2].label
 msgid "Reference Levels"
-msgstr "Опорний рівні"
+msgstr "Опорні рівні"
 
 #: package/analyses/corrMatrix.menuGroup
 #: package/analyses/corrPart.menuGroup
@@ -4636,84 +4651,84 @@ msgstr "Повторний"
 #: anovaRM/results.title
 #: anovaRMNP/options.menuTitle
 msgid "Repeated Measures ANOVA"
-msgstr "Аналіз повторних вимірів ANOVA"
+msgstr "ANOVA з повторюваними вимірюваннями"
 
 #: package/analyses/anovaRMNP.title
 #: anovaRMNP/options.title
 #: anovaRMNP/ui.title
 #: anovaRMNP/results.title
 msgid "Repeated Measures ANOVA (Non-parametric)"
-msgstr "Аналіз повторних вимірів ANOVA (Непараметричний)"
+msgstr "ANOVA з повторюваними вимірюваннями (непараметричний)"
 
 #: anovaRM/options/rmCells.title
 msgid "Repeated Measures Cells"
-msgstr "Осередки повторних вимірів"
+msgstr "Осередки повторюваних вимірювань"
 
 #: anovaRM/ui[2]/rmcModelSupplier.label
 msgid "Repeated Measures Components"
-msgstr "Компоненти повторних вимірів"
+msgstr "Компоненти повторюваних вимірювань"
 
 #: anovaRM/options/rm.title
 #: anovaRM/ui/variablesupplier/rm.label
 msgid "Repeated Measures Factors"
-msgstr "Фактори повторних вимірів"
+msgstr "Фактори повторюваних вимірювань"
 
 #: anovaOneW/options/phSig.title
 #: corrMatrix/options/sig.title
 #: corrPart/options/sig.title
 msgid "Report significance"
-msgstr "Представляти значущість"
+msgstr "Показувати значущість"
 
 #: R/linreg.b.R
 msgid "Represents grand mean"
-msgstr "Представляти поєднане середнішій"
+msgstr "Відображає загальне середнє"
 
 #: R/linreg.b.R
 msgid "Represents reference level"
-msgstr "Представляти опорний рівень"
+msgstr "Відображає опорний рівень"
 
 #: R/anovarm.b.R
 msgid "Residual"
-msgstr "Решта"
+msgstr "Залишок"
 
 #: cfa/options/resCov.title
 #: cfa/ui[1].label
 #: cfa/ui[1]/resCovSupplier[0].label
 #: cfa/results/resEst/resCov.title
 msgid "Residual Covariances"
-msgstr "Остаточних коваріацій"
+msgstr "Коваріації залишків"
 
 #: cfa/options/resCovEst.title
 msgid "Residual covariances"
-msgstr "Остаточних коваріацій"
+msgstr "Коваріації залишків"
 
 #: cfa/results/modelPerformance/modIndices/resCovMod.title
 msgid "Residual Covariances – Modification Indices"
-msgstr "Остаточних коваріацій – індекси модифікації"
+msgstr "Коваріації залишків — індекси модифікації"
 
 #: cfa/results/resEst.title
 msgid "Residual Estimates"
-msgstr "Остаточної оцінки"
+msgstr "Оцінки залишків"
 
 #: cfa/options/resInterceptEst.title
 msgid "Residual intercepts"
-msgstr "Залишкові перехоплення"
+msgstr "Вільні члени залишків"
 
 #: cfa/results/resEst/resIntercept.title
 msgid "Residual Intercepts"
-msgstr "Залишкові перехоплення"
+msgstr "Вільні члени залишків"
 
 #: linReg/options/resPlots.title
 msgid "Residual plots"
-msgstr "Графіки решт"
+msgstr "Графіки залишків"
 
 #: R/ancova.b.R
 msgid ""
 "Residual sum of squares and/or degrees of freedom are zero, indicating a "
 "perfect fit"
 msgstr ""
-"Залишкова сума квадратів і/або ступенів свободи дорівнює нулю, що вказує на "
-"ідеальну відповідність"
+"Залишкова сума квадратів і/або кількість ступенів свободи дорівнюють нулю, "
+"що вказує на ідеальну відповідність"
 
 #: R/ancova.b.R
 #: R/linreg.b.R
@@ -4728,23 +4743,23 @@ msgstr ""
 #: logRegBin/options/residsOV.title
 #: logRegBin/results/residsOV.title
 msgid "Residuals"
-msgstr "Решти"
+msgstr "Залишки"
 
 #: cfa/results/modelPerformance/corRes.title
 msgid "Residuals for Observed Correlation Matrix"
-msgstr "Залишки для спостережуваної матриці кореляції"
+msgstr "Залишки для спостережуваної кореляційної матриці"
 
 #: R/anova.b.R
 msgid "Residuals from ANOVA"
-msgstr "Решти від ANOVA"
+msgstr "Залишки ANOVA"
 
 #: cfa/options/corRes.title
 msgid "Residuals observed correlation matrix"
-msgstr "Матриця кореляції спостережуваних залишків"
+msgstr "Залишки спостережуваної кореляційної матриці"
 
 #: linReg/results/models.template/assump/resPlots.title
 msgid "Residuals Plots"
-msgstr "Графіки решт"
+msgstr "Графіки залишків"
 
 #: package/analyses/empty.title
 #: package/analyses/empty.menuTitle
@@ -4757,33 +4772,33 @@ msgstr "Результати"
 
 #: R/reliability.b.R
 msgid "reverse scaled item"
-msgstr "елемент зі зворотним масштабом"
+msgstr "пункт зі зворотною шкалою"
 
 #: reliability/options/revItems.title
 #: reliability/ui[2].label
 #: reliability/ui[2]/revItemsSupplier[0].label
 msgid "Reverse Scaled Items"
-msgstr "Зворотно масштабовані елементи"
+msgstr "Пункти зі зворотною шкалою"
 
 #: anovaRM/options/rm.default[0].label
 msgid "RM Factor 1"
-msgstr "RM Фактор 1"
+msgstr "RM-фактор 1"
 
 #: linReg/options/rmse.title
 #: linReg/results/modelFit.columns.title
 msgid "RMSE"
-msgstr "СКО"
+msgstr "RMSE"
 
 #: cfa/options/fitMeasures/rmsea.title
 #: cfa/results/modelFit/fitMeasures.columns.title
 #: pca/results/modelFit/fit.columns.title
 msgid "RMSEA"
-msgstr "СКОА"
+msgstr "RMSEA"
 
 #: cfa/results/modelFit/fitMeasures.columns.superTitle
 #: pca/results/modelFit/fit.columns.superTitle
 msgid "RMSEA 90% CI"
-msgstr "СКОА 90% ДИКИЙ"
+msgstr "90% ДІ для RMSEA"
 
 #: logRegBin/ui[7][0][2][0].label
 msgid "ROC"
@@ -4791,11 +4806,11 @@ msgstr "ROC"
 
 #: logRegBin/options/rocPlot.title
 msgid "ROC curve"
-msgstr "ROC крива"
+msgstr "ROC-крива"
 
 #: logRegBin/results/models.template/pred/rocPlot.title
 msgid "ROC Curve"
-msgstr "ROC крива"
+msgstr "ROC-крива"
 
 #: efa/options/rotation.title
 #: pca/options/rotation.title
@@ -4805,7 +4820,7 @@ msgstr "Обертання"
 #: contTables/options/pcRow.title
 #: contTablesPaired/options/pcRow.title
 msgid "Row"
-msgstr "Строка"
+msgstr "Рядок"
 
 #: descriptives/results/extremeValues.template.columns.title
 msgid "Row number"
@@ -4829,7 +4844,7 @@ msgstr "рядки"
 
 #: R/conttables.b.R
 msgid "Rows compared"
-msgstr "Порівняні рядки"
+msgstr "Порівнювані рядки"
 
 #: mancova/options/multivar/roy.title
 #: mancova/results/multivar.columns.content
@@ -4856,19 +4871,19 @@ msgstr "шкала"
 
 #: package/analyses/reliability.menuSubgroup
 msgid "Scale Analysis"
-msgstr "Масштабний аналізу"
+msgstr "Аналіз шкал"
 
 #: cfa/ui[2][1][0]/constrain_facInd.label
 msgid "Scale factor = scale first indicator"
-msgstr "Масштабний коефіцієнту = першийіндикатору масштабу"
+msgstr "Масштаб фактора = масштаб першого індикатора"
 
 #: reliability/results/scale.title
 msgid "Scale Reliability Statistics"
-msgstr "Статистики надійності ваговий"
+msgstr "Статистики надійності шкали"
 
 #: reliability/ui[1][0][0].label
 msgid "Scale Statistics"
-msgstr "Статистики масштабу"
+msgstr "Статистики шкали"
 
 #: ancova/options/postHocCorr/scheffe.title
 #: anova/options/postHocCorr/scheffe.title
@@ -4878,28 +4893,28 @@ msgstr "Шеффе"
 
 #: R/pca.b.R
 msgid "Score Component"
-msgstr "Компонент оцінки"
+msgstr "Значення компонента"
 
 #: R/pca.b.R
 msgid "Score Factor"
-msgstr "Фактор оцінки"
+msgstr "Значення фактора"
 
 #: R/pca.b.R
 msgid "Score for component"
-msgstr "Оцінка для компоненти"
+msgstr "Значення для компонента"
 
 #: R/pca.b.R
 msgid "Score for factor {i}. Estimated using the '{fsMethod}' method."
-msgstr "Оцінка фактора {i}. Оцінене з використанням методу {fsMethod}."
+msgstr "Значення фактора {i}, оцінене методом «{fsMethod}»."
 
 #: efa/options/screePlot.title
 #: pca/options/screePlot.title
 msgid "Scree plot"
-msgstr "Ділянка осипу"
+msgstr "Графік осипу"
 
 #: pca/results/eigen/screePlot.title
 msgid "Scree Plot"
-msgstr "Ділянка осипу"
+msgstr "Графік осипу"
 
 #: R/descriptives.b.R
 #: anovaOneW/results/desc.columns.title
@@ -4944,11 +4959,11 @@ msgstr "SE"
 #: ttestIS/results/ttest.columns.title
 #: ttestPS/results/ttest.columns.title
 msgid "SE difference"
-msgstr "Різниця стандартний помилок (SE)"
+msgstr "SE різниці"
 
 #: corrPart/options/type/semi.title
 msgid "Semipartial"
-msgstr "Напівчастковий"
+msgstr "Напівчасткова"
 
 #: R/corrpart.b.R
 msgid "Semipartial Correlation"
@@ -4965,31 +4980,31 @@ msgstr "Чутливість"
 #: descriptives/options/sw.title
 #: linReg/results/models.template/assump/norm.columns.content
 msgid "Shapiro-Wilk"
-msgstr "Шапиро-Уилк"
+msgstr "Шапіро — Вілка"
 
 #: mancova/results/assump/shapiro.title
 msgid "Shapiro-Wilk Multivariate Normality Test"
-msgstr "Багатомірний тесту нормальності Шапіро-Вилка"
+msgstr "Багатовимірний критерій нормальності Шапіро — Вілка"
 
 #: R/descriptives.b.R
 msgid "Shapiro-Wilk p"
-msgstr "Шапиро-Уилк p"
+msgstr "p Шапіро — Вілка"
 
 #: mancova/ui[1][1][0]/shapiro.label
 msgid "Shapiro-Wilk test"
-msgstr "Тест Шапиро-Уилка"
+msgstr "Критерій Шапіро — Вілка"
 
 #: mancova/options/shapiro.title
 msgid "Shapiro-Wilk test for multivariate normality"
-msgstr "Тест Шапіро-Вілка на багатовимірну нормальність"
+msgstr "Критерій Шапіро — Вілка на багатовимірну нормальність"
 
 #: R/descriptives.b.R
 msgid "Shapiro-Wilk W"
-msgstr "Шапиро-Уилк W"
+msgstr "W Шапіро — Вілка"
 
 #: contTables/options/bartype/dodge.title
 msgid "Side by side"
-msgstr "Бік о бік"
+msgstr "Поруч"
 
 #: ancova/options/contrasts.template/type/simple.title
 #: anova/options/contrasts.template/type/simple.title
@@ -5006,11 +5021,11 @@ msgstr "Простий (проти останнього)"
 #: efa/options/rotation/simplimax.title
 #: pca/options/rotation/simplimax.title
 msgid "Simplimax"
-msgstr "Симплимакс"
+msgstr "Сімплімакс"
 
 #: R/pca.b.R
 msgid "simplimax"
-msgstr "симплимакс"
+msgstr "сімплімакс"
 
 #: R/pca.b.R
 msgid "Simulations"
@@ -5021,16 +5036,16 @@ msgid ""
 "Singular fit encountered; one or more predictor variables are a linear "
 "combination of other predictor variables."
 msgstr ""
-"Зустрічається сингулярна відповідність; одна або декілька "
-"змінних-предикторів є лінійною комбінацією інших змінних-предикторів."
+"Виявлено сингулярність моделі: одна або кілька змінних-предикторів є "
+"лінійною комбінацією інших предикторів."
 
 #: R/anovarm.b.R
 msgid "Singularity error. Sphericity corrections are not available"
-msgstr "Помилка сингулярності. Корекції сферичності недоступні"
+msgstr "Помилка сингулярності. Поправки на сферичність недоступні"
 
 #: R/anovarm.b.R
 msgid "Singularity error. Sphericity tests are not available"
-msgstr "Помилка сингулярності. Тести на сферичність недоступні"
+msgstr "Помилка сингулярності. Критерії сферичності недоступні"
 
 #: R/descriptives.b.R
 #: descriptives/options/skew.title
@@ -5040,19 +5055,19 @@ msgstr "Асиметрія"
 #: efa/options/sortLoadings.title
 #: pca/options/sortLoadings.title
 msgid "Sort loadings by size"
-msgstr "Сортувати завантаження за розміром"
+msgstr "Сортувати навантаження за величиною"
 
 #: corrMatrix/options/spearman.title
 #: corrMatrix/ui[1][0]/spearman.label
 #: corrPart/options/spearman.title
 #: corrPart/ui[1][0]/spearman.label
 msgid "Spearman"
-msgstr "Спірмен"
+msgstr "Спірмена"
 
 #: corrMatrix/results/matrix.columns.content
 #: corrPart/results/matrix.columns.content
 msgid "Spearman's rho"
-msgstr "Спірмен ρ(rho)"
+msgstr "ρ Спірмена"
 
 #: R/pca.b.R
 msgctxt "specific factor"
@@ -5067,21 +5082,21 @@ msgstr "Специфічність"
 
 #: anovaRM/results/rmTable.columns.title
 msgid "Sphericity Correction"
-msgstr "Корекція сферичності"
+msgstr "Поправка на сферичність"
 
 #: anovaRM/options/spherCorr.title
 #: anovaRM/ui[3][1][0].label
 msgid "Sphericity corrections"
-msgstr "Корекції сферичності"
+msgstr "Поправки на сферичність"
 
 #: anovaRM/options/spherTests.title
 msgid "Sphericity tests"
-msgstr "Випробування на сферичність"
+msgstr "Критерії сферичності"
 
 #: descriptives/options/splitBy.title
 #: descriptives/ui[0][1].label
 msgid "Split by"
-msgstr "Розділити по"
+msgstr "Розділити за"
 
 #: R/mancova.b.R
 msgid "Squared Mahalanobis Distance"
@@ -5094,7 +5109,7 @@ msgstr "SRMR"
 
 #: pca/results/factorStats/factorSummary.columns.title
 msgid "SS Loadings"
-msgstr "Сума квадратичных навантажень (SS)"
+msgstr "Сума квадратів навантажень (SS)"
 
 #: contTables/options/bartype/stack.title
 #: descriptives/options/dotType/stack.title
@@ -5108,7 +5123,7 @@ msgstr "Складені"
 #: cfa/results/resEst/resIntercept.columns.title
 #: linReg/results/models.template/coef.columns.title
 msgid "Stand. Estimate"
-msgstr "Стандартна оцінка"
+msgstr "Станд. оцінка"
 
 #: R/descriptives.b.R
 #: descriptives/options/sd.title
@@ -5120,7 +5135,7 @@ msgstr "Стандартне відхилення"
 #: anova/options/emmPlotError/se.title
 #: contTables/results/gamma.columns.title
 msgid "Standard Error"
-msgstr "Стандартна помилка"
+msgstr "Стандартна похибка"
 
 #: ancova/options/emmPlotError/se.title
 #: anovaRM/options/emmPlotError/se.title
@@ -5146,7 +5161,7 @@ msgstr "Стандартизована оцінка"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Standardized Residuals"
-msgstr "Стандартизовані решти"
+msgstr "Стандартизовані залишки"
 
 #: R/conttables.b.R
 msgid "Standardized residuals"
@@ -5184,36 +5199,36 @@ msgstr "Станд. відхилення"
 
 #: R/descriptives.b.R
 msgid "Std. error kurtosis"
-msgstr "Станд. помилка ексцесу"
+msgstr "Станд. похибка ексцесу"
 
 #: R/descriptives.b.R
 msgid "Std. error mean"
-msgstr "Станд. помилка середнішій"
+msgstr "Станд. похибка середнього"
 
 #: descriptives/ui[2][2][1][0]/se.label
 msgid "Std. error of Mean"
-msgstr "Станд. помилка середнішій"
+msgstr "Станд. похибка середнього"
 
 #: R/descriptives.b.R
 msgid "Std. error skewness"
-msgstr "Станд. помилка асиметрії"
+msgstr "Станд. похибка асиметрії"
 
 #: ttestIS/options/students.title
 #: ttestOneS/ui[1][0][0]/students.label
 #: ttestPS/ui[1][0][0]/students.label
 msgid "Student's"
-msgstr "Стьюдент"
+msgstr "Стьюдента"
 
 #: ttestIS/results/ttest.columns.content
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Student's t"
-msgstr "Стьюдент t"
+msgstr "t Стьюдента"
 
 #: ttestOneS/options/students.title
 #: ttestPS/options/students.title
 msgid "Student's test"
-msgstr "Тест Стьюдента"
+msgstr "Критерій Стьюдента"
 
 #: R/descriptives.b.R
 #: R/reliability.b.R
@@ -5242,7 +5257,7 @@ msgstr "Сума балів"
 
 #: pca/results/factorStats/factorSummary.title
 msgid "Summary"
-msgstr "Резюме"
+msgstr "Зведення"
 
 #: R/ancova.b.R
 msgid "t"
@@ -5278,7 +5293,7 @@ msgstr "тен Берге"
 #: jamovi/js/logregbin.events.js:10
 #: jamovi/js/logregbin.events.js:61
 msgid "Term {0}"
-msgstr "Терм {0}"
+msgstr "Складова {0}"
 
 #: ancova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockName.label
 #: anova/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockName.label
@@ -5288,20 +5303,20 @@ msgstr "Терм {0}"
 #: logRegBin/ui[6][0]/emMeansSupplier[0]/emMeans.template/blockName.label
 #: logRegMulti/ui[5][0]/emMeansSupplier[0]/emMeans.template/blockName.label
 msgid "Term 1"
-msgstr "Терм 1"
+msgstr "Складова 1"
 
 #: cfa/ui[4][0][0][0].label
 #: cfa/results/modelFit/test.title
 msgid "Test for Exact Fit"
-msgstr "Тест на точне відповідність"
+msgstr "Критерій точної відповідності"
 
 #: anovaOneW/options/phTest.title
 msgid "Test results (t and df)"
-msgstr "Результати тесту (t і df)"
+msgstr "Результати критерію (t і df)"
 
 #: cfa/options/estTest.title
 msgid "Test statistics"
-msgstr "Статистики тесту"
+msgstr "Статистики критерію"
 
 #: ttestOneS/options/testValue.title
 msgid "Test Value"
@@ -5317,23 +5332,23 @@ msgstr "Тестове значення"
 #: ttestOneS/ui[1][0][0].label
 #: ttestPS/ui[1][0][0].label
 msgid "Tests"
-msgstr "Тести"
+msgstr "Критерії"
 
 #: anovaRM/results/assump/spherTable.title
 msgid "Tests of Sphericity"
-msgstr "Тести сферичності"
+msgstr "Критерії сферичності"
 
 #: R/descriptives.b.R
 msgid "th percentile"
-msgstr "й процентиль"
+msgstr "-й процентиль"
 
 #: package/datasets/Anderson'sIrisData.description
 msgid "The 'iris' data set from R"
-msgstr "Набір даних «ірис» з R"
+msgstr "Набір даних «iris» із R"
 
 #: R/descriptives.b.R
 msgid "The 'split by' variable '{var}' contains no data."
-msgstr "Змінна 'розділити по' '{var}' не містить даних."
+msgstr "Змінна «Розділити за» '{var}' не містить даних."
 
 #: ttestOneS/options/hypothesis.description.ui
 msgid ""
@@ -5345,13 +5360,18 @@ msgid ""
 "| > Test value | Mean > Test value | Mean <= Test value |\n"
 "| < Test value | Mean < Test value | Mean >= Test value |"
 msgstr ""
-"альтернативна і нульовий гіпотези;\n"
+"альтернативна та нульова гіпотези;\n"
 "\n"
-"|              | Alternative (Hₐ)  | Null (H₀)          |\n"
-"|--------------|-------------------|--------------------|\n"
-"| ≠ Test value | Mean ≠ Test value | Mean = Test value  |\n"
-"| > Test value | Mean > Test value | Mean <= Test value |\n"
-"| < Test value | Mean < Test value | Mean >= Test value |"
+"|                    | Альтернативна (Hₐ)         | Нульова (H₀)"
+"               |\n"
+"|--------------------|----------------------------"
+"|----------------------------|\n"
+"| ≠ Тестове значення | Середнє ≠ Тестове значення | Середнє = Тестове "
+"значення |\n"
+"| > Тестове значення | Середнє > Тестове значення | Середнє <= Тестове "
+"значення|\n"
+"| < Тестове значення | Середнє < Тестове значення | Середнє >= Тестове "
+"значення|"
 
 #: contTables/options/hypothesis.description.ui
 #: ttestIS/options/hypothesis.description.ui
@@ -5362,7 +5382,7 @@ msgstr "альтернативна гіпотеза."
 #: corrMatrix/options/hypothesis.description.ui
 #: corrPart/options/hypothesis.description.ui
 msgid "the alternative hypothesis. Allows for one-tailed tests."
-msgstr "альтернативна гіпотеза. Дозволяє проводити односторонні перевірки."
+msgstr "альтернативна гіпотеза. Дозволяє застосовувати односторонні критерії."
 
 #: package/analyses/ancova.description
 #: ancova/options.description.main
@@ -5373,11 +5393,11 @@ msgid ""
 "(or covariates). It is essentially the same analysis as ANOVA, but\n"
 "with the addition of covariates."
 msgstr ""
-"Аналіз коваріації (ANCOVA) використовується для дослідження зв'язку між "
+"Коваріаційний аналіз (ANCOVA) використовується для дослідження зв'язку між "
 "неперервною залежною змінною, однією або кількома категоріальними "
 "пояснювальними змінними та однією або кількома неперервними пояснювальними "
-"змінними (або коваріатами). Це по суті той самий аналіз, що й ANOVA, але з "
-"додаванням коваріацій."
+"змінними (або коваріатами). По суті, це той самий аналіз, що й ANOVA, але з "
+"додаванням коваріат."
 
 #: package/analyses/anova.description
 msgid ""
@@ -5408,12 +5428,11 @@ msgstr ""
 "пояснювальними змінними.\n"
 "\n"
 "ANOVA припускає, що залишки розподілені нормально, а дисперсії всіх груп "
-"рівні. Якщо хтось не бажає припускати, що дисперсії рівні, то замість цього "
-"можна використовувати тест Велча.\n"
-"(Однак тест Велча не підтримує більше одного пояснювального\n"
-"фактора). Як варіант, якщо хтось не бажає припускати, що дані розподілені "
-"нормально, можна використовувати непараметричний підхід (наприклад, "
-"Крускела-Уолліса)."
+"рівні. Якщо немає підстав припускати, що дисперсії рівні, замість цього "
+"можна застосувати критерій Велча (проте критерій Велча не підтримує більше "
+"одного пояснювального фактора). Як альтернативу, якщо немає підстав "
+"припускати, що дані мають нормальний розподіл, можна застосувати "
+"непараметричний підхід (наприклад, критерій Краскела — Волліса)."
 
 #: package/analyses/anovaOneW.description
 msgid ""
@@ -5426,11 +5445,10 @@ msgid ""
 msgstr ""
 "Дисперсійний аналіз (ANOVA) використовується для дослідження зв'язку між "
 "неперервною залежною змінною та однією або кількома категоріальними "
-"пояснювальними змінними. Цей «однофакторний ANOVA» є спрощеною версією "
-"«звичайного» ANOVA, що дозволяє використовувати лише один пояснювальний "
-"фактор, проте\n"
-"також забезпечує ANOVA Велча. ANOVA Велча має перевагу в тому, що\n"
-"він не повинен припускати, що дисперсії всіх груп рівні."
+"пояснювальними змінними. Цей «однофакторний ANOVA» є спрощеною версією «"
+"звичайного» ANOVA: він допускає лише один пояснювальний фактор, проте також "
+"пропонує ANOVA Велча. Перевага ANOVA Велча полягає в тому, що він не "
+"потребує припущення про рівність дисперсій усіх груп."
 
 #: anovaOneW/options.description.main
 msgid ""
@@ -5449,25 +5467,24 @@ msgid ""
 msgstr ""
 "Дисперсійний аналіз (ANOVA) використовується для дослідження зв'язку між "
 "неперервною залежною змінною та однією або кількома категоріальними "
-"пояснювальними змінними. Цей «однофакторний ANOVA» є спрощеною версією "
-"«звичайного» ANOVA, що дозволяє використовувати лише один пояснювальний "
-"фактор, проте\n"
-"також забезпечує ANOVA Велча. ANOVA Велча має перевагу в тому, що\n"
-"він не повинен припускати, що дисперсії всіх груп рівні.\n"
+"пояснювальними змінними. Цей «однофакторний ANOVA» є спрощеною версією «"
+"звичайного» ANOVA: він допускає лише один пояснювальний фактор, проте також "
+"пропонує ANOVA Велча. Перевага ANOVA Велча полягає в тому, що він не "
+"потребує припущення про рівність дисперсій усіх груп.\n"
 "\n"
-"Для зручності цей метод дозволяє вказувати кілька залежних\n"
-"змінних, що призводить до кількох незалежних тестів.\n"
+"Для зручності цей метод дозволяє вказати кілька залежних змінних, що дає "
+"змогу виконати кілька незалежних перевірок.\n"
 "\n"
-"Зауважте, що ANOVA Велча є такою ж процедурою, як і t-тест Велча для "
+"Зауважте, що ANOVA Велча є тією самою процедурою, що й t-критерій Велча для "
 "незалежних вибірок."
 
 #: anovaRM/options/bs.description.ui
 msgid "the between subjects factors (optional)."
-msgstr "фактори між суб'єктами (необов'язково)."
+msgstr "міжсуб'єктні фактори (необов'язково)."
 
 #: anovaRM/options/bsTerms.description.ui
 msgid "the between subjects terms of the model."
-msgstr "міжсуб'єктні умови моделі."
+msgstr "міжсуб'єктні складові моделі."
 
 #: package/analyses/propTest2.description
 #: propTest2/options.description.main
@@ -5477,10 +5494,10 @@ msgid ""
 "that the Null hypothesis is false, and that the true proportion must be some "
 "other value."
 msgstr ""
-"Біноміальний тест використовується для перевірки нульової гіпотези про те, "
-"що частка спостережень відповідає деякому очікуваному значенню. Якщо "
-"p-значення низьке, це говорить про те, що нульова гіпотеза хибна, і що "
-"справжня частка має бути якимось іншим значенням."
+"Біноміальний критерій використовується для перевірки нульової гіпотези про "
+"те, що пропорція спостережень відповідає певному очікуваному значенню. Якщо "
+"p-значення низьке, це свідчить про те, що нульова гіпотеза хибна, а справжня "
+"пропорція має інше значення."
 
 #: ancova/options/factors.description.ui
 msgid "the categorical explanatory (or independent) variables."
@@ -5491,19 +5508,19 @@ msgid ""
 "The CI of the mean assumes sample means follow a t-distribution with N - 1 "
 "degrees of freedom"
 msgstr ""
-"Довірчий інтервал (ДІ) середнього значення припускає, що вибіркові середні "
-"значення відповідають t-розподілу з N - 1 ступенями свобод"
+"Довірчий інтервал (ДІ) для середнього припускає, що вибіркові середні мають "
+"t-розподіл із N − 1 ступенями свободи"
 
 #: ttestIS/options/ciWidthES.description.ui
 #: ttestOneS/options/ciWidthES.description.ui
 #: ttestPS/options/ciWidthES.description.ui
 msgid "the confidence interval width for the effect-sizes."
-msgstr "ширина довірчого інтервалу для розмірів ефектів."
+msgstr "ширина довірчого інтервалу для розмірів ефекту."
 
 #: ancova/options/postHocEsCiWidth.description.ui
 #: anova/options/postHocEsCiWidth.description.ui
 msgid "the confidence interval width for the post-hoc effect sizes."
-msgstr "ширина довірчого інтервалу для розмірів постфактумних ефектів."
+msgstr "ширина довірчого інтервалу для розмірів ефекту в post-hoc критеріях."
 
 #: corrMatrix/options/ciWidth.description.ui
 #: ttestIS/options/ciWidth.description.ui
@@ -5526,25 +5543,27 @@ msgstr "контрасти для застосування."
 
 #: corrPart/options/controls.description.ui
 msgid "the control variables of interest."
-msgstr "контрольні змінні, що цікавлять."
+msgstr "досліджувані контрольні змінні."
 
 #: anovaRM/options/cov.description.ui
 msgid "the covariates (specifying these makes this an ANCOVA)"
-msgstr "коваріати (їх вказівка робить це ANCOVA)"
+msgstr "коваріати (їх зазначення перетворює цей аналіз на ANCOVA)"
 
 #: R/logregbin.b.R
 msgid "The cut-off value is set to {}"
-msgstr "Граничне значення встановлено на {}"
+msgstr "Порогове значення встановлено на {}"
 
 #: R/ancova.b.R
 #: R/mancova.b.R
 #: R/utilsreg.R
 msgid "The dataset contains 0 rows (after removing rows with missing values)"
-msgstr "Набір даних містить 0 рядків (після видалення рядків з відсутніми значеннями)"
+msgstr ""
+"Набір даних містить 0 рядків (після видалення рядків із пропущеними "
+"значеннями)"
 
 #: R/loglinear.b.R
 msgid "The dataset contains 0 rows (or all rows contain missing values)"
-msgstr "Набір даних містить 0 рядків (або всі рядки містять відсутні значення)"
+msgstr "Набір даних містить 0 рядків (або всі рядки містять пропущені значення)"
 
 #: R/logregbin.b.R
 msgid ""
@@ -5552,7 +5571,7 @@ msgid ""
 "regression can only be performed on dependent variables with two levels."
 msgstr ""
 "Залежна змінна '{}' має більше двох рівнів; біноміальну логістичну регресію "
-"можна виконати лише для залежних змінних з двома рівнями."
+"можна виконати лише для залежних змінних із двома рівнями."
 
 #: R/logregord.b.R
 msgid "The dependent variable '{dep}' has the following order: {orderedLevels}"
@@ -5574,46 +5593,46 @@ msgid ""
 "The dependent variable \"{dep}\" has only two levels, consider doing a "
 "binomial logistic regression."
 msgstr ""
-"Залежна змінна \"{dep}\" має лише два рівні, розглянемо біноміальну "
+"Залежна змінна \"{dep}\" має лише два рівні; варто застосувати біноміальну "
 "логістичну регресію."
 
 #: ancova/options/dep.description.ui
 msgid "the dependent variable. For ANCOVA, these will be continuous."
-msgstr "залежна змінна. Для ANCOVA вони будуть неперервними."
+msgstr "залежна змінна. Для ANCOVA вона має бути неперервною."
 
 #: anova/options/dep.description.ui
 msgid "the dependent variable. For ANOVA, these will be continuous."
-msgstr "залежна змінна. Для дисперсійного аналізу (ANOVA) вони будуть неперервними."
+msgstr "залежна змінна. Для ANOVA вона має бути неперервною."
 
 #: ttestIS/options/vars.description.ui
 msgid ""
 "the dependent variables -- a separate t-test is performed for each dependent "
 "variable specified."
 msgstr ""
-"залежні змінні -- для кожної зазначеної залежної змінної виконується окремий "
-"t-тест."
+"залежні змінні — для кожної зазначеної залежної змінної виконується окремий "
+"t-критерій."
 
 #: anovaOneW/options/deps.description.ui
 msgid "the dependent variables. For ANOVA, these will be continuous."
-msgstr "залежні змінні. Для дисперсійного аналізу (ANOVA) вони будуть неперервними."
+msgstr "залежні змінні. Для ANOVA вони мають бути неперервними."
 
 #: ancova/options/emmPlotError.description.ui
 #: anova/options/emmPlotError.description.ui
 #: anovaRM/options/emmPlotError.description.ui
 msgid "the error bars to plot on the marginal means."
-msgstr "смуги похибок для побудови графіків на граничних середніх значеннях."
+msgstr "смуги похибок для відображення на графіку маргінальних середніх."
 
 #: anovaOneW/options/group.description.ui
 msgid "the explanatory or independent variable. For ANOVA this will be categorical."
-msgstr "пояснювальна або незалежна змінна. Для ANOVA це буде категоріальною змінною."
+msgstr ""
+"пояснювальна або незалежна змінна. Для ANOVA вона має бути категоріальною."
 
 #: anova/options/factors.description.ui
 msgid ""
 "the explanatory or independent variables. For ANOVA these will be "
 "categorical."
 msgstr ""
-"пояснювальні або незалежні змінні. Для дисперсійного аналізу (ANOVA) вони "
-"будуть категоріальними."
+"пояснювальні або незалежні змінні. Для ANOVA вони мають бути категоріальними."
 
 #: package/analyses/anovaRMNP.description
 #: anovaRMNP/options.description.main
@@ -5626,13 +5645,13 @@ msgid ""
 "normality or homogeneity of variances. However, it has the limitation that "
 "it can only test a single explanatory variable at a time."
 msgstr ""
-"Тест Фрідмана використовується для дослідження зв'язку між неперервною "
+"Критерій Фрідмана використовується для дослідження зв'язку між неперервною "
 "залежною змінною та категоріальною пояснювальною змінною, де пояснювальна "
-"змінна знаходиться «в межах суб'єктів» (де кілька вимірювань проводяться від "
-"одного й того ж суб'єкта). Він аналогічний дисперсійному аналізу з "
-"повторними вимірюваннями (ANOVA), але з перевагою непараметричності та "
-"невимоги до припущень про нормальність або однорідність дисперсій. Однак він "
-"має обмеження: може перевіряти лише одну пояснювальну змінну за раз."
+"змінна є «внутрішньосуб'єктною» (кілька вимірювань отримують від одного й "
+"того самого суб'єкта). Він аналогічний ANOVA з повторюваними вимірюваннями, "
+"але має перевагу як непараметричний метод, що не потребує припущень про "
+"нормальність або однорідність дисперсій. Однак він має обмеження: може "
+"перевіряти лише одну пояснювальну змінну за раз."
 
 #: package/analyses/anovaNP.description
 #: anovaNP/options.description.main
@@ -5643,19 +5662,19 @@ msgid ""
 "having fewer assumptions. However, it has the limitation that it can only "
 "test a single explanatory variable at a time."
 msgstr ""
-"Тест Краскела-Уолліса використовується для дослідження зв'язку між "
+"Критерій Краскела — Волліса використовується для дослідження зв'язку між "
 "неперервною залежною змінною та категоріальною пояснювальною змінною. Він "
-"аналогічний дисперсійному аналізу (ANOVA), але з перевагою непараметричності "
-"та меншої кількості припущень. Однак він має обмеження, оскільки може "
-"перевіряти лише одну пояснювальну змінну за раз."
+"аналогічний ANOVA, але має перевагу як непараметричний метод із меншою "
+"кількістю припущень. Однак він має обмеження, оскільки може перевіряти лише "
+"одну пояснювальну змінну за раз."
 
 #: anovaRM/options/depLabel.description.ui
 msgid "the label to use for the dependent variable."
-msgstr "мітка, яку слід використовувати для залежної змінної."
+msgstr "позначка для залежної змінної."
 
 #: cfa/results/modelSyntax.description
 msgid "the lavaan syntax used to fit the model"
-msgstr "синтаксис lavaan, використовувати для подгонки моделі"
+msgstr "синтаксис lavaan, використаний для оцінювання моделі"
 
 #: anovaOneW/options/miss.description.ui
 #: ttestIS/options/miss.description.ui
@@ -5665,9 +5684,9 @@ msgid ""
 "values from each analysis. `Listwise` excludes a row from all analyses if "
 "one of its values is missing."
 msgstr ""
-"Метод виключення відсутніх значень. Метод «Аналіз за аналізом» виключає "
-"відсутні значення з кожного аналізу. Метод «Списковий» виключає рядок з усіх "
-"аналізів, якщо одне з його значень відсутнє."
+"метод виключення пропущених значень. Варіант «Окремо для кожного аналізу» "
+"виключає пропущені значення з кожного аналізу окремо. Варіант «За списком» "
+"виключає рядок з усіх аналізів, якщо в ньому пропущено хоча б одне значення."
 
 #: ttestOneS/options/miss.description.ui
 msgid ""
@@ -5675,44 +5694,42 @@ msgid ""
 "values from each variable. `Listwise` excludes a row from all analyses if "
 "one of its values is missing."
 msgstr ""
-"Метод виключення відсутніх значень. `Аналіз за аналізом` виключає відсутні "
-"значення з кожної змінної. `Списковий` виключає рядок з усіх аналізів, якщо "
-"одне з його значень відсутнє."
+"метод виключення пропущених значень. Варіант «Окремо для кожного аналізу» "
+"виключає пропущені значення з кожної змінної окремо. Варіант «За списком» "
+"виключає рядок з усіх аналізів, якщо в ньому пропущено хоча б одне значення."
 
 #: ancova/options/modelTerms.description.ui
 msgid "the model terms which make up the model."
-msgstr "терміни моделі, з яких складається модель."
+msgstr "складові, з яких формується модель."
 
 #: anova/options/modelTerms.description.ui
 msgid ""
 "the model terms which make up the model. By default a full factorial model "
 "is created, but here the exact terms making up the model can be adjusted."
 msgstr ""
-"члени моделі, з яких вона складається. За замовчуванням створюється повна "
-"факторіальна модель, але тут можна налаштувати точні члени, з яких "
-"складається модель."
+"складові, з яких формується модель. За замовчуванням створюється повна "
+"факторна модель, але тут можна налаштувати точний перелік її складових."
 
 #: ttestPS/options/pairs.description.ui
 msgid ""
 "the pairs of measurements -- a separate t-test is performed for each pair of "
 "measurements."
-msgstr "пари вимірювань -- для кожної пари вимірювань виконується окремий t-тест."
+msgstr ""
+"пари вимірювань — для кожної пари вимірювань виконується окремий t-критерій."
 
 #: ancova/options/postHocCorr.description.ui
 #: anova/options/postHocCorr.description.ui
 #: anovaRM/options/postHocCorr.description.ui
 msgid "the post-hoc multiple comparisons corrections to use."
-msgstr ""
-"корекції множинних порівнянь після завершення процедури, які слід "
-"використовувати."
+msgstr "post-hoc поправки на множинні порівняння, які слід застосувати."
 
 #: ttestIS/options/bfPrior.description.ui
 msgid ""
 "the prior width for the Student's t-test's Bayes factors. Requires a value "
 "between 0.01 and 2.0, default 0.707."
 msgstr ""
-"априорна ширина для байєсівських факторів t-критерію Стьюдента. Потрібне "
-"значення від 0,01 до 2,0, за замовчуванням 0,707."
+"ширина апріорного розподілу для коефіцієнтів Баєса t-критерію Стьюдента. "
+"Потрібне значення від 0,01 до 2,0, за замовчуванням 0,707."
 
 #: ttestOneS/options/bfPrior.description.ui
 #: ttestPS/options/bfPrior.description.ui
@@ -5720,8 +5737,8 @@ msgid ""
 "the prior width for the Student's t-test's Bayes factors. Requires a value "
 "between 0.5 and 2.0, default 0.707."
 msgstr ""
-"априорна ширина для байєсівських факторів t-критерію Стьюдента. Потрібне "
-"значення від 0,5 до 2,0, за замовчуванням 0,707."
+"ширина апріорного розподілу для коефіцієнтів Баєса t-критерію Стьюдента. "
+"Потрібне значення від 0,5 до 2,0, за замовчуванням 0,707."
 
 #: package/analyses/anovaRM.description
 msgid ""
@@ -5732,13 +5749,13 @@ msgid ""
 "subject). Additionally, this analysis allows the inclusion of\n"
 "covariates, allowing for repeated measures ANCOVAs as well."
 msgstr ""
-"Дисперсійний аналіз з повторними вимірюваннями використовується для "
-"дослідження зв'язку між безперервною залежною змінною та однією або кількома "
-"категоріальними пояснювальними змінними, де одна або кілька пояснювальних "
-"змінних знаходяться «в межах суб'єктів» (де кілька вимірювань проводяться "
-"від одного й того ж суб'єкта). Крім того, цей аналіз дозволяє включати "
-"коваріати, що також дозволяє використовувати ANCOVA з повторними "
-"вимірюваннями."
+"ANOVA з повторюваними вимірюваннями використовується для дослідження "
+"зв'язку\n"
+"між неперервною залежною змінною та однією або кількома категоріальними\n"
+"пояснювальними змінними, де одна або кілька пояснювальних змінних\n"
+"є «внутрішньосуб'єктними» (коли кілька вимірювань отримують від одного й "
+"того самого суб'єкта). Крім того, цей аналіз дає змогу додавати\n"
+"коваріати, що також дозволяє виконувати ANCOVA з повторюваними вимірюваннями."
 
 #: anovaRM/options.description.main
 msgid ""
@@ -5757,42 +5774,42 @@ msgid ""
 "the Friedman test. However, it has the limitation of only being able to\n"
 "test a single factor."
 msgstr ""
-"Дисперсійний аналіз з повторними вимірюваннями використовується для "
-"дослідження зв'язку\n"
-"між безперервною залежною змінною та однією або кількома категоріальними\n"
+"ANOVA з повторюваними вимірюваннями використовується для дослідження "
+"зв'язку\n"
+"між неперервною залежною змінною та однією або кількома категоріальними\n"
 "пояснювальними змінними, де одна або кілька пояснювальних змінних\n"
-"знаходяться «в межах суб'єктів» (де кілька вимірювань від одного й того ж\n"
-"суб'єкта). Крім того, цей аналіз дозволяє включати\n"
-"коваріати, що також дозволяє використовувати ANCOVA з повторними "
+"є «внутрішньосуб'єктними» (коли кілька вимірювань отримують від одного й "
+"того самого суб'єкта). Крім того, цей аналіз дає змогу додавати\n"
+"коваріати, що також дозволяє виконувати ANCOVA з повторюваними "
 "вимірюваннями.\n"
 "\n"
-"Цей аналіз вимагає, щоб дані були в «широкому форматі», де кожен\n"
-"рядок представляє суб'єкта (на відміну від довгого формату, де кожне\n"
-"вимірювання залежної змінної представлено у вигляді рядка).\n"
+"Цей аналіз потребує, щоб дані були подані в «широкому форматі», де кожен\n"
+"рядок відповідає одному суб'єкту (на відміну від довгого формату, де кожне\n"
+"вимірювання залежної змінної подано окремим рядком).\n"
 "\n"
-"Також існує непараметричний еквівалент ANOVA з повторними вимірюваннями;\n"
-"тест Фрідмана. Однак він має обмеження, оскільки може\n"
+"Існує також непараметричний аналог ANOVA з повторюваними вимірюваннями —\n"
+"критерій Фрідмана. Однак він має обмеження, оскільки може\n"
 "перевіряти лише один фактор."
 
 #: anovaRM/options/rm.description.ui
 msgid "the repeated measures design."
-msgstr "дизайн повторних вимірювань."
+msgstr "план повторних вимірювань."
 
 #: R/anovarm.b.R
 msgid ""
 "The repeated measures has only two levels. The assumption of sphericity is "
 "always met when the repeated measures has only two levels."
 msgstr ""
-"Повторний виміри мають тільки два рівня. Припущення о сферичности завжди "
-"виконується, коли котрий повторюватися виміри мають тільки два рівня."
+"Повторні вимірювання мають лише два рівні. Припущення про сферичність завжди "
+"виконується, коли повторні вимірювання мають лише два рівні."
 
 #: anovaRM/options/rmCells.description.ui
 msgid "the repeated measures measurements."
-msgstr "міри повторний вимірів."
+msgstr "значення повторних вимірювань."
 
 #: anovaRM/options/rmTerms.description.ui
 msgid "the repeated measures terms of the model."
-msgstr "члени моделі з повторними вимірюваннями."
+msgstr "складові моделі з повторними вимірюваннями."
 
 #: R/utilsreg.R
 msgid ""
@@ -5800,10 +5817,9 @@ msgid ""
 "{vars}. Defaulting to the first available level. To use a custom reference "
 "level, ensure the defined reference level is available in the data."
 msgstr ""
-"Зазначений опорний рівень не знайдено для наступних змінних: {vars}. За "
-"замовчуванням встановлено перший доступний рівень. Щоб використати власний "
-"рівень порівняння, переконайтеся, що визначений рівень порівняння доступний "
-"у даних."
+"Зазначений опорний рівень не знайдено для таких змінних: {vars}. За "
+"замовчуванням використано перший доступний рівень. Щоб застосувати власний "
+"опорний рівень, переконайтеся, що визначений опорний рівень наявний у даних."
 
 #: package/analyses/ttestIS.description
 msgid ""
@@ -5812,11 +5828,10 @@ msgid ""
 "same mean. A low p-value suggests that the null hypothesis is not true,\n"
 "and therefore the group means are different."
 msgstr ""
-"T-критерій Стьюдента для незалежних вибірок (іноді його називають "
-"t-критерієм для двох вибірок) використовується для перевірки нульової "
-"гіпотези про те, що дві групи мають однакове середнє значення. Низьке "
-"значення p свідчить про те, що нульова гіпотеза не є правильною, і тому "
-"середні значення груп різні."
+"t-критерій Стьюдента для незалежних вибірок (іноді його називають "
+"двовибірковим t-критерієм) використовується для перевірки нульової гіпотези "
+"про те, що дві групи мають однакове середнє. Низьке p-значення свідчить про "
+"те, що нульова гіпотеза хибна, а отже, середні значення груп відрізняються."
 
 #: ttestIS/options.description.main
 msgid ""
@@ -5835,21 +5850,21 @@ msgid ""
 "null hypothesis; that the distributions of each group is equal)."
 msgstr ""
 "t-критерій Стьюдента для незалежних вибірок (іноді його називають "
-"t-критерієм для двох вибірок) використовується для перевірки нульової "
-"гіпотези про те, що дві групи мають\n"
-"однакове середнє значення. Низьке значення p свідчить про те, що нульова "
-"гіпотеза не є правильною,\n"
-"і тому середні значення груп різні.\n"
+"двовибірковим t-критерієм) використовується для перевірки нульової гіпотези "
+"про те, що дві групи мають\n"
+"однакове середнє. Низьке p-значення свідчить про те, що нульова гіпотеза "
+"хибна,\n"
+"а отже, середні значення груп відрізняються.\n"
 "\n"
-"Незалежний t-критерій Стьюдента припускає, що дані з кожної групи\n"
-"належать до нормального розподілу, і що дисперсії цих груп\n"
-"рівні. Якщо хтось не бажає припускати, що групи мають рівні дисперсії,\n"
-"замість нього можна використовувати t-критерій Уелча. Якщо хтось додатково\n"
-"не бажає припускати, що дані з кожної групи належать до нормального\n"
-"розподілу, замість нього можна використовувати непараметричний U-критерій "
-"Манна-Вітні.\n"
-"(Однак зауважте, що U-критерій Манна-Вітні має дещо іншу\n"
-"нульову гіпотезу; що розподіли кожної групи рівні)."
+"t-критерій Стьюдента для незалежних вибірок припускає, що дані в кожній "
+"групі\n"
+"мають нормальний розподіл і що дисперсії цих груп\n"
+"рівні. Якщо немає підстав припускати рівність дисперсій у групах,\n"
+"замість нього можна застосувати t-критерій Велча. Якщо до того ж\n"
+"немає підстав припускати нормальність розподілу даних у кожній групі,\n"
+"можна застосувати непараметричний U-критерій Манна — Вітні\n"
+"(однак зауважте, що U-критерій Манна — Вітні перевіряє дещо іншу\n"
+"нульову гіпотезу: про однаковість розподілів у кожній групі)."
 
 #: package/analyses/ttestOneS.description
 msgid ""
@@ -5860,9 +5875,9 @@ msgid ""
 msgstr ""
 "Одновибірковий t-критерій Стьюдента використовується для перевірки нульової "
 "гіпотези про те, що\n"
-"істинне середнє значення дорівнює певному значенню (зазвичай нулю). Низьке\n"
-"значення p свідчить про те, що нульова гіпотеза хибна, і тому\n"
-"істинне середнє значення має відрізнятися від тестового значення."
+"істинне середнє дорівнює певному значенню (зазвичай нулю). Низьке\n"
+"p-значення свідчить про те, що нульова гіпотеза хибна, а отже,\n"
+"істинне середнє відрізняється від тестового значення."
 
 #: ttestOneS/options.description.main
 msgid ""
@@ -5879,16 +5894,17 @@ msgid ""
 msgstr ""
 "Одновибірковий t-критерій Стьюдента використовується для перевірки нульової "
 "гіпотези про те, що\n"
-"істинне середнє значення дорівнює певному значенню (зазвичай нулю). Низьке\n"
-"значення p свідчить про те, що нульова гіпотеза не є істинною, і тому\n"
-"істинне середнє значення має відрізнятися від тестового значення.\n"
+"істинне середнє дорівнює певному значенню (зазвичай нулю). Низьке\n"
+"p-значення свідчить про те, що нульова гіпотеза хибна, а отже,\n"
+"істинне середнє відрізняється від тестового значення.\n"
 "\n"
 "Одновибірковий t-критерій Стьюдента припускає, що дані мають нормальний\n"
-"розподіл -- у випадку, якщо хтось не бажає цього припускати, замість нього "
-"можна використовувати\n"
-"непараметричний знаковий ранг Вілкоксона (Однак,\n"
-"зауважте, що знаковий ранг Вілкоксона має дещо іншу нульову\n"
-"гіпотезу; що <i>медіана</i> дорівнює тестовому значенню)."
+"розподіл — якщо немає підстав це припускати, замість нього можна "
+"застосувати\n"
+"непараметричний знаковий ранговий критерій Вілкоксона (однак\n"
+"зауважте, що знаковий ранговий критерій Вілкоксона перевіряє дещо іншу "
+"нульову\n"
+"гіпотезу: про те, що <i>медіана</i> дорівнює тестовому значенню)."
 
 #: package/analyses/ttestPS.description
 msgid ""
@@ -5899,10 +5915,10 @@ msgid ""
 "difference between the measurement pairs is not zero."
 msgstr ""
 "t-критерій Стьюдента для парних вибірок (іноді його називають t-критерієм "
-"залежних вибірок) використовується для перевірки нульової гіпотези про те, "
-"що різниця між парами вимірювань дорівнює нулю. Низьке значення p свідчить "
-"про те, що нульова гіпотеза хибна, і що різниця між парами вимірювань не "
-"дорівнює нулю."
+"для залежних вибірок) використовується для перевірки нульової гіпотези про "
+"те, що різниця між парами вимірювань дорівнює нулю. Низьке p-значення "
+"свідчить про те, що нульова гіпотеза хибна і різниця між парами вимірювань "
+"не дорівнює нулю."
 
 #: ttestPS/options.description.main
 msgid ""
@@ -5920,19 +5936,19 @@ msgid ""
 "distribution)."
 msgstr ""
 "t-критерій Стьюдента для парних вибірок (іноді його називають t-критерієм "
-"залежних вибірок) використовується для перевірки нульової гіпотези про те, "
-"що різниця між парами вимірювань дорівнює нулю. Низьке значення p свідчить "
-"про те, що нульова гіпотеза не є правильною, і що різниця між парами "
-"вимірювань не дорівнює нулю.\n"
+"для залежних вибірок) використовується для перевірки нульової гіпотези про "
+"те, що різниця між парами вимірювань дорівнює нулю. Низьке p-значення "
+"свідчить про те, що нульова гіпотеза хибна і різниця між парами вимірювань "
+"не дорівнює нулю.\n"
 "\n"
-"t-критерій Стьюдента для парних вибірок припускає, що парні різниці "
-"відповідають\n"
-"нормальному розподілу -- у випадку, якщо хтось не бажає цього припускати,\n"
-"замість нього можна використовувати непараметричний знаковий ранг "
-"Вілкоксона.\n"
-"(Однак зауважте, що знаковий ранг Вілкоксона має дещо іншу нульову гіпотезу; "
-"дві групи вимірювань відповідають одному й тому ж\n"
-"розподілу)."
+"t-критерій Стьюдента для парних вибірок припускає, що різниці між парами "
+"мають\n"
+"нормальний розподіл — якщо немає підстав це припускати,\n"
+"замість нього можна застосувати непараметричний знаковий ранговий критерій "
+"Вілкоксона\n"
+"(однак зауважте, що знаковий ранговий критерій Вілкоксона перевіряє дещо "
+"іншу нульову гіпотезу: про те, що дві групи вимірювань мають однаковий\n"
+"розподіл)."
 
 #: ancova/options/emMeans.description.ui
 #: anova/options/emMeans.description.ui
@@ -5941,12 +5957,12 @@ msgid ""
 "the terms to provide estimated marginal means for. Here you can specify "
 "multiple terms."
 msgstr ""
-"терміни, для яких слід отримати оцінені граничні середні значення. Тут ви "
-"можете вказати кілька термінів."
+"складові моделі, для яких потрібно обчислити оцінені маргінальні середні. "
+"Тут можна вказати кілька складових."
 
 #: ttestOneS/options/testValue.description.ui
 msgid "the test value to test against (typically zero)."
-msgstr "тестове значення для перевірки (зазвичай нуль)."
+msgstr "тестове значення для порівняння (зазвичай нуль)."
 
 #: corrPart/options/type.description.ui
 msgid "the type of correlation to calculate"
@@ -5955,11 +5971,11 @@ msgstr "тип кореляції для обчислення"
 #: ancova/options/ss.description.ui
 #: anova/options/ss.description.ui
 msgid "the type of sums of squares to use; Type 1, 2, or 3."
-msgstr "тип суми квадратів для використання; Тип 1, 2 або 3."
+msgstr "тип сум квадратів: тип 1, 2 або 3."
 
 #: anovaRM/options/ss.description.ui
 msgid "the type of sums of squares to use; Type 2, or 3."
-msgstr "тип суми квадратів для використання; Тип 2 або 3."
+msgstr "тип сум квадратів: тип 2 або 3."
 
 #: ancova/results/model.description
 #: anova/results/model.description
@@ -5971,8 +5987,8 @@ msgid ""
 "The variable {var} cannot be treated as numeric. Plots that expect numeric "
 "data will not be created for this variable."
 msgstr ""
-"Змінну {var} не можна розглядати як числову. Для цієї змінної не будуть "
-"створені графіки, які очікують числові дані."
+"Змінну {var} неможливо обробити як числову. Графіки, що потребують числових "
+"даних, для цієї змінної не будуватимуться."
 
 #: ttestIS/options/group.description.ui
 msgid "the variable specifying the groups; must have 2 levels."
@@ -5983,21 +5999,21 @@ msgid ""
 "The variables {vars} cannot be treated as numeric. Plots that expect numeric "
 "data will not be created for these variables."
 msgstr ""
-"Змінні {vars} не можна розглядати як числові. Для цих змінних не будуть "
-"створені графіки, які очікують числові дані."
+"Змінні {vars} неможливо обробити як числові. Графіки, що потребують числових "
+"даних, для цих змінних не будуватимуться."
 
 #: ttestOneS/options/vars.description.ui
 msgid ""
 "the variables of interest -- a separate t-test is performed for each "
 "variable specified."
 msgstr ""
-"змінні, що цікавлять -- для кожної зазначеної змінної виконується окремий "
-"t-тест."
+"досліджувані змінні — для кожної вказаної змінної виконується окремий t-"
+"критерій."
 
 #: corrMatrix/options/vars.description.ui
 #: corrPart/options/vars.description.ui
 msgid "the variables of interest."
-msgstr "змінні, що цікавлять."
+msgstr "досліджувані змінні."
 
 #: ancova/options/ciWidthEmm.description.ui
 #: anova/options/ciWidthEmm.description.ui
@@ -6014,10 +6030,10 @@ msgid ""
 "suggests that the Null hypothesis is false, and that the true proportions "
 "are different to those tested."
 msgstr ""
-"Тест на відповідність χ² (не плутати з тестом на незалежність χ²) перевіряє "
-"нульову гіпотезу про те, що пропорції спостережень відповідають деяким "
-"очікуваним пропорціям. Якщо p-значення низьке, це свідчить про те, що "
-"нульова гіпотеза хибна, і справжні пропорції відрізняються від перевірених."
+"χ²-критерій згоди (не плутати з χ²-критерієм незалежності) перевіряє нульову "
+"гіпотезу про те, що пропорції спостережень відповідають певним очікуваним "
+"пропорціям. Якщо p-значення низьке, це свідчить про те, що нульова гіпотеза "
+"хибна, а справжні пропорції відрізняються від перевірюваних."
 
 #: package/analyses/contTables.description
 #: contTables/options.description.main
@@ -6027,10 +6043,10 @@ msgid ""
 "associated. If the p-value is low, it suggests the variables are not "
 "independent, and that there is a relationship between the two variables."
 msgstr ""
-"χ²-тест асоціації (не плутати з χ²-тестом наближеності) використовується для "
-"перевірки того, чи є дві категоріальні змінні незалежними чи асоційованими. "
-"Якщо p-значення низьке, це свідчить про те, що змінні не є незалежними, і що "
-"між ними існує зв'язок."
+"χ²-критерій асоціації (не плутати з χ²-критерієм згоди) використовується для "
+"перевірки того, чи є дві категоріальні змінні незалежними або пов'язаними. "
+"Якщо p-значення низьке, це свідчить про те, що змінні не є незалежними і між "
+"ними існує зв'язок."
 
 #: R/ancova.b.R
 #: R/anovaonew.b.R
@@ -6041,11 +6057,11 @@ msgstr ""
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Theoretical Quantiles"
-msgstr "Теоретичні квантили"
+msgstr "Теоретичні квантилі"
 
 #: R/linreg.b.R
 msgid "There were no Mahalanobis distances with a threshold below p < {p}."
-msgstr "Не було виявлено відстаней Махаланобіса з порогом нижче p < {p}."
+msgstr "Не виявлено відстаней Махаланобіса з порогом нижче p < {p}."
 
 #: package.description
 msgid ""
@@ -6053,10 +6069,9 @@ msgid ""
 "common analyses (such as t-tests, ANOVAs, regression, correlation matrices, "
 "proportion tests, contingency tables, factor analysis, etc)."
 msgstr ""
-"Цей модуль представляє аналізи, що входять до складу jamovi. Він містить "
-"багато поширених аналізів (таких як t-тести, дисперсійні аналізи, регресія, "
-"кореляційні матриці, тести пропорцій, таблиці спряженості, факторний аналіз "
-"тощо)."
+"Цей модуль містить аналізи, що входять до базового складу jamovi (такі як t-"
+"критерії, дисперсійний аналіз, регресія, кореляційні матриці, критерії "
+"пропорцій, таблиці спряженості, факторний аналіз тощо)."
 
 #: logRegOrd/results/models.template/thres.columns.title
 msgid "Threshold"
@@ -6068,7 +6083,7 @@ msgstr "Пороги"
 
 #: efa/options/factorScoreMethod/Thurstone.title
 msgid "Thurstone"
-msgstr "Терстон"
+msgstr "Терстона"
 
 #: logRegBin/options/pseudoR2/r2t.title
 msgid "Tjur's R²"
@@ -6088,7 +6103,7 @@ msgstr "Толерантність"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Too few observations (N < 3) to compute statistic"
-msgstr "Замало наглядів (N < 3) для розрахунку статистики"
+msgstr "Замало спостережень (N < 3) для обчислення статистики"
 
 #: R/mancova.b.R
 msgid ""
@@ -6096,28 +6111,28 @@ msgid ""
 "least as many observations as there are dependent variables."
 msgstr ""
 "Замало спостережень для обчислення статистики. Кожна (під)група повинна мати "
-"щонайменше стільки ж спостережень, скільки залежних змінних."
+"щонайменше стільки ж спостережень, скільки є залежних змінних."
 
 #: R/anovaonew.b.R
 msgid "Too few samples to compute statistic (N < {n})"
-msgstr "Замало вибірок для обчислення статистики (N < {n})"
+msgstr "Замало спостережень для обчислення статистики (N < {n})"
 
 #: R/ttestis.b.R
 msgid "Too few samples to compute statistic (N < 3)"
-msgstr "Замало вибірок для розрахунку статистики (N < 3)"
+msgstr "Замало спостережень для обчислення статистики (N < 3)"
 
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "Too many observations (N > 5000) to compute statistic"
-msgstr "Забагато наглядів (N > 5000) для розрахунку статистики"
+msgstr "Забагато спостережень (N > 5000) для обчислення статистики"
 
 #: R/anovaonew.b.R
 msgid "Too many samples to compute statistic (N > {n})"
-msgstr "Забагато вибірок для обчислення статистики (N > {n})"
+msgstr "Забагато спостережень для обчислення статистики (N > {n})"
 
 #: R/ttestis.b.R
 msgid "Too many samples to compute statistic (N > 5000)"
-msgstr "Забагато вибірок для розрахунку статистики (N > 5000)"
+msgstr "Забагато спостережень для обчислення статистики (N > 5000)"
 
 #: package/datasets/ToothGrowth.name
 msgid "Tooth Growth"
@@ -6129,7 +6144,7 @@ msgstr "Ріст зубів"
 #: contTables/options/pcTot.title
 #: propTest2/results/table.columns.title
 msgid "Total"
-msgstr "Всього"
+msgstr "Усього"
 
 #: descriptives/options/freqTotal.title
 msgid "Total row"
@@ -6139,19 +6154,19 @@ msgstr "Підсумковий рядок"
 #: anova/options/postHocCorr/tukey.title
 #: anovaRM/options/postHocCorr/tukey.title
 msgid "Tukey"
-msgstr "Тьюки"
+msgstr "Тьюкі"
 
 #: anovaOneW/ui[2][0][0][0]/phMethod_tukey.label
 msgid "Tukey (equal variances)"
-msgstr "Тьюки (рівні дисперсії)"
+msgstr "Тьюкі (рівні дисперсії)"
 
 #: R/anovaonew.b.R
 msgid "Tukey Post-Hoc Test – {dep}"
-msgstr "Апостеріорний тіст Тьюки – {dep}"
+msgstr "Post-hoc критерій Тьюкі — {dep}"
 
 #: R/anovarm.b.R
 msgid "Type {ssType} Sums of Squares"
-msgstr "Тип {ssType} сум квадратів"
+msgstr "Суми квадратів типу {ssType}"
 
 #: ancova/options/ss/1.title
 #: anova/options/ss/1.title
@@ -6172,11 +6187,11 @@ msgstr "Тип 3"
 
 #: R/linreg.b.R
 msgid "Type 3 sum of squares"
-msgstr "Тип 3 суми квадратів"
+msgstr "Сума квадратів типу 3"
 
 #: R/descriptives.b.R
 msgid "Unable to split by a continuous variable"
-msgstr "Неможливо розділити безперервної змінної"
+msgstr "Неможливо розділити за неперервною змінною"
 
 #: pca/results/loadings.columns.title
 msgid "Uniqueness"
@@ -6184,7 +6199,7 @@ msgstr "Унікальність"
 
 #: mancova/results/univar.title
 msgid "Univariate Tests"
-msgstr "Одновимірні тести"
+msgstr "Одновимірні критерії"
 
 #: R/conttables.b.R
 #: contTables/options/resU.title
@@ -6216,11 +6231,11 @@ msgstr "Нестандартизовані залишки"
 #: ttestOneS/results/ttest.columns.title
 #: ttestPS/results/ttest.columns.title
 msgid "Upper"
-msgstr "Верхній"
+msgstr "Верхня"
 
 #: R/descriptives.b.R
 msgid "upper bound"
-msgstr "верхня кордон"
+msgstr "верхня межа"
 
 #: R/anovarmnp.b.R
 #: contTables/results/chiSq.columns.title
@@ -6237,11 +6252,11 @@ msgstr "значення"
 
 #: descriptives/ui[2][3][2][0]/extreme/extremeN.suffix
 msgid "values"
-msgstr "значення"
+msgstr "значень"
 
 #: propTest2/options/areCounts.title
 msgid "Values are counts"
-msgstr "Значення і лічильники"
+msgstr "Значення є частотами"
 
 #: linReg/ui[2]/refLevels.columns.label
 #: logLinear/ui[2]/refLevels.columns.label
@@ -6259,7 +6274,7 @@ msgstr "Змінна '{var}' не містить даних"
 #: R/ttestis.b.R
 #: R/ttestones.b.R
 msgid "Variable contains infinite values"
-msgstr "Змінна містить нескінченну кількість значень"
+msgstr "Змінна містить нескінченні значення"
 
 #: R/ttestones.b.R
 msgid "Variable does not contain enough observations"
@@ -6268,7 +6283,7 @@ msgstr "Змінна не містить достатньої кількості
 #: R/ttestis.b.R
 #: R/ttestones.b.R
 msgid "Variable is not numeric"
-msgstr "Змінна не числова"
+msgstr "Змінна не є числовою"
 
 #: corrMatrix/options/vars.title
 #: corrPart/options/vars.title
@@ -6283,7 +6298,7 @@ msgstr "Змінні"
 
 #: descriptives/options/desc/columns.title
 msgid "Variables across columns"
-msgstr "Змінні біля шпальт"
+msgstr "Змінні у стовпцях"
 
 #: descriptives/options/desc/rows.title
 msgid "Variables across rows"
@@ -6291,7 +6306,7 @@ msgstr "Змінні у рядках"
 
 #: R/conttables.b.R
 msgid "Variables must have at least two levels"
-msgstr "Змінні повинні мати як мінімум два рівня"
+msgstr "Змінні повинні мати щонайменше два рівні"
 
 #: R/descriptives.b.R
 #: descriptives/options/variance.title
@@ -6306,7 +6321,9 @@ msgstr "Дисперсії"
 msgid ""
 "variation from the control variables is only removed from the variables in "
 "the columns"
-msgstr "варіація від контрольних змінних видаляється лише зі змінних у стовпцях"
+msgstr ""
+"варіація, зумовлена контрольними змінними, усувається лише зі змінних у "
+"стовпцях"
 
 #: efa/options/rotation/varimax.title
 #: pca/options/rotation/varimax.title
@@ -6337,13 +6354,13 @@ msgid ""
 "weigh each cell equally. (Cells are weighed according to the cell frequency "
 "by default.)"
 msgstr ""
-"зважте кожну клітинку однаково. (За замовчуванням клітинки зважуються "
-"відповідно до частоти клітинок.)"
+"зважувати кожен осередок однаково (за замовчуванням осередки зважуються "
+"відповідно до частоти в осередку)."
 
 #: weights/options/weights.title
 #: weights/ui[0][0].label
 msgid "Weight Variable"
-msgstr "Змінна ваги"
+msgstr "Вагова змінна"
 
 #: R/linreg.b.R
 msgid "Weighted by '{varName}'"
@@ -6370,26 +6387,26 @@ msgstr "Ваги містять від'ємні значення. Від'ємн�
 #: anovaOneW/results/anova.columns.content
 #: ttestIS/options/welchs.title
 msgid "Welch's"
-msgstr "Уелч"
+msgstr "Велча"
 
 #: ttestIS/results/ttest.columns.content
 msgid "Welch's t"
-msgstr "Уелч t"
+msgstr "t Велча"
 
 #: ttestOneS/ui[1][0][0]/wilcoxon.label
 #: ttestPS/ui[1][0][0]/wilcoxon.label
 msgid "Wilcoxon rank"
-msgstr "ранг Вілкоксона"
+msgstr "Ранговий критерій Вілкоксона"
 
 #: ttestOneS/options/wilcoxon.title
 #: ttestPS/options/wilcoxon.title
 msgid "Wilcoxon signed rank test"
-msgstr "Тест на ранг із підписом Вілкоксона"
+msgstr "Знаковий ранговий критерій Вілкоксона"
 
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Wilcoxon W"
-msgstr "Вілкоксон W"
+msgstr "W Вілкоксона"
 
 #: mancova/options/multivar/wilks.title
 #: mancova/results/multivar.columns.content
@@ -6406,7 +6423,7 @@ msgstr "у рядках"
 
 #: anovaRM/results/rmTable.title
 msgid "Within Subjects Effects"
-msgstr "Впливи всередині суб'єктів"
+msgstr "Внутрішньосуб'єктні ефекти"
 
 #: contTables/ui[1][3][0][1][1].label
 msgid "X-Axis"
@@ -6414,7 +6431,7 @@ msgstr "Вісь X"
 
 #: contTables/options/xaxis.title
 msgid "X-axis"
-msgstr "X-ось"
+msgstr "Вісь X"
 
 #: contTables/ui[1][3][0][1][0].label
 msgid "Y-Axis"
@@ -6422,19 +6439,19 @@ msgstr "Вісь Y"
 
 #: contTables/options/yaxis.title
 msgid "Y-axis"
-msgstr "Y-ось"
+msgstr "Вісь Y"
 
 #: contTables/results/chiSq.columns.content
 msgid "z test difference in 2 proportions"
-msgstr "z-тесту різниця у 2 пропорціях"
+msgstr "z-критерій різниці двох пропорцій"
 
 #: contTables/options/zProp.title
 msgid "z test for difference in 2 proportions"
-msgstr "z-тесту на різницю у 2 пропорціях"
+msgstr "z-критерій для різниці двох пропорцій"
 
 #: R/conttables.b.R
 msgid "z test only available for 2x2 tables"
-msgstr "z-тесту доступний тільки для таблиць 2x2"
+msgstr "z-критерій доступний лише для таблиць 2×2"
 
 #: linReg/results/modelComp.columns.title
 msgid "ΔR²"
@@ -6473,29 +6490,29 @@ msgstr "η²p"
 #: contTablesPaired/options/chiSqCorr.title
 #: contTablesPaired/results/test.columns.content
 msgid "χ² continuity correction"
-msgstr "χ² корекція безперервності"
+msgstr "χ² із поправкою на неперервність"
 
 #: propTestN/results/tests.title
 msgid "χ² Goodness of Fit"
-msgstr "Критерій відповідності χ²"
+msgstr "χ²-критерій згоди"
 
 #: package/analyses/propTestN.menuSubtitle
 #: propTestN/options.menuSubtitle
 msgid "χ² Goodness of fit"
-msgstr "Критерій відповідності χ²"
+msgstr "χ²-критерій згоди"
 
 #: cfa/options/modelTest.title
 msgid "χ² test"
-msgstr "χ² тесту"
+msgstr "χ²-критерій"
 
 #: package/analyses/contTables.menuSubtitle
 #: contTables/options.menuSubtitle
 msgid "χ² test of association"
-msgstr "χ² тесту асоціації"
+msgstr "χ²-критерій асоціації"
 
 #: contTables/results/chiSq.title
 msgid "χ² Tests"
-msgstr "Тест χ²"
+msgstr "χ²-критерії"
 
 #: ancova/options/effectSize/omega.title
 #: ancova/results/main.columns.title
