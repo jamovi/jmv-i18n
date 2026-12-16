@@ -7,8 +7,8 @@ msgstr ""
 "PO-Revision-Date: 2026-12-16 06:52+0000\n"
 "Language: pt_BR\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"Last-Translator: Jonathon Love <jonathon-"
-"love@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: ALANA NUNENMACKER "
+"<anunenmacker@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "jamovi/jmv-i18n/pt_BR/>\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
@@ -34,12 +34,12 @@ msgid ""
 "'{method}' extraction method was used in combination with a '{rotation}' "
 "rotation"
 msgstr ""
-"'{método}' método de extração foi usado em combinação com uma '{rotação}' "
+"'{method}' método de extração foi usado em combinação com uma '{rotation}' "
 "rotação"
 
 #: R/pca.b.R
 msgid "'{rotation}' rotation was used"
-msgstr "'{rotação}' rotação foi usada"
+msgstr "'{rotation}' rotação foi usada"
 
 #: R/descriptives.b.R
 #: R/linreg.b.R
@@ -60,15 +60,15 @@ msgstr "{} - Rho de Spearman"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Lower"
-msgstr "{ciLargura}% CI Mais baixo"
+msgstr "{ciWidth}% IC Mais baixo"
 
 #: R/descriptives.b.R
 msgid "{ciWidth}% CI mean {title}"
-msgstr "{ciLargura}% CI significa {título}"
+msgstr "{ciWidth}% IC significa {title}"
 
 #: R/corrmatrix.b.R
 msgid "{ciWidth}% CI Upper"
-msgstr "{ciLargura}% CI Superior"
+msgstr "{ciWidth}% IC Superior"
 
 #: R/ancova.b.R
 #: R/anovarm.b.R
@@ -84,11 +84,11 @@ msgstr "{ciLargura}% CI Superior"
 #: R/ttestones.b.R
 #: R/ttestps.b.R
 msgid "{ciWidth}% Confidence Interval"
-msgstr "{ciLargura}% Intervalo de Confiança"
+msgstr "{ciWidth}% Intervalo de Confiança"
 
 #: R/conttables.b.R
 msgid "{ciWidth}% Confidence Intervals"
-msgstr "{ciLargura}% Intervalos de Confiança"
+msgstr "{ciWidth}% Intervalos de Confiança"
 
 #: R/utils.R
 msgid "{item1} and {item2}"
@@ -100,27 +100,27 @@ msgstr "{list}, {nextItem}"
 
 #: R/utils.R
 msgid "{list}, and {lastItem}"
-msgstr "{lista}, and {ultimoitem}"
+msgstr "{list}, and {lastItem}"
 
 #: R/ttestps.b.R
 msgid "{n} pair(s) of values were tied"
-msgstr "{n} par(s) de valores estavam empatados"
+msgstr "{n} par(es) de valores estavam empatados"
 
 #: R/reliability.b.R
 msgid "{type} score based on the variables {vars}"
-msgstr "{tipo} pontuação baseada nas variáveis {variaveis}"
+msgstr "{type} pontuação baseada nas variáveis {vars}"
 
 #: R/reliability.b.R
 msgid "{varName} (reversed)"
-msgstr "{nomedavariavel} (invertido)"
+msgstr "{varName} (invertido)"
 
 #: R/logregbin.b.R
 msgid "{varType} of binomial logistic regression model{modelNo}"
-msgstr "{tipodevariavel} modelo de regressão de logística binominal {modelo não}"
+msgstr "{varType} modelo de regressão de logística binominal{modelNo}"
 
 #: R/linreg.b.R
 msgid "{varType} of linear regression model{modelNo}"
-msgstr "{tipodevariavel} modelo de regressão linear{modelonão}"
+msgstr "{varType} modelo de regressão linear{modelNo}"
 
 #: R/corrmatrix.b.R
 #: R/corrpart.b.R
@@ -167,26 +167,26 @@ msgstr "% Correta"
 
 #: R/descriptives.b.R
 msgid "% of Total"
-msgstr "% do Total"
+msgstr "% de Total"
 
 #: R/conttables.b.R
 msgid "% of total"
-msgstr "% do total"
+msgstr "% de total"
 
 #: pca/results/factorStats/factorSummary.columns.title
 #: pca/results/eigen/initEigen.columns.title
 msgid "% of Variance"
-msgstr "% da Variância"
+msgstr "% de Variação"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within column"
-msgstr "% dentro da coluna"
+msgstr "% na coluna"
 
 #: R/conttables.b.R
 #: R/conttablespaired.b.R
 msgid "% within row"
-msgstr "% na mesma linha"
+msgstr "% na linha"
 
 #: ancova/results/main.title
 msgid "`ANCOVA - ${dep}`"
@@ -289,7 +289,7 @@ msgstr "um parâmetro"
 
 #: anovaOneW/results/postHoc.template.description
 msgid "a post-hoc table"
-msgstr "uma tabela pós-hoc"
+msgstr "uma tabela de comparações post-hoc"
 
 #: contTablesPaired/results/freqs.description
 msgid "a proportions table"
@@ -408,7 +408,7 @@ msgstr "uma tabela contendo os resultados do teste-t"
 
 #: ancova/results/main.description
 msgid "a table of ANCOVA results"
-msgstr "uma tabela de resultados de ANCOVA"
+msgstr "uma tabela de resultados ANCOVA"
 
 #: anova/results/main.description
 #: linReg/results/models.template/anova.description
@@ -455,7 +455,7 @@ msgstr "uma tabela de testes de normalidade"
 
 #: contTables/results/postHoc.description
 msgid "a table of post-hoc residuals"
-msgstr "uma tabela de residuais pós-hoc"
+msgstr "uma tabela de residuais post-hoc"
 
 #: logRegBin/results/models.template/pred/class.description
 msgid "a table of predicted classifications"
@@ -591,7 +591,7 @@ msgstr "R² Ajustado"
 #: logRegOrd/options/aic.title
 #: logRegOrd/results/modelFit.columns.title
 msgid "AIC"
-msgstr "AIC"
+msgstr "CIA"
 
 #: R/ttestis.b.R
 #: R/ttestones.b.R
@@ -699,7 +699,7 @@ msgstr "Anderson & Rubin"
 
 #: package/datasets/Anderson'sIrisData.name
 msgid "Anderson's Iris Data"
-msgstr "Dados da Íris do Anderson"
+msgstr "Dados de Anderson Iris"
 
 #: R/anova.b.R
 #: package/analyses/anovaOneW.menuGroup
@@ -848,7 +848,7 @@ msgstr "Fator de Bayes"
 #: ttestOneS/results/ttest.columns.content
 #: ttestPS/results/ttest.columns.content
 msgid "Bayes factor₁₀"
-msgstr "Fator₁₀ de Bayes"
+msgstr "Fator de Bayes₁₀"
 
 #: propTest2/ui[2].label
 msgid "Bayesian Statistics"
@@ -1285,7 +1285,7 @@ msgstr "Variáveis controle"
 
 #: R/corrpart.b.R
 msgid "controlling for {items}"
-msgstr "controlando por {itens}"
+msgstr "controlando por {items}"
 
 #: linReg/results/models.template/dataSummary/cooks.title
 #: linReg/results/cooksOV.title
@@ -1836,7 +1836,7 @@ msgstr "arraste as variáveis aqui"
 
 #: anovaNP/options/pairs.title
 msgid "DSCF pairwise comparisons"
-msgstr "comparações pareadas DSCF"
+msgstr "Comparações pareadas DSCF"
 
 #: anovaNP/options/pairsDunn.title
 #: anovaNP/results/comparisonsDunn.title
@@ -1911,7 +1911,7 @@ msgstr ""
 #: logRegBin/options/emmWeights.title
 #: logRegMulti/options/emmWeights.title
 msgid "Equal cell weights"
-msgstr "Pesos de célula iguais"
+msgstr "Pesos iguais por célula"
 
 #: descriptives/ui[2][0][1][0]/pcEqGr/pcNEqGr.suffix
 msgid "equal groups"
@@ -1981,7 +1981,7 @@ msgstr "Médias Marginais de Estimadas"
 #: R/logregbin.b.R
 #: R/logregmulti.b.R
 msgid "Estimated Marginal Means - {term}"
-msgstr "Médias Marginais Estimadas - {termo}"
+msgstr "Médias Marginais Estimadas - {term}"
 
 #: cfa/ui[3].label
 msgid "Estimates"
@@ -1996,8 +1996,8 @@ msgid ""
 "Estimates represent the log odds of \"{dep} = {level1}\" vs. \"{dep} = "
 "{level2}\""
 msgstr ""
-"Estimativas respresentam a probabilidade de \"{dep} = {nivel1}\" vs. \"{dep} "
-"= {nivel2}\""
+"Estimativas respresentam o logaritmo das chances de \"{dep} = {level1}\" vs. "
+"\"{dep} = {level2}\""
 
 #: efa/options/factorScoreMethod.title
 msgid "Estimation method"
@@ -2076,7 +2076,7 @@ msgstr "Teste F"
 
 #: R/ttestis.b.R
 msgid "F-statistic could not be calculated"
-msgstr "Estatística-F não poderia ser calculado"
+msgstr "Estatística-F não pode ser calculado"
 
 #: R/efa.b.R
 #: package/analyses/reliability.menuGroup
@@ -2096,12 +2096,12 @@ msgid ""
 "Factor '{factor}' has less than two levels. Factors must have at least two "
 "levels"
 msgstr ""
-"Fator '{fator}' tem menos de dois níveis. Fatores devem ter ao menos dois "
+"Fator '{factor}' tem menos de dois níveis. Fatores devem ter ao menos dois "
 "níveis"
 
 #: R/linreg.b.R
 msgid "Factor '{factor}' needs to have at least 2 levels"
-msgstr "Fator '{fator}' precisa ter pelo menos dois níveis"
+msgstr "Fator '{factor}' precisa ter pelo menos dois níveis"
 
 #: R/utilsanova.R
 msgid ""
@@ -2120,16 +2120,16 @@ msgid ""
 "Factor '{factorName}' contains no data (after removing rows with missing "
 "values)"
 msgstr ""
-"Fator '{Nomedofator}' não contém dados (depois de remover linhas com valores "
-"faltantes)"
+"Fator '{factorName}' não contém dados (depois de remover linhas com valores "
+"ausentes)"
 
 #: R/ancova.b.R
 msgid ""
 "Factor '{factorName}' contains only a single level (after removing rows with "
 "missing values)"
 msgstr ""
-"Fator '{Nomedofator}' contém apenas um único nível (depois de remover linhas "
-"com valores faltantes)"
+"Fator '{factorName}' contém apenas um único nível (depois de remover linhas "
+"com valores ausentes)"
 
 #: R/utilsreg.R
 msgid ""
@@ -2302,7 +2302,7 @@ msgstr "Frequências de $key"
 #: descriptives/options/freq.title
 #: descriptives/ui[1][1]/freq.label
 msgid "Frequency tables"
-msgstr "Tabelas de Frequência"
+msgstr "Tabelas de frequência"
 
 #: descriptives/ui[3].label
 msgid "Frequency Tables"
@@ -2444,7 +2444,7 @@ msgstr "Hₐ tem correlação positiva"
 
 #: R/proptest2.b.R
 msgid "Hₐ is proportion {direction} {testValue}"
-msgstr "Hₐ tem proporção {direção} {Valorteste}"
+msgstr "Hₐ tem proporção {direction} {testValue}"
 
 #: R/conttables.b.R
 msgid "Haldane-Anscombe correction applied"
@@ -3157,7 +3157,7 @@ msgstr "Ausente"
 
 #: anovaOneW/ui[1][0][1].label
 msgid "Missing Values"
-msgstr "Valores faltando"
+msgstr "Valores ausentes"
 
 #: ttestIS/options/miss.title
 #: ttestIS/ui[1][0][2].label
@@ -3166,7 +3166,7 @@ msgstr "Valores faltando"
 #: ttestPS/options/miss.title
 #: ttestPS/ui[1][0][2].label
 msgid "Missing values"
-msgstr "Valores faltando"
+msgstr "Valores ausentes"
 
 #: anovaOneW/options/miss.title
 msgid "Missing values exclusion method"
@@ -6416,7 +6416,7 @@ msgstr "Ponderado por '{varName}'"
 #: weights/ui.title
 #: weights/results.title
 msgid "Weights"
-msgstr "Ponderações"
+msgstr "Pesos"
 
 #: linReg/options/weights.title
 msgid "Weights (optional)"
